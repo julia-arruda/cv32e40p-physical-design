@@ -1,7 +1,7 @@
 # CV32E40P: síntese lógica, floorplan e placement
 
 Projeto da trilha de Physical Design do **CI Expert/UFCG**.
-Autoras: **Nayara Ramos** e **Júlia Arruda**.
+Autoras: **Nayara Ramos Santos** e **Julia Santos Arruda**.
 
 O design é o núcleo RISC-V [CV32E40P](https://github.com/openhwgroup/cv32e40p) da OpenHW Group (RTL em `rtl/`, licença Solderpad, ver `LICENSE` e `README_cv32e40p_openhw.md`).
 
