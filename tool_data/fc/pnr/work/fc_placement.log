@@ -1,0 +1,2195 @@
+
+
+
+                              Fusion Compiler (TM)
+
+                Version X-2025.06-SP3 for linux64 - Feb 27, 2026
+  This release has significant feature enhancements. Please review the Release
+                       Notes associated with this release.
+
+                    Copyright (c) 1988 - 2026 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+      Inc.  This software may only be used in accordance with the terms and
+  conditions of a written license agreement with Synopsys, Inc.  All other use,
+   reproduction, or distribution of this software is strictly prohibited.  By
+   installing, accessing, using, or executing this software, you agree that it
+  will reside on, operate within, and have access to the computers and networks
+    where such software is used ("Host System"), and that Synopsys may access
+     components and data of the Host System as necessary for it to function
+ properly, to authenticate and validate license keys, to verify that it is used
+ only in conformity with the applicable license restrictions, and to communicate
+                 error messages and associated data to Synopsys.
+
+ 
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+source ../placement.tcl
+Information: Loading library file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/tool_data/fc/pnr/work/cv32e40p.dlib' (FILE-007)
+Information: Loading library file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/ref/CLIBs/rvt_physical_only.ndm' (FILE-007)
+Information: Loading library file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/ref/CLIBs/saed32rvt_c_3pvt.ndm' (FILE-007)
+Information: Overwriting block 'cv32e40p_placement.design' in library 'cv32e40p.dlib'. (DES-025)
+Information: User units loaded from library 'saed32rvt_c_3pvt' (LNK-040)
+Using libraries: cv32e40p.dlib rvt_physical_only saed32rvt_c_3pvt
+Updating block cv32e40p.dlib:cv32e40p_placement.design
+Design 'cv32e40p_top' was successfully linked.
+****************************************
+ Report : check_design 
+ Options: { pre_placement_stage }
+ Design : cv32e40p_top
+ Version: X-2025.06-SP3
+ Date   : Thu Dec 10 21:43:30 2026
+****************************************
+
+Running mega-check 'pre_placement_stage': 
+    Running atomic-check 'design_mismatch'
+    Running atomic-check 'scan_chain'
+    Running atomic-check 'mv_design'
+    Running atomic-check 'rp_constraints'
+    Running atomic-check 'timing'
+    Running atomic-check 'hier_pre_placement'
+
+  *** EMS Message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  DFT-011      Info   1          The design has no scan chain defined in the scandef.
+  TCK-001      Warn   2          The reported endpoint '%endpoint' is unconstrained. Reason: '%re...
+  ----------------------------------------------------------------------------------------------------
+  Total 3 EMS messages : 0 errors, 2 warnings, 1 info.
+  ----------------------------------------------------------------------------------------------------
+
+  *** Non-EMS message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  NDMUI-173    Info   1          There are no relative placement groups in the design.
+  PVT-032      Info   3          Corner %s: no PVT mismatches.
+  ----------------------------------------------------------------------------------------------------
+  Total 4 non-EMS messages : 0 errors, 0 warnings, 4 info.
+  ----------------------------------------------------------------------------------------------------
+
+Warning: EMS database "check_design.ems" already exists, over-writing it. (EMS-040)
+
+Information: EMS database is saved to file 'check_design.ems'.
+Information: Non-EMS messages are saved into file 'check_design2026Dec10214329.log'.
+Information: The design specific attribute override for lib_cell 'saed32rvt_c_3pvt:TIEH_RVT.timing' is set in the current block 'cv32e40p_placement', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for lib_cell 'saed32rvt_c_3pvt:TIEL_RVT.timing' is set in the current block 'cv32e40p_placement', because the actual library setting may not be overwritten. (ATTR-12)
+Information: Starting 'place_opt' (FLW-8000)
+Information: Time: 2026-12-10 21:43:31 / Session:  00:00:11 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 499 MB (FLW-8100)
+INFO: place_opt is running in balanced flow mode
+Warning: Cannot find any default max transition constraint on the design. (OPT-070)
+INFO: Total Power Aware Optimization Enabled (Dynamic + Leakage)
+INFO: disable CRPR-based timing. 
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p.dlib:cv32e40p_placement.design'. (TIM-125)
+Information: Design Average RC for design cv32e40p_placement  (NEX-011)
+Information: r = 1.787842 ohm/um, via_r = 0.488426 ohm/cut, c = 0.078326 ff/um, cc = 0.000000 ff/um (X dir) (NEX-017)
+Information: r = 1.785714 ohm/um, via_r = 0.601315 ohm/cut, c = 0.091773 ff/um, cc = 0.000000 ff/um (Y dir) (NEX-017)
+Number of Site types in the design = 1
+Setting up Chip Core
+Chip Core shape: (200000 200000) (2936000 2925360)
+Number of VARs = 1
+Number of unique PDs = 1
+Number of Power Domains = 1
+Number of Voltage Areas = 1
+Number of supply Nets = 2
+Number of used supplies = 0
+Blocked VAs: 
+INFO: Running power improvement flow (1)
+INFO: place_opt is running with flow.common.io_priority high.
+
+----------------------------------------------------------------------------------------------------------
+Information: Starting place_opt / final_place (FLW-8000)
+Information: Time: 2026-12-10 21:43:31 / Session:  00:00:11 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 643 MB (FLW-8100)
+----------------------------------------------------------------------------------------------------------
+
+
+Information: The RC mode used is VR for design 'cv32e40p_top'. (NEX-022)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 14388, routed nets = 0, across physical hierarchy nets = 0, parasitics cached nets = 14387, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+************************************************************
+Timer Settings:
+Delay Calculation Style:                   auto
+Signal Integrity Analysis:                 disabled
+Timing Window Analysis:                    disabled
+Advanced Waveform Propagation:             disabled
+Variation Type:                            fixed_derate
+Clock Reconvergence Pessimism Removal:     disabled
+Advanced Receiver Model:                   disabled
+LLE:                                       disabled
+ML Acceleration:                           off
+Smart Arc Optimization:                    disabled
+************************************************************
+Information: Starting place_opt / final_place / Timing and Congestion Driven Placement with Legalization (FLW-8000)
+Information: Time: 2026-12-10 21:43:34 / Session:  00:00:14 / Command:  00:00:03 / CPU:  00:00:03 / Memory: 675 MB (FLW-8100)
+
+    Scenario func_ss  WNS = 0.184216, TNS = 10.553514, NVP = 190
+
+     ELAPSED  WORST NEG TOTAL NEG              MAX       MAX     BUFFER    INVERTER   LVTH      LVTH      PEAK   
+      TIME      SLACK     SLACK     AREA    TRAN COST CAP COST    COUNT     COUNT     COUNT    PERCENT   MEMORY  
+    --------- --------- --------- --------- --------- --------- --------- --------- --------- --------- ---------
+      0:00:14     0.184    10.554 46838.484     4.186  3055.226       812       979         0     0.000       674 
+
+Running final (timing-driven) placement step.
+----------------------------------------------------------------
+Running congestion-aware direct-timing-driven placement
+Start Timing-driven placement
+Information: Disabling integrated legalization, because it requires that the advanced legalizer is enabled.
+Information: using ELPP mode 2
+Start transferring placement data.
+Warning: To enable pin track alignment feature, the advanced legalizer has to be turned on using app option "place.legalize.enable_advanced_legalizer".
+Warning: Pin track alignment feature will be disabled in this run
+Information: Initializing classic cellmap without advanced rules enabled and without NPLDRC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : true
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0564 seconds to build cellmap data
+Snapped 13530 standard cells to the nearest cellrow to improve the accuracy of congestion analysis.
+Information: Coarse placer is using floating point demand from GR.
+Start Global Route ... 
+[Init] Elapsed real time: 0:00:00 
+[Init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Init] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Init] Total (MB): Used    0  Alloctr    0  Proc 4800 
+Printing options for 'route.common.*'
+
+Printing options for 'route.global.*'
+global.deterministic                                    :	 on                  
+global.timing_driven                                    :	 false               
+
+Begin global routing.
+NEX(Warning): extract.rc_techfile_for_diode_mode_26_thickness not set, will igonre it
+Cell Min-Routing-Layer = M1
+Cell Max-Routing-Layer = M9
+Turn off antenna since no rule is specified
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Cannot find a default contact code for layer CO. (ZRT-022)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+Warning: Standard cell pin MUX41X2_RVT/S0 has no valid via regions. (ZRT-044)
+Current Stage stats:
+[End of Read DB] Elapsed real time: 0:00:00 
+[End of Read DB] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Read DB] Stage (MB): Used    0  Alloctr    0  Proc   48 
+[End of Read DB] Total (MB): Used    0  Alloctr    0  Proc 4848 
+Constructing data structure ...
+Design statistics:
+Design Bounding Box (0.00um,0.00um,313.60um,312.54um)
+Number of routing layers = 10
+layer M1, dir Hor, min width = 0.05um, min space = 0.05um pitch = 0.152um
+layer M2, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.152um
+layer M3, dir Hor, min width = 0.056um, min space = 0.056um pitch = 0.304um
+layer M4, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.304um
+layer M5, dir Hor, min width = 0.056um, min space = 0.056um pitch = 0.608um
+layer M6, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.608um
+layer M7, dir Hor, min width = 0.056um, min space = 0.056um pitch = 1.216um
+layer M8, dir Ver, min width = 0.056um, min space = 0.056um pitch = 1.216um
+layer M9, dir Hor, min width = 0.16um, min space = 0.16um pitch = 2.432um
+layer MRDL, dir Ver, min width = 2um, min space = 2um pitch = 4.864um
+Current Stage stats:
+[End of Build Tech Data] Elapsed real time: 0:00:00 
+[End of Build Tech Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Tech Data] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Build Tech Data] Total (MB): Used    0  Alloctr    0  Proc 4848 
+Net statistics:
+Total number of nets     = 14390
+Number of nets to route  = 14389
+14389 open nets
+ of which 14389 are without routing or PSV shapes
+1 nets are fully connected,
+ of which 1 are detail routed and 0 are global routed.
+Current Stage stats:
+[End of Build All Nets] Elapsed real time: 0:00:00 
+[End of Build All Nets] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build All Nets] Stage (MB): Used    0  Alloctr    0  Proc   16 
+[End of Build All Nets] Total (MB): Used    0  Alloctr    0  Proc 4864 
+Net length statistics: 
+Net Count(Ignore Fully Rted) 14389, Total Half Perimeter Wire Length (HPWL) 404749 microns
+HPWL   0 ~   50 microns: Net Count    12271	Total HPWL       153454 microns
+HPWL  50 ~  100 microns: Net Count     1161	Total HPWL        82261 microns
+HPWL 100 ~  200 microns: Net Count      698	Total HPWL        98956 microns
+HPWL 200 ~  300 microns: Net Count      194	Total HPWL        45649 microns
+HPWL 300 ~  400 microns: Net Count       45	Total HPWL        15363 microns
+HPWL 400 ~  500 microns: Net Count       17	Total HPWL         7400 microns
+HPWL 500 ~  600 microns: Net Count        2	Total HPWL         1039 microns
+HPWL 600 ~  700 microns: Net Count        1	Total HPWL          626 microns
+HPWL 700 ~  800 microns: Net Count        0	Total HPWL            0 microns
+HPWL 800 ~  900 microns: Net Count        0	Total HPWL            0 microns
+HPWL 900 ~ 1000 microns: Net Count        0	Total HPWL            0 microns
+HPWL     > 1000 microns: Net Count        0	Total HPWL            0 microns
+Number of partitions: 1 (1 x 1)
+Size of partitions: 188 gCells x 187 gCells
+Average gCell capacity  4.78	 on layer (1)	 M1
+Average gCell capacity  10.68	 on layer (2)	 M2
+Average gCell capacity  5.45	 on layer (3)	 M3
+Average gCell capacity  5.47	 on layer (4)	 M4
+Average gCell capacity  2.73	 on layer (5)	 M5
+Average gCell capacity  2.74	 on layer (6)	 M6
+Average gCell capacity  1.36	 on layer (7)	 M7
+Average gCell capacity  1.07	 on layer (8)	 M8
+Average gCell capacity  0.55	 on layer (9)	 M9
+Average gCell capacity  0.34	 on layer (10)	 MRDL
+Average number of tracks per gCell 11.00	 on layer (1)	 M1
+Average number of tracks per gCell 10.98	 on layer (2)	 M2
+Average number of tracks per gCell 5.50	 on layer (3)	 M3
+Average number of tracks per gCell 5.49	 on layer (4)	 M4
+Average number of tracks per gCell 2.75	 on layer (5)	 M5
+Average number of tracks per gCell 2.75	 on layer (6)	 M6
+Average number of tracks per gCell 1.39	 on layer (7)	 M7
+Average number of tracks per gCell 1.38	 on layer (8)	 M8
+Average number of tracks per gCell 0.70	 on layer (9)	 M9
+Average number of tracks per gCell 0.35	 on layer (10)	 MRDL
+Number of gCells = 351560
+Current Stage stats:
+[End of Build Congestion Map] Elapsed real time: 0:00:00 
+[End of Build Congestion Map] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Congestion Map] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Build Congestion Map] Total (MB): Used    0  Alloctr    0  Proc 4864 
+Current Stage stats:
+[End of Add Nets Demand] Elapsed real time: 0:00:00 
+[End of Add Nets Demand] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Add Nets Demand] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Add Nets Demand] Total (MB): Used    0  Alloctr    0  Proc 4864 
+Number of user frozen nets = 0
+Total stats:
+[End of Build Data] Elapsed real time: 0:00:00 
+[End of Build Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Data] Stage (MB): Used    0  Alloctr    0  Proc   16 
+[End of Build Data] Total (MB): Used    0  Alloctr    0  Proc 4864 
+Number of partitions: 1 (1 x 1)
+Size of partitions: 188 gCells x 187 gCells
+Current Stage stats:
+[End of Blocked Pin Detection] Elapsed real time: 0:00:01 
+[End of Blocked Pin Detection] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[End of Blocked Pin Detection] Stage (MB): Used    0  Alloctr    0  Proc  124 
+[End of Blocked Pin Detection] Total (MB): Used    0  Alloctr    0  Proc 4988 
+Information: Using 1 threads for routing. (ZRT-444)
+Information: Placement fast mode ON
+Information: Multiple gcell levels ON
+Information: Buffer distance is estimated to be ~862.0000um (515 gCells)
+
+Start GR phase 0
+Number of partitions: 1 (1 x 1)
+Size of partitions: 188 gCells x 187 gCells
+10% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+20% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+30% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+40% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+50% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+60% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+70% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+80% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+90% of nets complete Elapsed cpu time: 0:00:01 Elapsed real time: 0:00:01
+[rtAllBotParts] Elapsed real time: 0:00:02 
+[rtAllBotParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:02 total=0:00:02
+[rtTop] Elapsed real time: 0:00:00 
+[rtTop] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Initial Routing] Elapsed real time: 0:00:02 
+[End of Initial Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:02 total=0:00:02
+[End of Initial Routing] Stage (MB): Used    0  Alloctr    0  Proc   16 
+[End of Initial Routing] Total (MB): Used    0  Alloctr    0  Proc 5004 
+Initial. Routing result:
+Initial. Both Dirs: Dmd-Cap  =   133 Max = 3 GRCs =   273 (0.39%)
+Initial. H routing: Dmd-Cap  =   129 Max = 3 (GRCs =  9) GRCs =   271 (0.77%)
+Initial. V routing: Dmd-Cap  =     3 Max = 3 (GRCs =  1) GRCs =     2 (0.01%)
+Initial. Both Dirs: Overflow =  1577 Max = 4 GRCs =  3336 (4.74%)
+Initial. H routing: Overflow =  1057 Max = 3 (GRCs = 16) GRCs =  2595 (7.38%)
+Initial. V routing: Overflow =   519 Max = 4 (GRCs =  5) GRCs =   741 (2.11%)
+Initial. M1         Overflow =   176 Max = 2 (GRCs =  1) GRCs =   179 (0.51%)
+Initial. M2         Overflow =   514 Max = 4 (GRCs =  5) GRCs =   736 (2.09%)
+Initial. M3         Overflow =   850 Max = 3 (GRCs = 16) GRCs =  2385 (6.78%)
+Initial. M4         Overflow =     5 Max = 1 (GRCs =  5) GRCs =     5 (0.01%)
+Initial. M5         Overflow =    26 Max = 1 (GRCs = 26) GRCs =    26 (0.07%)
+Initial. M6         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M7         Overflow =     5 Max = 1 (GRCs =  5) GRCs =     5 (0.01%)
+Initial. M8         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M9         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. MRDL       Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+
+Initial. Total Wire Length = 438339.04
+Initial. Layer M1 wire length = 7865.95
+Initial. Layer M2 wire length = 152297.17
+Initial. Layer M3 wire length = 126075.48
+Initial. Layer M4 wire length = 67669.69
+Initial. Layer M5 wire length = 51009.71
+Initial. Layer M6 wire length = 18168.12
+Initial. Layer M7 wire length = 13215.06
+Initial. Layer M8 wire length = 861.02
+Initial. Layer M9 wire length = 1176.83
+Initial. Layer MRDL wire length = 0.00
+Initial. Total Number of Contacts = 120355
+Initial. Via VIA12SQ_C count = 58044
+Initial. Via VIA23SQ_C count = 48959
+Initial. Via VIA34SQ_C count = 7040
+Initial. Via VIA45SQ_C count = 4506
+Initial. Via VIA56SQ_C count = 994
+Initial. Via VIA67SQ_C count = 671
+Initial. Via VIA78SQ_C count = 83
+Initial. Via VIA89_C count = 58
+Initial. Via VIA9RDL count = 0
+Initial. completed.
+
+Start GR phase 1
+Thu Dec 10 21:43:39 2026
+Number of partitions: 1 (1 x 1)
+Size of partitions: 188 gCells x 187 gCells
+10% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+20% of nets complete Elapsed cpu time: 0:00:01 Elapsed real time: 0:00:01
+30% of nets complete Elapsed cpu time: 0:00:01 Elapsed real time: 0:00:01
+40% of nets complete Elapsed cpu time: 0:00:01 Elapsed real time: 0:00:01
+50% of nets complete Elapsed cpu time: 0:00:01 Elapsed real time: 0:00:01
+60% of nets complete Elapsed cpu time: 0:00:01 Elapsed real time: 0:00:01
+70% of nets complete Elapsed cpu time: 0:00:01 Elapsed real time: 0:00:01
+80% of nets complete Elapsed cpu time: 0:00:01 Elapsed real time: 0:00:01
+90% of nets complete Elapsed cpu time: 0:00:01 Elapsed real time: 0:00:01
+[rtAllParts] Elapsed real time: 0:00:01 
+[rtAllParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[updNetsDmd] Elapsed real time: 0:00:00 
+[updNetsDmd] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Phase1 Routing] Elapsed real time: 0:00:01 
+[End of Phase1 Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[End of Phase1 Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Phase1 Routing] Total (MB): Used    0  Alloctr    0  Proc 5004 
+phase1. Routing result:
+phase1. Both Dirs: Dmd-Cap  =    11 Max = 2 GRCs =    10 (0.01%)
+phase1. H routing: Dmd-Cap  =    11 Max = 2 (GRCs =  1) GRCs =    10 (0.03%)
+phase1. V routing: Dmd-Cap  =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. Both Dirs: Overflow =   141 Max = 2 GRCs =   152 (0.22%)
+phase1. H routing: Overflow =   141 Max = 2 (GRCs =  3) GRCs =   152 (0.43%)
+phase1. V routing: Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M1         Overflow =   120 Max = 2 (GRCs =  1) GRCs =   133 (0.38%)
+phase1. M2         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M3         Overflow =    21 Max = 2 (GRCs =  2) GRCs =    19 (0.05%)
+phase1. M4         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M5         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M6         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M7         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M8         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M9         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. MRDL       Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+
+phase1. Total Wire Length = 444547.38
+phase1. Layer M1 wire length = 9421.80
+phase1. Layer M2 wire length = 149011.02
+phase1. Layer M3 wire length = 120306.60
+phase1. Layer M4 wire length = 74730.86
+phase1. Layer M5 wire length = 54760.95
+phase1. Layer M6 wire length = 20313.58
+phase1. Layer M7 wire length = 13700.20
+phase1. Layer M8 wire length = 1006.83
+phase1. Layer M9 wire length = 1295.55
+phase1. Layer MRDL wire length = 0.00
+phase1. Total Number of Contacts = 124390
+phase1. Via VIA12SQ_C count = 59062
+phase1. Via VIA23SQ_C count = 48551
+phase1. Via VIA34SQ_C count = 8936
+phase1. Via VIA45SQ_C count = 5622
+phase1. Via VIA56SQ_C count = 1255
+phase1. Via VIA67SQ_C count = 791
+phase1. Via VIA78SQ_C count = 101
+phase1. Via VIA89_C count = 72
+phase1. Via VIA9RDL count = 0
+phase1. completed.
+[End of Whole Chip Routing] Elapsed real time: 0:00:05 
+[End of Whole Chip Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:05 total=0:00:05
+[End of Whole Chip Routing] Stage (MB): Used    0  Alloctr    0  Proc  156 
+[End of Whole Chip Routing] Total (MB): Used    0  Alloctr    0  Proc 5004 
+
+Congestion utilization per direction:
+Average vertical track utilization   = 27.97 %
+Peak    vertical track utilization   = 94.74 %
+Average horizontal track utilization = 28.43 %
+Peak    horizontal track utilization = 200.00 %
+
+[End of Global Routing] Elapsed real time: 0:00:05 
+[End of Global Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:05 total=0:00:05
+[End of Global Routing] Stage (MB): Used    0  Alloctr    0  Proc  156 
+[End of Global Routing] Total (MB): Used    0  Alloctr    0  Proc 5004 
+Writing out congestion map...
+Updating congestion ...
+Updating congestion ...
+[End of dbOut] Elapsed real time: 0:00:00 
+[End of dbOut] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of dbOut] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of dbOut] Total (MB): Used    0  Alloctr    0  Proc 5004 
+Information: Maximum hot spot size per layer
+	M4	0
+	M5	0
+	M6	0
+	M7	0
+	M8	0
+	M9	0
+	MRDL	0
+Maximum hot spot size is 0 
+CONG_HS metric is 0.000 
+
+Using per-layer congestion maps for congestion reduction.
+Information: Found routing layer 'M1'.
+Information: Found routing layer 'M2'.
+Information: Found routing layer 'M3'.
+Information: Found routing layer 'M4'.
+Information: Found routing layer 'M5'.
+Information: Found routing layer 'M6'.
+Information: Found routing layer 'M7'.
+Information: Found routing layer 'M8'.
+Information: Found routing layer 'M9'.
+Information: Layer 'MRDL' is above max routing layer.
+Information: min layer:            'M1'.
+Information: min horizontal layer: 'M1' On-grid: no.
+Information: min vertical layer:   'M2' On-grid: no.
+Information: 29.96% of design has horizontal routing density above target_routing_density of 0.80.
+Information: 0.48% of design has vertical routing density above target_routing_density of 0.80.
+Completed transferring placement data.
+Running placement using 1 thread(s)
+Information: Enhanced Auto Density Control is used. (PLACE-098)
+Information: Enhanced auto density configuration is 13179.
+Information: Automatic density control has selected the following settings: max_density 0.70, congestion_driven_max_util 0.89. (PLACE-027)
+Information: HFW control 'on' invoked.
+coarse place 100% done.
+Information: Reducing cell density for 27.9% of the movable cells to alleviate congestion. This changes the average cell density in non-congested areas from 0.655 to 0.673. (PLACE-030)
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Warning: No clock routing rules were specified. Use set_clock_routing_rules to specify routing rules for accurate clock latency estimation. (OPT-902)
+Corner Scaling is off, multiplier is 1.000000
+Information: timingScenario func_ss timingCorner ss.  Using corner tt for worst leakage corner. (OPT-078)
+nplLib: default vr hor dist = 1084
+nplLib: default vr ver dist = 1084
+nplLib: default vr buf size = 6
+nplLib: default vr buf size = 2
+Placer using max_unbuffered_distance = 1084.32
+
+Placement Options:
+Effort:                        medium_effort       
+Timing Driven:                 true                
+Buffering Aware Timing Driven: false               
+Seed locs:                     true                
+Incremental:                   false               
+Congestion:                    true                
+Congestion Effort:             medium              
+Fix Macros:                    true                
+Place Macros:                  false               
+Channel Size Macros:           false               
+
+Printing options for 'place.coarse.*' (non-default only)
+place.coarse.continue_on_missing_scandef                :	 true                
+place.coarse.fix_cells_on_soft_blockages                :	 true                
+
+ELPPver2: wire length prioritization enabled
+Information: Activity propagation will be performed for scenario func_tt.
+Information: Doing activity propagation for mode 'func' and corner 'tt' with effort level 'medium'. (POW-024)
+Information: Timer-derived activity data is cached on scenario func_tt (POW-052)
+Information: Running switching activity propagation in scalar mode!
+
+ **** Information : No. of simulation cycles = 6 ****
+****** eLpp estimated wire length 
+2.68261% of the net wire length are clock nets
+0% of the clock net wire length has no activity
+Clock net wire length: 1.16713e+08
+Total net wire length: 4.35071e+09
+****** eLpp weights (with caps) (no lengths)
+Number of nets: 14388, of which 14351 non-clock nets
+Number of nets with 0 toggle rate: 5731 (39.8318%)
+Max toggle rate = 0.4, average toggle rate = 0.00285475
+Max non-clock toggle rate = 0.0601278
+eLpp weight range = (0, 52.2352)
+*** 2 nets are filtered out
+Information: using ELPP mode 2
+Start transferring placement data.
+****** Net weight manager: report ******
+Weights included: eLpp  PostEffort  
+Number of nets with non-default weights: 14388
+Amt power = 0.1
+Non-default weight range: (0.9, 10.1235)
+                             Min         Max         Avg       Stdev        Skew
+       Toggle Rates            0         0.4  0.00285474  0.00984158     16.3559
+      Power Weights            0     52.2352    0.372796     1.28519     16.3559
+      Final Weights          0.9     10.1235    0.947566    0.306068     18.7719
+Information: Automatic repeater spreading is enabled.
+Information: Automatic timing control is enabled.
+Information: Clock gate latency aware placement is enabled. (PLACE-085)
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+DTDP placement: scenario=func_ss
+Factor(1) = 1
+Factor(BASE) = 1
+Information: The net parasitics of block cv32e40p_top are cleared. (TIM-123)
+skew 27060 name=clk_i included=1
+Completed transferring placement data.
+Running placement using 1 thread(s)
+Information: Enhanced Auto Density Control is used. (PLACE-098)
+Information: Enhanced auto density configuration is 13179.
+Information: Automatic density control has selected the following settings: max_density 0.70, congestion_driven_max_util 0.89. (PLACE-027)
+Information: HFW control 'on' invoked.
+coarse place 50% done.
+coarse place 67% done.
+coarse place 83% done.
+coarse place 100% done.
+Information: Coarse placer wire length estimate = 432625
+Information: Coarse placer active wire length estimate = 3999.74
+Information: Coarse placer weighted wire length estimate = 513704
+Information: Extraction observers are detached as design net change threshold is reached.
+----------------------------------------------------------------
+START_CMD: optimize_dft        CPU:     31 s ( 0.01 hr) ELAPSE:     31 s ( 0.01 hr) MEM-PEAK:   878 Mb Thu Dec 10 21:43:50 2026
+END_CMD: optimize_dft          CPU:     31 s ( 0.01 hr) ELAPSE:     31 s ( 0.01 hr) MEM-PEAK:   878 Mb Thu Dec 10 21:43:50 2026
+Fixing logic constant
+Completed Timing-driven placement, Elapsed time =   0: 0:15 
+----------------------------------------------------------------
+Running legalize_placement
+Information: Initializing classic cellmap without advanced rules enabled and without NPLDRC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : true
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0508 seconds to build cellmap data
+INFO: creating 38(r) x 38(c) GridCells YDim 8.36 XDim 8.36
+INFO: number of GridCells (cv32e40p_placement): 1444
+INFO: creating 38(r) x 38(c) GridCells YDim 8.36 XDim 8.36
+INFO: number of GridCells (cv32e40p_placement): 1444
+Total 0.0986 seconds to load 13530 cell instances into cellmap, 13530 cells are off site row
+Moveable cells: 13530; Application fixed cells: 0; Macro cells: 0; User fixed cells: 0
+Average cell width 2.0705, cell height 1.6720, cell area 3.4618 for total 13530 placed and application fixed cells
+Start Legalization
+nplDplc2Placer::setParam(effort,1)
+nplDplc2Placer::setParam(debug,0)
+nplDplc2Placer::setParam(site_check,2)
+nplDplc2Placer::setParam(app_firm_wgt,0)
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+
+Warning: Routing direction of metal layer CO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+Information: Analyzing PG structure for 10 layers using 1 cores. (NPLDRC-001)
+Information: Saving PG structure for 'cv32e40p.dlib:cv32e40p_placement.design'. (NPLDRC-002)
+Connection checks for layer M2: blocked_pin pin_access_default track_none pin_extend0
+Connection checks for layer M3: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M4: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M5: blocked_pin pin_access_default track_none pin_extend1
+
+NPLDRC app_option (user set) values:
+---------------------------------------
+
+
+---------------------------------------
+
+---------------------------------------
+Warning: auto_stagger is enabled in router for via ladder, but it is not enabled in legalizer. (LGL-404)
+
+Legalizing Top Level Design cv32e40p_top ... 
+Information: Initializing classic cellmap without advanced rules enabled and without NPLDRC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : true
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.1135 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+=====> Processed 101 ref cells (8 fillers) from library
+
+Bounds/Regions In This Design:
+        Area    Num Cells  Exclusive Name
+ (square um)
+     74565.8        13530        Yes DEFAULT_VA
+
+Warning: max_legality_failures=5000 ignored.
+	To use it, set limit_legality_checks to true.
+Warning: max_legality_check_range=500 ignored.
+	To use it, set limit_legality_checks to true.
+Starting legalizer.
+Warning: Exclusive bound 'DEFAULT' has no cells.
+Optimizing Exclusive Bound 'DEFAULT_VA' (2/2)
+    Done Exclusive Bound 'DEFAULT_VA' (2/2) (1 sec)
+Legalization complete (3 total sec)
+
+****************************************
+  Report : Placement Attempts
+  Site   : unit
+****************************************
+
+number of cells:                  13530
+number of references:               101
+number of site rows:                163
+number of locations attempted:   302694
+number of locations failed:           0  (0.0%)
+
+Legality of references at locations:
+0 references had failures.
+
+Legality of references in rows:
+0 references had row failures.
+
+****************************************
+  Report : Cell Displacements
+****************************************
+
+number of cells aggregated:       13530 (184299 total sites)
+avg row height over cells:        1.672 um
+rms cell displacement:            0.562 um ( 0.34 row height)
+rms weighted cell displacement:   0.562 um ( 0.34 row height)
+max cell displacement:            2.563 um ( 1.53 row height)
+avg cell displacement:            0.484 um ( 0.29 row height)
+avg weighted cell displacement:   0.484 um ( 0.29 row height)
+number of cells moved:            13530
+number of large displacements:        0
+large displacement threshold:     3.000 row height
+
+Displacements of worst 10 cells:
+Cell: core_i/A19367 (AO22X1_RVT)
+  Input location: (209.912,47.6422)
+  Legal location: (209.848,45.08)
+  Displacement:   2.563 um ( 1.53 row height)
+Cell: core_i/A19216 (AO22X1_RVT)
+  Input location: (218.402,74.0551)
+  Legal location: (217.144,71.832)
+  Displacement:   2.554 um ( 1.53 row height)
+Cell: core_i/ctmi_14986 (NAND2X0_RVT)
+  Input location: (270.885,24.1603)
+  Legal location: (271.104,21.672)
+  Displacement:   2.498 um ( 1.49 row height)
+Cell: core_i/A22527 (HADDX1_RVT)
+  Input location: (237.662,68.9807)
+  Legal location: (235.232,68.488)
+  Displacement:   2.480 um ( 1.48 row height)
+Cell: core_i/HFSBUF_365_26358 (NBUFFX2_RVT)
+  Input location: (164.224,37.587)
+  Legal location: (164.248,40.064)
+  Displacement:   2.477 um ( 1.48 row height)
+Cell: core_i/A20413 (AO22X1_RVT)
+  Input location: (176.213,211.407)
+  Legal location: (176.256,208.936)
+  Displacement:   2.471 um ( 1.48 row height)
+Cell: core_i/HFSBUF_150_25754 (NBUFFX2_RVT)
+  Input location: (160.127,158.001)
+  Legal location: (160.144,160.448)
+  Displacement:   2.447 um ( 1.46 row height)
+Cell: core_i/ZBUF_24_inst_28112 (NBUFFX2_RVT)
+  Input location: (104.259,164.564)
+  Legal location: (104.208,162.12)
+  Displacement:   2.444 um ( 1.46 row height)
+Cell: core_i/A19422 (AO222X1_RVT)
+  Input location: (240.116,68.5517)
+  Legal location: (241.92,70.16)
+  Displacement:   2.417 um ( 1.45 row height)
+Cell: core_i/HFSBUF_153_25841 (NBUFFX4_RVT)
+  Input location: (158.196,135.951)
+  Legal location: (157.408,133.696)
+  Displacement:   2.388 um ( 1.43 row height)
+
+NPLDRC Wic Cache: unique cache elements 2683
+NPLDRC Wic Cache: hit rate   1.3% (2683 / 2718)
+NPLDRC: Processed 93 libCells; 92 unique
+NPLDRC: 93 LibCell Equivalence info written to file
+Completed Legalization, Elapsed time =   0: 0: 4 
+Moved 13530 out of 13530 cells, ratio = 1.000000
+Total displacement = 7688.979004(um)
+Max displacement = 3.481200(um), core_i/A19216 (218.402100, 74.055099, 0) => (217.143997, 71.832001, 0)
+Displacement histogram:
+  0 ~  10% cells displacement <=      0.16(um)
+  0 ~  20% cells displacement <=      0.26(um)
+  0 ~  30% cells displacement <=      0.35(um)
+  0 ~  40% cells displacement <=      0.45(um)
+  0 ~  50% cells displacement <=      0.54(um)
+  0 ~  60% cells displacement <=      0.63(um)
+  0 ~  70% cells displacement <=      0.73(um)
+  0 ~  80% cells displacement <=      0.82(um)
+  0 ~  90% cells displacement <=      0.98(um)
+  0 ~ 100% cells displacement <=      3.48(um)
+Legalization succeeded.
+----------------------------------------------------------------
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p.dlib:cv32e40p_placement.design'. (TIM-125)
+Information: Design Average RC for design cv32e40p_placement  (NEX-011)
+Information: r = 1.787842 ohm/um, via_r = 0.488426 ohm/cut, c = 0.077923 ff/um, cc = 0.000000 ff/um (X dir) (NEX-017)
+Information: r = 1.785714 ohm/um, via_r = 0.601315 ohm/cut, c = 0.090990 ff/um, cc = 0.000000 ff/um (Y dir) (NEX-017)
+Information: The RC mode used is VR for design 'cv32e40p_top'. (NEX-022)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 14388, routed nets = 0, across physical hierarchy nets = 0, parasitics cached nets = 14387, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+
+    Scenario func_ss  WNS = 0.058834, TNS = 0.058834, NVP = 1
+
+     ELAPSED  WORST NEG TOTAL NEG              MAX       MAX     BUFFER    INVERTER   LVTH      LVTH      PEAK   
+      TIME      SLACK     SLACK     AREA    TRAN COST CAP COST    COUNT     COUNT     COUNT    PERCENT   MEMORY  
+    --------- --------- --------- --------- --------- --------- --------- --------- --------- --------- ---------
+      0:00:36     0.059     0.059 46838.484     3.871  2834.912       812       979         0     0.000       878 
+
+Information: Ending   place_opt / final_place / Timing and Congestion Driven Placement with Legalization (FLW-8001)
+Information: Time: 2026-12-10 21:43:56 / Session:  00:00:36 / Command:  00:00:25 / CPU:  00:00:25 / Memory: 879 MB (FLW-8100)
+
+
+
+INFO: sweep stats: 0 gates / 0 nets gobbled, 0 gates (0 seq) simplified
+
+
+Information: Runtime Summary (place_opt / final_place)  (FLW-9000)
+----------------------------------------------------------------------------
+    Elapse (Hrs)   Elapse (%)       CPU/Elapse       Category
+----------------------------------------------------------------------------
+      0.00           52.2%             1.0           Placement 
+      0.00           22.9%             1.0           Global Route 
+      0.00           17.4%             1.0           Legalize 
+      0.00            6.3%             1.0           Full Timing Update 
+      0.00            1.1%             1.0           Other 
+      0.00            0.0%             1.0           DFT Opt 
+      0.00            0.0%             0.6           Init 
+      0.00            0.0%             0.9           RC Refresh 
+----------------------------------------------------------------------------
+      0.01          100.0%             1.0           Total 
+----------------------------------------------------------------------------
+
+Host Options:
+-------------
+Max cores: 1
+
+Machine Spec:
+-------------
+INTEL(R) XEON(R) GOLD 6544Y / 64 CPUs  
+Sockets: 2, Cores: 16, HT/SMT, not-VM
+----------------------------------------------------------------------------
+
+Information: Ending   place_opt / final_place (FLW-8001)
+Information: Time: 2026-12-10 21:43:56 / Session:  00:00:37 / Command:  00:00:25 / CPU:  00:00:25 / Memory: 879 MB (FLW-8100)
+INFO: Start environment monitoring: UCF
+Information: Enabling runtime flow for U-2022 (FLW-3600)
+INFO: place_opt is running in balanced flow mode.
+INFO: EIO v6 - EPO v3 - Cost Function Configuration 0.5/0.5/0.5/0.5/0.9
+INFO: ARE v5
+****************************************
+Report : report_tbcs
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:43:57 2026
+****************************************
+INFO: EOO V3 is enabled
+INFO: Start environment monitoring: recipes
+Information: Enabling runtime flow for U-2022 (FLW-3600)
+INFO: place_opt is running in balanced flow mode.
+INFO: EIO v6 - EPO v3 - Cost Function Configuration 0.5/0.5/0.5/0.5/0.9
+INFO: ARE v5
+Information: The automatic clock gate timing flow is activated. Clock latencies set on clock gate cells will be automatically adjusted by an estimate for latency. (CGT-4005)
+INFO: place_opt is running in balanced flow mode
+Warning: Cannot find any default max transition constraint on the design. (OPT-070)
+Warning: Power app option opt.power.effort has been deprecated. Please remove it from your script. (OPT-035)
+INFO: Leakage Power Aware Optimization Enabled
+Information: The automatic clock gate timing flow is activated. Clock latencies set on clock gate cells will be automatically adjusted by an estimate for latency. (CGT-4005)
+INFO: compile_fusion is running with flow.common.io_priority high.
+INFO: disable CRPR-based timing. 
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p.dlib:cv32e40p_placement.design'. (TIM-125)
+Number of Site types in the design = 1
+Setting up Chip Core
+Chip Core shape: (200000 200000) (2936000 2925360)
+Number of VARs = 1
+Number of unique PDs = 1
+Number of Power Domains = 1
+Number of Voltage Areas = 1
+Number of supply Nets = 2
+Number of used supplies = 0
+Blocked VAs: 
+
+
+Information: The net parasitics of block cv32e40p_top are cleared. (TIM-123)
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p.dlib:cv32e40p_placement.design'. (TIM-125)
+Number of Site types in the design = 1
+Setting up Chip Core
+Chip Core shape: (200000 200000) (2936000 2925360)
+Number of VARs = 1
+Number of unique PDs = 1
+Number of Power Domains = 1
+Number of Voltage Areas = 1
+Number of supply Nets = 2
+Number of used supplies = 0
+Blocked VAs: 
+
+
+Warning: Cannot find any default max transition constraint on the design. (OPT-070)
+Info: update em.
+
+Place-opt timing update complete          CPU:    42 s (  0.01 hr )  ELAPSE:    44 s (  0.01 hr )  MEM-PEAK:   878 MB
+
+Place-opt initial QoR
+_____________________
+Scenario Mapping Table
+1: func_ff
+2: func_ss
+3: func_tt
+
+Pathgroup Mapping Table
+1: **default**
+2: **async_default**
+3: **clock_gating_default**
+4: **in2reg_default**
+5: **reg2out_default**
+6: **in2out_default**
+7: clk_i
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+PATHGROUP QOR 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS    NSV       WHV        THV    NHV
+    2   1   0.0000     0.0000      0        -          -      -
+    2   2   0.0000     0.0000      0        -          -      -
+    2   3   0.0000     0.0000      0        -          -      -
+    2   4   0.0295     0.0923      8        -          -      -
+    2   5   0.0000     0.0000      0        -          -      -
+    2   6   0.0295     0.0295      1        -          -      -
+    2   7   0.0000     0.0000      0        -          -      -
+    3   1   0.0000     0.0000      0        -          -      -
+    3   2   0.0000     0.0000      0        -          -      -
+    3   3   0.0000     0.0000      0        -          -      -
+    3   4   0.0000     0.0000      0        -          -      -
+    3   5   0.0000     0.0000      0        -          -      -
+    3   6   0.0000     0.0000      0        -          -      -
+    3   7   0.0000     0.0000      0        -          -      -
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SCENARIO QOR 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS   R2RTNS    NSV       WHV        THV    NHV  MaxTrnV   MaxTranC  MaxCapV    Leakage
+    1   *        -          -        -      -        -          -      -        3     0.0094      459          -
+    2   *   0.0295     0.1219   0.0000      9        -          -      -       50     3.8680      609          -
+    3   *   0.0000     0.0000   0.0000      0        -          -      -       28     0.9820      556 4732050944
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DESIGN QOR 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS   R2RTNS    NSV       WHV        THV    NHV  MaxTrnV   MaxTranC  MaxCapV    Leakage         Area    InstCnt     BufCnt     InvCnt
+    *   *   0.0295     0.1219   0.0000      9   0.0000     0.0000      0       50     3.8680      610 4732050944     46838.48      13530        812        979
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Place-opt initial QoR Summary       WNS        TNS   R2RTNS    NSV      WHV        THV    NHV  MaxTrnV  MaxCapV    Leakage         Area    InstCnt
+Place-opt initial QoR Summary    0.0295     0.1219   0.0000      9   0.0000     0.0000      0       50      610 4732050944     46838.48      13530
+Information: The netlist change observers are disabled for incremental extraction. (TIM-126)
+INFO: using 1 threads
+INFO: Cluster Analysis could not get worst dynamic scenario, ignored.
+Place-opt initialization complete         CPU:    49 s (  0.01 hr )  ELAPSE:    50 s (  0.01 hr )  MEM-PEAK:   910 MB
+Warning: Cannot find any default max transition constraint on the design. (OPT-070)
+Information: The netlist change observers are enabled for incremental extraction. (TIM-127)
+
+Information: Initializing classic cellmap without advanced rules enabled and without NPLDRC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : true
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0684 seconds to build cellmap data
+INFO: creating 63(r) x 63(c) GridCells YDim 5.016 XDim 5.016
+INFO: number of GridCells (cv32e40p_placement): 3969
+INFO: creating 63(r) x 63(c) GridCells YDim 5.016 XDim 5.016
+INFO: number of GridCells (cv32e40p_placement): 3969
+Total 0.1188 seconds to load 13530 cell instances into cellmap
+Moveable cells: 13530; Application fixed cells: 0; Macro cells: 0; User fixed cells: 0
+Average cell width 2.0705, cell height 1.6720, cell area 3.4618 for total 13530 placed and application fixed cells
+Place-opt optimization Phase 5 Iter  1          0.12        0.00      0.00       660      46838.48  4732050944.00       13530              0.01       910
+Isolated 0 ports, skipped 0 ports
+Already Isolated 0 ports, Deleted 0 existing Isolation cells 
+
+Place-opt optimization Phase 6 Iter  1          0.12        0.00      0.00       660      46838.48  4732050944.00       13530              0.01       974
+Corner Scaling is off, multiplier is 1.000000
+Corner Scaling is off, multiplier is 1.000000
+bmap: stepx = stepy = 83600
+creating bmap
+DB units per micron : 10000
+Place-opt optimization Phase 6 Iter  2          0.12        0.00      0.00       660      46838.48  4732050944.00       13530              0.01      1006
+Place-opt optimization Phase 6 Iter  3          0.12        0.00      0.00        28      47860.65  5101251584.00       13530              0.02      1022
+INFO: Restore MV PD Boundary Restriction
+
+Place-opt optimization Phase 7 Iter  1          0.12        0.00      0.00        25      47861.41  5101509632.00       13903              0.02      1070
+Place-opt optimization Phase 7 Iter  2          0.12        0.00      0.00        25      47861.41  5101509632.00       13903              0.02      1070
+Place-opt optimization Phase 7 Iter  3          0.12        0.00      0.00        25      47861.41  5101509632.00       13903              0.02      1070
+Place-opt optimization Phase 7 Iter  4          0.12        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1070
+Number of Site types in the design = 1
+INFO: Skipping activation of hold scenarios prior to CUS.
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Information: CTS will work on the following scenarios. (CTS-101)
+Information: CTS will work on all clocks in active scenarios, including 1 master clocks and 0 generated clocks. (CTS-107)
+Information: 'ss' is identified as primary corner for initial clock tree building. (CTS-103)
+CCD app option: ccd.targeted_ccd_path_groups:  **clock_gating_default**
+Target path group: scenario func_ff pathgroup **clock_gating_default**
+Target path group: scenario func_ss pathgroup **clock_gating_default**
+Target path group: scenario func_tt pathgroup **clock_gating_default**
+Information: CCD will use corner ss for honoring max prepone/postpone limits
+
+Summary of messages during CTS:
+===============================================================
+  Tag   Count  Type           Description
+---------------------------------------------------------------
+ No error or warning message.
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Warning: No clock routing rules were specified. Use set_clock_routing_rules to specify routing rules for accurate clock latency estimation. (OPT-902)
+Warning: No clock routing rules were specified. Use set_clock_routing_rules to specify routing rules for accurate clock latency estimation. (OPT-902)
+Information: Estimating clock gate latencies for scenario 'func_ff'. (OPT-909)
+Warning: No clock routing rules were specified. Use set_clock_routing_rules to specify routing rules for accurate clock latency estimation. (OPT-902)
+Information: Estimating clock gate latencies for scenario 'func_ss'. (OPT-909)
+Warning: No clock routing rules were specified. Use set_clock_routing_rules to specify routing rules for accurate clock latency estimation. (OPT-902)
+Information: Estimating clock gate latencies for scenario 'func_tt'. (OPT-909)
+INFO: Skipping deactivation of hold scenarios after CUS.
+Number of Site types in the design = 1
+Place-opt optimization Phase 7 Iter  5          0.12        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1086
+Place-opt optimization Phase 7 Iter  6          0.12        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1086
+Place-opt optimization Phase 7 Iter  7          0.12        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1086
+Place-opt optimization Phase 7 Iter  8          0.12        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1086
+Number of Site types in the design = 1
+INFO: Skipping activation of hold scenarios prior to CUS.
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Information: CTS will work on the following scenarios. (CTS-101)
+Information: CTS will work on all clocks in active scenarios, including 1 master clocks and 0 generated clocks. (CTS-107)
+Information: 'ss' is identified as primary corner for initial clock tree building. (CTS-103)
+CCD app option: ccd.targeted_ccd_path_groups:  **clock_gating_default**
+Target path group: scenario func_ff pathgroup **clock_gating_default**
+Target path group: scenario func_ss pathgroup **clock_gating_default**
+Target path group: scenario func_tt pathgroup **clock_gating_default**
+Information: CCD will use corner ss for honoring max prepone/postpone limits
+
+Summary of messages during CTS:
+===============================================================
+  Tag   Count  Type           Description
+---------------------------------------------------------------
+ No error or warning message.
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Warning: No clock routing rules were specified. Use set_clock_routing_rules to specify routing rules for accurate clock latency estimation. (OPT-902)
+Warning: No clock routing rules were specified. Use set_clock_routing_rules to specify routing rules for accurate clock latency estimation. (OPT-902)
+Information: Estimating clock gate latencies for scenario 'func_ff'. (OPT-909)
+Warning: No clock routing rules were specified. Use set_clock_routing_rules to specify routing rules for accurate clock latency estimation. (OPT-902)
+Information: Estimating clock gate latencies for scenario 'func_ss'. (OPT-909)
+Warning: No clock routing rules were specified. Use set_clock_routing_rules to specify routing rules for accurate clock latency estimation. (OPT-902)
+Information: Estimating clock gate latencies for scenario 'func_tt'. (OPT-909)
+INFO: Skipping deactivation of hold scenarios after CUS.
+Number of Site types in the design = 1
+Place-opt optimization Phase 7 Iter  9          0.12        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1086
+Corner Scaling is off, multiplier is 1.000000
+ndr _snps_autoNdr_delay_1w3s is auto ndr
+bmap: stepx = stepy = 83600
+creating bmap
+DB units per micron : 10000
+Place-opt optimization Phase 7 Iter 10          0.12        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1086
+Place-opt optimization Phase 7 Iter 11          0.12        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1086
+Place-opt optimization Phase 7 Iter 12          0.12        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1086
+Place-opt optimization Phase 7 Iter 13          0.12        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1086
+Place-opt optimization Phase 7 Iter 14          0.12        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1086
+
+Place-opt optimization Phase 8 Iter  1          0.00        0.00      0.00        25      47861.41  5100894720.00       13903              0.02      1086
+
+Place-opt optimization Phase 9 Iter  1          0.00        0.00      0.00        25      47758.49  5051674112.00       13903              0.02      1086
+
+Disable clock slack update for ideal clocks
+Place-opt optimization Phase 10 Iter  1         0.00        0.00      0.00        25      47758.49  5051674112.00       13903              0.02      1086
+INFO: cellmap features:  adv-rules=(N), pdc=(N), clock-rules=(Y)
+
+Disable clock slack update for ideal clocks
+Place-opt optimization Phase 11 Iter  1         0.00        0.00      0.00        25      47758.49  5051674112.00       13903              0.02      1086
+INFO: cellmap features:  adv-rules=(N), pdc=(N), clock-rules=(Y)
+
+Place-opt optimization Phase 12 Iter  1         0.00        0.00      0.00        25      47758.49  5051674112.00       13903              0.02      1086
+
+secOpt: All Scenarios Report
+-----------------------------------
+	 scenario   :  func_ff  
+	 Constraint :  max-tran max-cap   
+	 Active     :  true 
+
+	 scenario   :  func_ss  
+	 Constraint :  setup max-tran max-cap   
+	 Active     :  true 
+
+	 scenario   :  func_tt  
+	 Constraint :  setup max-tran max-cap Dynamic Leakage   
+	 Active     :  true 
+
+
+secOpt: reduced Scenarios Report
+-----------------------------------
+
+secOpt: Worst TPO Scenarios Report
+-----------------------------------
+	 WORST TPO scenario   :  func_tt  
+	 WORST LKG scenario   :  func_tt  
+	 WORST DYN scenario   :  func_tt  
+-----------------------------------
+
+Place-opt optimization Phase 13 Iter  1         0.00        0.00      0.00        25      47758.49  5051674112.00       13903              0.02      1086
+
+Place-opt optimization Phase 14 Iter  1         0.00        0.00      0.00        25      47340.42  4907435008.00       13641              0.02      1086
+
+secOpt: All Scenarios Report
+-----------------------------------
+	 scenario   :  func_ff  
+	 Constraint :  max-tran max-cap   
+	 Active     :  true 
+
+	 scenario   :  func_ss  
+	 Constraint :  setup max-tran max-cap   
+	 Active     :  true 
+
+	 scenario   :  func_tt  
+	 Constraint :  setup max-tran max-cap Dynamic Leakage   
+	 Active     :  true 
+
+
+secOpt: reduced Scenarios Report
+-----------------------------------
+
+secOpt: Worst TPO Scenarios Report
+-----------------------------------
+	 WORST TPO scenario   :  func_tt  
+	 WORST LKG scenario   :  func_tt  
+	 WORST DYN scenario   :  func_tt  
+-----------------------------------
+Place-opt optimization Phase 14 Iter  2         0.00        0.00      0.00        25      47300.52  4884852224.00       13641              0.02      1086
+
+secOpt: All Scenarios Report
+-----------------------------------
+	 scenario   :  func_ff  
+	 Constraint :  max-tran max-cap   
+	 Active     :  true 
+
+	 scenario   :  func_ss  
+	 Constraint :  setup max-tran max-cap   
+	 Active     :  true 
+
+	 scenario   :  func_tt  
+	 Constraint :  setup max-tran max-cap Dynamic Leakage   
+	 Active     :  true 
+
+
+secOpt: reduced Scenarios Report
+-----------------------------------
+
+secOpt: Worst TPO Scenarios Report
+-----------------------------------
+	 WORST TPO scenario   :  func_tt  
+	 WORST LKG scenario   :  func_tt  
+	 WORST DYN scenario   :  func_tt  
+-----------------------------------
+
+Disable clock slack update for ideal clocks
+Information: Activity propagation will be performed for scenario func_tt.
+Information: Doing activity propagation for mode 'func' and corner 'tt' with effort level 'low'. (POW-024)
+Information: Timer-derived activity data is cached on scenario func_tt (POW-052)
+Information: Running switching activity propagation in scalar mode!
+
+ **** Information : No. of simulation cycles = 4 ****
+Place-opt optimization Phase 15 Iter  1         0.00        0.00      0.00        25      47200.89  4888121856.00       13641              0.03      1086
+INFO: cellmap features:  adv-rules=(N), pdc=(N), clock-rules=(Y)
+
+Place-opt optimization Phase 16 Iter  1         0.00        0.00      0.00        25      47199.37  4887152128.00       13641              0.03      1086
+
+Disable clock slack update for ideal clocks
+INFO:  SEQ DEL WNS is protecting TNS
+INFO:  SEQ DEL WNS is protecting TNS
+Place-opt optimization summary            SETUP-COST    R2R-COST HOLD-COST LDRC-COST          AREA     LEAKAGE     INSTCNT            ELAPSE       MEM
+Place-opt optimization Phase 17 Iter  1         0.00        0.00      0.00        25      47199.37  4887152128.00       13641              0.03      1086
+INFO: cellmap features:  adv-rules=(N), pdc=(N), clock-rules=(Y)
+
+Place-opt optimization Phase 18 Iter  1         0.00        0.00      0.00        25      47199.37  4887152128.00       13641              0.03      1086
+Place-opt optimization Phase 18 Iter  2         0.00        0.00      0.00        25      47199.37  4887152128.00       13641              0.03      1086
+
+Place-opt optimization Phase 19 Iter  1         0.00        0.00      0.00        25      47199.37  4887152128.00       13641              0.03      1086
+Warning: No tie cell is available for constant fixing. (OPT-200)
+
+Place-opt optimization Phase 20 Iter  1         0.00        0.00      0.00        25      47199.37  4887152128.00       13641              0.03      1086
+
+Place-opt optimization Phase 21 Iter  1         0.00        0.00      0.00        25      47199.37  4887152128.00       13641              0.03      1086
+
+
+
+Place-opt optimization Phase 24 Iter  1         0.00        0.00      0.00        25      47199.37  4887152128.00       13641              0.03      1086
+Corner Scaling is off, multiplier is 1.000000
+INFO: Restore MV PD Boundary Restriction
+
+START_FUNC : legalize_placement_pre_run_core CPU :    100 s ( 0.03 hr) ELAPSE :    101 s ( 0.03 hr) MEM-PEAK :  1086 Mb
+END_FUNC : legalize_placement_pre_run_core CPU :    100 s ( 0.03 hr) ELAPSE :    101 s ( 0.03 hr) MEM-PEAK :  1086 Mb
+Place-opt optimization Phase 25 Iter  1         0.00        0.00      0.00        25      47199.37  4887152128.00       13641              0.03      1086
+nplDplc2Placer::setParam(effort,1)
+nplDplc2Placer::setParam(debug,0)
+nplDplc2Placer::setParam(site_check,2)
+nplDplc2Placer::setParam(app_firm_wgt,0)
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+
+Warning: Routing direction of metal layer CO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+Information: Reading PG structure for 'cv32e40p.dlib:cv32e40p_placement.design'. (NPLDRC-003)
+NPLDRC: Read 93 libCell Equivalence info from file
+Connection checks for layer M2: blocked_pin pin_access_default track_none pin_extend0
+Connection checks for layer M3: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M4: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M5: blocked_pin pin_access_default track_none pin_extend1
+
+NPLDRC app_option (user set) values:
+---------------------------------------
+
+
+---------------------------------------
+
+---------------------------------------
+Warning: auto_stagger is enabled in router for via ladder, but it is not enabled in legalizer. (LGL-404)
+
+Legalizing Top Level Design cv32e40p_top ... 
+Information: Initializing classic cellmap without advanced rules enabled and without NPLDRC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : true
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0517 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+=====> Processed 95 ref cells (8 fillers) from library
+
+Bounds/Regions In This Design:
+        Area    Num Cells  Exclusive Name
+ (square um)
+     74565.8        13641        Yes DEFAULT_VA
+
+Starting legalizer.
+Warning: Exclusive bound 'DEFAULT' has no cells.
+Optimizing Exclusive Bound 'DEFAULT_VA' (2/2)
+    Done Exclusive Bound 'DEFAULT_VA' (2/2) (1 sec)
+Legalization complete (2 total sec)
+
+****************************************
+  Report : Placement Attempts
+  Site   : unit
+****************************************
+
+number of cells:                  13641
+number of references:                95
+number of site rows:                163
+number of locations attempted:   269678
+number of locations failed:           0  (0.0%)
+
+Legality of references at locations:
+0 references had failures.
+
+Legality of references in rows:
+0 references had row failures.
+
+****************************************
+  Report : Cell Displacements
+****************************************
+
+number of cells aggregated:       13641 (185719 total sites)
+avg row height over cells:        1.672 um
+rms cell displacement:            0.183 um ( 0.11 row height)
+rms weighted cell displacement:   0.183 um ( 0.11 row height)
+max cell displacement:            3.192 um ( 1.91 row height)
+avg cell displacement:            0.035 um ( 0.02 row height)
+avg weighted cell displacement:   0.035 um ( 0.02 row height)
+number of cells moved:              986
+number of large displacements:        0
+large displacement threshold:     3.000 row height
+
+Displacements of worst 10 cells:
+Cell: core_i/A18917 (OA21X1_RVT)
+  Input location: (96.304,70.16)
+  Legal location: (93.112,70.16)
+  Displacement:   3.192 um ( 1.91 row height)
+Cell: ZBUF_4_inst_28551 (NBUFFX4_RVT)
+  Input location: (129.592,190.544)
+  Legal location: (131.264,188.872)
+  Displacement:   2.365 um ( 1.41 row height)
+Cell: core_i/ZBUF_24_inst_28496 (NBUFFX4_RVT)
+  Input location: (65.904,274.144)
+  Legal location: (67.424,272.472)
+  Displacement:   2.260 um ( 1.35 row height)
+Cell: core_i/ctmi_16219 (AO22X1_RVT)
+  Input location: (106.944,71.832)
+  Legal location: (108.464,70.16)
+  Displacement:   2.260 um ( 1.35 row height)
+Cell: core_i/ZBUF_16_inst_28527 (NBUFFX2_RVT)
+  Input location: (127.464,78.52)
+  Legal location: (128.68,76.848)
+  Displacement:   2.067 um ( 1.24 row height)
+Cell: core_i/ZBUF_17_inst_28246 (NBUFFX2_RVT)
+  Input location: (144.64,106.944)
+  Legal location: (143.424,105.272)
+  Displacement:   2.067 um ( 1.24 row height)
+Cell: core_i/ZBUF_2_inst_28307 (NBUFFX2_RVT)
+  Input location: (43.712,205.592)
+  Legal location: (44.776,207.264)
+  Displacement:   1.982 um ( 1.19 row height)
+Cell: core_i/A19905 (AO22X1_RVT)
+  Input location: (102.688,50.096)
+  Legal location: (103.6,51.768)
+  Displacement:   1.905 um ( 1.14 row height)
+Cell: ZBUF_4_inst_28555 (NBUFFX4_RVT)
+  Input location: (128.376,197.232)
+  Legal location: (129.288,195.56)
+  Displacement:   1.905 um ( 1.14 row height)
+Cell: core_i/ZBUF_12_inst_28368 (NBUFFX2_RVT)
+  Input location: (61.648,158.776)
+  Legal location: (60.736,157.104)
+  Displacement:   1.905 um ( 1.14 row height)
+
+NPLDRC Wic Cache: unique cache elements 124
+NPLDRC Wic Cache: hit rate   0.0% (124 / 124)
+NPLDRC: Processed 97 libCells; 96 unique
+NPLDRC: 97 LibCell Equivalence info written to file
+Information: The net parasitics of block cv32e40p_top are cleared. (TIM-123)
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p.dlib:cv32e40p_placement.design'. (TIM-125)
+
+
+INFO: Enabled CLO at stage after_LGL3.
+
+Warning: Cannot find any default max transition constraint on the design. (OPT-070)
+INFO: place.legalize.enable_advanced_legalizer not set - need to revert CLO
+INFO: First Place-opt did not mark run with CLO enabled/disabled property
+INFO: Concurrent Legalization and Optimization (CLO) Reverted
+Warning: Cannot find any default max transition constraint on the design. (OPT-070)
+
+Information: Initializing classic cellmap without advanced rules enabled and without NPLDRC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : true
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0538 seconds to build cellmap data
+INFO: creating 63(r) x 63(c) GridCells YDim 5.016 XDim 5.016
+INFO: number of GridCells (cv32e40p_placement): 3969
+INFO: creating 63(r) x 63(c) GridCells YDim 5.016 XDim 5.016
+INFO: number of GridCells (cv32e40p_placement): 3969
+Total 0.1179 seconds to load 13641 cell instances into cellmap
+Moveable cells: 13641; Application fixed cells: 0; Macro cells: 0; User fixed cells: 0
+Average cell width 2.0694, cell height 1.6720, cell area 3.4601 for total 13641 placed and application fixed cells
+Place-opt optimization Phase 29 Iter  1         0.00        0.00      0.00       199      47199.37  4887152128.00       13641              0.03      1086
+
+secOpt: All Scenarios Report
+-----------------------------------
+	 scenario   :  func_ff  
+	 Constraint :  max-tran max-cap   
+	 Active     :  true 
+
+	 scenario   :  func_ss  
+	 Constraint :  setup max-tran max-cap   
+	 Active     :  true 
+
+	 scenario   :  func_tt  
+	 Constraint :  setup max-tran max-cap Dynamic Leakage   
+	 Active     :  true 
+
+
+secOpt: reduced Scenarios Report
+-----------------------------------
+
+secOpt: Worst TPO Scenarios Report
+-----------------------------------
+	 WORST TPO scenario   :  func_tt  
+	 WORST LKG scenario   :  func_tt  
+	 WORST DYN scenario   :  func_tt  
+-----------------------------------
+
+Place-opt optimization Phase 30 Iter  1         0.00        0.00      0.00       198      47199.37  4887152128.00       13641              0.03      1086
+Corner Scaling is off, multiplier is 1.000000
+ndr _snps_autoNdr_delay_1w3s is auto ndr
+bmap: stepx = stepy = 83600
+creating bmap
+DB units per micron : 10000
+
+Place-opt optimization Phase 31 Iter  1         0.00        0.00      0.00       198      47199.37  4887152128.00       13641              0.03      1086
+Place-opt optimization Phase 31 Iter  2         0.00        0.00      0.00       198      47199.37  4887152128.00       13641              0.03      1086
+Place-opt optimization Phase 31 Iter  3         0.00        0.00      0.00        32      47271.04  4924183552.00       13641              0.03      1086
+INFO: Restore MV PD Boundary Restriction
+
+Place-opt optimization Phase 32 Iter  1         0.00        0.00      0.00        31      47271.04  4924183552.00       13641              0.03      1086
+Place-opt optimization Phase 32 Iter  2         0.00        0.00      0.00        31      47271.04  4924183552.00       13641              0.03      1086
+Place-opt optimization Phase 32 Iter  3         0.00        0.00      0.00        31      47271.04  4924183552.00       13641              0.03      1086
+Corner Scaling is off, multiplier is 1.000000
+ndr _snps_autoNdr_delay_1w3s is auto ndr
+bmap: stepx = stepy = 83600
+creating bmap
+DB units per micron : 10000
+Place-opt optimization Phase 32 Iter  4         0.00        0.00      0.00        31      47271.04  4924183552.00       13641              0.03      1086
+Place-opt optimization Phase 32 Iter  5         0.00        0.00      0.00        31      47271.04  4924183552.00       13641              0.03      1086
+
+Place-opt optimization Phase 33 Iter  1         0.00        0.00      0.00        31      47271.04  4924183552.00       13641              0.03      1086
+
+Place-opt optimization Phase 34 Iter  1         0.00        0.00      0.00        31      47234.19  4916435456.00       13626              0.03      1086
+Corner Scaling is off, multiplier is 1.000000
+Corner Scaling is off, multiplier is 1.000000
+ndr _snps_autoNdr_delay_1w3s is auto ndr
+bmap: stepx = stepy = 83600
+creating bmap
+DB units per micron : 10000
+Place-opt optimization Phase 34 Iter  2         0.00        0.00      0.00        31      47234.19  4916435456.00       13626              0.03      1086
+Place-opt optimization Phase 34 Iter  3         0.00        0.00      0.00         3      47420.48  4939484160.00       13626              0.03      1086
+INFO: Restore MV PD Boundary Restriction
+
+
+
+START_FUNC : legalize_placement_pre_run_core CPU :    118 s ( 0.03 hr) ELAPSE :    120 s ( 0.03 hr) MEM-PEAK :  1086 Mb
+END_FUNC : legalize_placement_pre_run_core CPU :    118 s ( 0.03 hr) ELAPSE :    120 s ( 0.03 hr) MEM-PEAK :  1086 Mb
+Place-opt optimization Phase 37 Iter  1         0.00        0.00      0.00         2      47420.48  4939484160.00       13664              0.03      1086
+nplDplc2Placer::setParam(effort,1)
+nplDplc2Placer::setParam(debug,0)
+nplDplc2Placer::setParam(site_check,2)
+nplDplc2Placer::setParam(app_firm_wgt,0)
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+
+Warning: Routing direction of metal layer CO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+Information: Reading PG structure for 'cv32e40p.dlib:cv32e40p_placement.design'. (NPLDRC-003)
+NPLDRC: Read 97 libCell Equivalence info from file
+Connection checks for layer M2: blocked_pin pin_access_default track_none pin_extend0
+Connection checks for layer M3: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M4: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M5: blocked_pin pin_access_default track_none pin_extend1
+
+NPLDRC app_option (user set) values:
+---------------------------------------
+
+
+---------------------------------------
+
+---------------------------------------
+Warning: auto_stagger is enabled in router for via ladder, but it is not enabled in legalizer. (LGL-404)
+
+Legalizing Top Level Design cv32e40p_top ... 
+Information: Initializing classic cellmap without advanced rules enabled and without NPLDRC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : true
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0523 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+=====> Processed 106 ref cells (8 fillers) from library
+
+Bounds/Regions In This Design:
+        Area    Num Cells  Exclusive Name
+ (square um)
+     74565.8        13664        Yes DEFAULT_VA
+
+Starting legalizer.
+Warning: Exclusive bound 'DEFAULT' has no cells.
+Optimizing Exclusive Bound 'DEFAULT_VA' (2/2)
+    Done Exclusive Bound 'DEFAULT_VA' (2/2) (1 sec)
+Legalization complete (2 total sec)
+
+****************************************
+  Report : Placement Attempts
+  Site   : unit
+****************************************
+
+number of cells:                  13664
+number of references:               106
+number of site rows:                163
+number of locations attempted:   262709
+number of locations failed:           0  (0.0%)
+
+Legality of references at locations:
+0 references had failures.
+
+Legality of references in rows:
+0 references had row failures.
+
+****************************************
+  Report : Cell Displacements
+****************************************
+
+number of cells aggregated:       13664 (186589 total sites)
+avg row height over cells:        1.672 um
+rms cell displacement:            0.115 um ( 0.07 row height)
+rms weighted cell displacement:   0.115 um ( 0.07 row height)
+max cell displacement:            2.160 um ( 1.29 row height)
+avg cell displacement:            0.013 um ( 0.01 row height)
+avg weighted cell displacement:   0.013 um ( 0.01 row height)
+number of cells moved:              329
+number of large displacements:        0
+large displacement threshold:     3.000 row height
+
+Displacements of worst 10 cells:
+Cell: core_i/ctmTdsLR_3_27638 (OR2X2_RVT)
+  Input location: (198.904,66.816)
+  Legal location: (197.536,68.488)
+  Displacement:   2.160 um ( 1.29 row height)
+Cell: core_i/ZBUF_116_inst_28620 (DELLN1X2_RVT)
+  Input location: (178.84,220.64)
+  Legal location: (177.472,222.312)
+  Displacement:   2.160 um ( 1.29 row height)
+Cell: core_i/A20285 (AO22X1_RVT)
+  Input location: (111.2,177.168)
+  Legal location: (112.568,175.496)
+  Displacement:   2.160 um ( 1.29 row height)
+Cell: core_i/HFSBUF_225_25887 (NBUFFX2_RVT)
+  Input location: (179.296,222.312)
+  Legal location: (180.512,223.984)
+  Displacement:   2.067 um ( 1.24 row height)
+Cell: core_i/ZBUF_75_inst_28259 (NBUFFX2_RVT)
+  Input location: (180.208,220.64)
+  Legal location: (182.184,220.64)
+  Displacement:   1.976 um ( 1.18 row height)
+Cell: core_i/HFSBUF_17_26890 (NBUFFX2_RVT)
+  Input location: (181.424,220.64)
+  Legal location: (183.4,220.64)
+  Displacement:   1.976 um ( 1.18 row height)
+Cell: core_i/ex_stage_i/mult_i/DP_OP_75_37374_49730_J3/ctmi_4998 (AO22X1_RVT)
+  Input location: (228.848,240.704)
+  Legal location: (227.936,239.032)
+  Displacement:   1.905 um ( 1.14 row height)
+Cell: core_i/A24523 (OA21X1_RVT)
+  Input location: (213.192,240.704)
+  Legal location: (212.28,242.376)
+  Displacement:   1.905 um ( 1.14 row height)
+Cell: core_i/ex_stage_i/mult_i/DP_OP_75_37374_49730_J3/ctmi_5018 (AO22X1_RVT)
+  Input location: (229.912,245.72)
+  Legal location: (230.824,247.392)
+  Displacement:   1.905 um ( 1.14 row height)
+Cell: core_i/ctmi_25049 (OR3X1_RVT)
+  Input location: (198.448,76.848)
+  Legal location: (199.208,75.176)
+  Displacement:   1.837 um ( 1.10 row height)
+
+NPLDRC Wic Cache: unique cache elements 75
+NPLDRC Wic Cache: hit rate   0.0% (75 / 75)
+NPLDRC: Processed 101 libCells; 100 unique
+NPLDRC: 101 LibCell Equivalence info written to file
+Information: The net parasitics of block cv32e40p_top are cleared. (TIM-123)
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p.dlib:cv32e40p_placement.design'. (TIM-125)
+
+INFO: Enabled CLO at stage after_LGL4.
+
+Warning: Cannot find any default max transition constraint on the design. (OPT-070)
+INFO: place.legalize.enable_advanced_legalizer not set - need to revert CLO
+INFO: First Place-opt did not mark run with CLO enabled/disabled property
+INFO: Concurrent Legalization and Optimization (CLO) Reverted
+Warning: Cannot find any default max transition constraint on the design. (OPT-070)
+
+Information: Initializing classic cellmap without advanced rules enabled and without NPLDRC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : true
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0531 seconds to build cellmap data
+INFO: creating 63(r) x 63(c) GridCells YDim 5.016 XDim 5.016
+INFO: number of GridCells (cv32e40p_placement): 3969
+INFO: creating 63(r) x 63(c) GridCells YDim 5.016 XDim 5.016
+INFO: number of GridCells (cv32e40p_placement): 3969
+Total 0.1397 seconds to load 13664 cell instances into cellmap
+Moveable cells: 13664; Application fixed cells: 0; Macro cells: 0; User fixed cells: 0
+Average cell width 2.0756, cell height 1.6720, cell area 3.4705 for total 13664 placed and application fixed cells
+Place-opt optimization Phase 40 Iter  1         0.00        0.00      0.00         4      47420.48  4939484160.00       13664              0.03      1086
+
+Place-opt optimization Phase 41 Iter  1         0.00        0.00      0.00         4      47420.48  4939484160.00       13664              0.03      1086
+
+Number of Site types in the design = 1
+Setting up Chip Core
+Chip Core shape: (200000 200000) (2936000 2925360)
+Number of VARs = 1
+Number of unique PDs = 1
+Number of Power Domains = 1
+Number of Voltage Areas = 1
+Number of supply Nets = 2
+Number of used supplies = 0
+Blocked VAs: 
+INFO: Running FTB cleanup in end of npo flow.
+Enable dominated scenarios
+
+Place-opt optimization complete                 0.00        0.00      0.00         3      47420.48  4939484160.00       13664              0.04      1086
+Co-efficient Ratio Summary:
+4.193421607009  6.578038185815  2.479639287277  7.744187440401  -0.485050100353  3.179565833784  5.567214754587  2.894454387461  6.565926217863  9.017937881561  3.104631800933  359.548944385160  7.816979246954  4.421187112383  1.811541690796  9.922599508324
+6.462395008367  8.237022134778  8.718402961931  4.242940566909  -6.875278096466  1.318072329441  4.657879322478  7.635891811221  9.113515369609  6.373414485114  0.014805388138  877.705638803750  2.064114435090  4.589775996212  2.011650707759  6.784726577862
+2.430567172356  3.879771512117  8.450958970596  1.115123614701  -2.873968027205  1.355121698278  3.513982681183  7.251909973334  4.364087445867  6.097316503860  8.943814649669  282.194755159148  7.341660501647  6.394519767907  8.063307183131  4.288627087880
+5.817928327125  2.343539136023  0.037326706777  0.494781440392  -8.173631713985  2.544054410021  0.066110127471  8.589655457074  6.653063562487  8.808820782685  7.253670075913  851.976217290279  2.631402139632  5.284796561425  3.867571316766  5.291988774740
+2.249505136567  9.662150275706  1.856261198134  4.610361814723  -1.210715916753  6.577674860418  2.210795845624  6.975620417273  8.711939211608  6.733806504886  8.234596324589  534.072730484394  9.948573252945  0.207150449244  4.522118604051  6.919082245907
+6.892197041709  5.120915900067  4.435466092308  4.268142690055  -8.834607293265  2.248244463794  5.673504870705  4.511682716012  8.887176133718  5.109939792590  3.733622452772  188.951088463765  2.110661791098  7.453284965626  2.309105440979  5.558069513699
+3.113139776351  0.072170962525  4.751594741769  0.064932220937  -1.101703204351  3.581151966626  9.582673088334  2.434938329243  5.021624391831  7.961214472044  7.731120278210  903.392502616280  3.565387604756  0.221485992842  6.031433358445  0.248012413631
+3.593595213535  4.075634512012  8.041234775181  2.653000522000  -4.177603235331  8.338724650816  4.485577371884  8.483731125482  9.368013250338  6.714941472046  2.123068766109  502.784681312330  8.101843290388  7.472499285851  4.743758923276  4.676966334932
+4.216938770155  1.199989997230  0.508202625075  4.685030179196  -1.421411796278  1.303341418335  5.375155650943  7.909893602913  6.702645245902  0.209208694789  8.471400717746  240.830815931712  7.476817936977  2.075394743314  1.463821304135  2.498423033099
+1.019861974527  9.820610319028  2.792452956234  0.725954772693  -6.300869733674  0.310378470936  4.151570274113  3.615647669442  4.697668752395  6.592108978813  8.964743838944  519.795735731610  4.197196443973  6.579328473730  2.479747787277  7.744174440401
+0.485050000353  3.179565833784  5.567214754587  2.894454387461  -6.565921317863  9.017937505874  3.104670800933  9.863439509851  6.078126664085  2.744208571820  8.318120304907  359.665002408324  6.466029047100  8.238386222693  8.718494261931  4.242937566909
+6.875278996466  1.318072329441  4.657879322478  7.635891811221  -9.113510469609  6.373414109427  0.014844388138  4.045006444037  5.020608016976  6.345884459663  1.220121495077  974.541759477862  2.434287159855  3.870035600032  8.450940270596  1.115110614701
+2.873968927205  1.355121698278  3.513982681183  7.251909973334  -4.364082545867  6.097316227173  8.943853649669  8.199997617591  4.873473577632  1.063932897370  0.780648969831  792.993842987880  5.811637250106  2.344893222627  0.037318005045  0.494777140392
+8.173631613985  2.544054410021  0.066110127471  8.589655457074  -6.653063662487  8.808820782685  7.253678475913  3.418263540902  7.926370960982  3.652834292315  2.538689338167  043.906103674740  2.243214063666  9.663414375706  1.856253498134  4.610358714723
+1.210715816753  6.577674860418  2.210795845624  6.975620417273  -8.711939311608  6.733806504886  8.234594724589  0.240933684843  9.499441671115  4.902068831193  4.445235701040  994.624207145907  6.896806978808  5.121279000067  4.435458392308  4.268139590055
+8.834607193265  2.248244463794  5.673504870705  4.511682716012  -8.887173533718  5.109939562708  3.733617852772  6.838946772637  6.521162669532  7.074529176357  2.623005679409  173.263284413699  3.117848603450  0.073434062525  4.751586041769  0.064929120937
+1.101703104351  3.581151966626  9.582673088334  2.434938329243  -5.021621791831  7.961214242252  7.731115678210  4.082351914162  8.035619828669  3.802201186629  4.260328958584  838.953237313631  3.597204140634  4.076998612012  8.041226075181  2.653097422000
+4.177603135331  8.338724650816  4.485577371884  8.483731125482  -9.368010650338  6.714941242254  2.123053166109  0.076272701123  3.081074484525  6.074711229559  5.147441104232  142.381181234932  4.210647607254  1.190243097230  0.508294925075  4.685027079196
+1.421411696278  1.303341418335  5.375155650943  7.909893602913  -6.702642645902  0.209208464997  8.471495117746  7.457734047317  1.274724121981  5.920740274134  1.414642838041  730.103648933099  1.013570801626  9.821974419028  2.792444256234  0.725941672693
+6.300869633674  0.310378470936  4.151570274113  3.615647669442  -4.697665152395  6.592108748021  8.964738238944  0.146383245316  1.041937916051  5.565780511438  3.024701092872  155.459399340401  0.489769937452  3.170829933784  5.567206054587  2.894441287461
+6.565921217863  9.017937505874  3.104670800933  9.863439509851  -6.078123064085  2.744208341123  8.318115604907  9.699225026083  2.464626650064  1.382370451927  9.387199729619  792.957152466909  6.879987823565  1.319336429441  4.657861622478  7.635888711221
+9.113510369609  6.373414109427  0.014844388138  4.045006444037  -5.020605416976  6.345884229962  1.220116795077  5.967847396778  6.224308371704  0.238797945701  3.284514289705  349.820335514701  2.877677854304  1.356485798278  3.513974981183  7.251996873334
+4.364082445867  6.097316227173  8.943853649669  8.199997617591  -4.873470977632  1.063932667679  0.780633269831  3.142886301878  8.058172083230  0.723435521707  2.700389367050  838.109992040392  8.177340540084  2.545318510021  0.066102427471  8.589642357074
+6.653063562487  8.808820782685  7.253678475913  3.418263540902  -7.926377360982  3.652834062614  2.538674638167  6.652919918747  4.022498851365  6.796621732238  0.618578711981  722.325573614723  1.214424743852  6.578938960418  2.210787145624  6.975617317273
+8.711939211608  6.733806504886  8.234594724589  0.240933684843  -9.499448071115  4.902068601492  4.445220001040  5.169190953459  0.768924770417  0.951209389581  6.744360760923  462.973354490055  8.838316020364  2.249508563794  5.673596170705  4.511679616012
+8.887173433718  5.109939562708  3.733617852772  6.838946772637  -6.521169069532  7.074529946656  2.623090979409  7.955580726136  9.931134197763  5.100721939106  2.547521047417  078.779144020937  1.105412031450  3.582415066626  9.582665388334  2.434925229243
+5.021621691831  7.961214242252  7.731115678210  4.082351914162  -8.035616228669  3.802201956928  4.260313258584  4.502480255136  3.135938752135  3.540756575601  1.280428447751  290.368212322000  4.171312062430  8.339088750816  4.485569671884  8.483728025482
+9.368010550338  6.714941242254  2.123053166109  0.076272701123  -3.081071884525  6.074711099858  5.147436404232  7.646769794349  3.242169387701  5.511999899972  3.005085226250  146.093385379196  1.425138799174  1.304605518335  5.375147950943  7.909880502913
+6.702642545902  0.209208464997  8.471495117746  7.457734047317  -1.274721521981  5.920740044433  1.414637138041  3.524984361330  9.910198619745  2.798206103190  2.827927729562  732.133209972693  6.304586736570  0.311632570936  4.151562574113  3.615634569442
+4.697665052395  6.592108748021  8.964738238944  0.146383245316  -1.041934316051  5.565780381737  3.024796392872  7.777441875404  0.104850500003  5.331795658337  8.455675447545  263.437999987461  6.569644625513  9.018299105874  3.104660600933  9.863426409851
+6.078123964085  2.744208341123  8.318115604907  9.699225026083  -2.464623050064  1.382370221226  9.387184029619  3.142429406669  0.968752789964  6.613180723294  4.146578093224  170.573207811221  9.117252306255  6.374770509427  0.014838988138  4.045093344037
+5.020605316976  6.345884229962  1.220116795077  5.967847396778  -6.224305771704  0.238797715000  3.284509589705  9.611151237147  0.128739689272  0.513551216982  7.835139126811  220.199315973334  4.368724482413  6.098672627173  8.943847249669  8.199984517591
+4.873470877632  1.063932667679  0.780633269831  3.142886301878  -8.058179383230  0.723435391226  2.700373267050  4.504947802403  9.281736316139  8.525440544100  2.100661401274  101.427061457074  6.657705509033  8.809186182685  7.253662075913  3.418250440902
+7.926377260982  3.652834062614  2.538674638167  6.652919918747  -4.022495151365  6.796621502757  0.618562611981  3.446103618147  2.312107158167  5.365776748604  1.822107358456  639.813036417273  8.715671258254  6.734162904886  8.234588324589  0.240920584843
+9.499448971115  4.902068601492  4.445220001040  5.169190953459  -0.768921070417  0.951209159000  6.744354660923  0.842681426900  5.588346071932  6.522482444637  9.456735448707  447.459098716012  8.881815470364  5.100295962708  3.733601452772  6.838933672637
+6.521169969532  7.074529946656  2.623090979409  7.955580726136  -9.931131497763  5.100721709625  2.547515947417  6.900649322209  3.711017031043  5.135811519666  2.695826130883  735.372344329243  5.025363638487  7.962570642252  7.731109278210  4.082348814162
+8.035616128669  3.802201956928  4.260313258584  4.502480255136  -3.135935052135  3.540756345120  1.280412347751  8.126530005220  0.041776031353  3.183387246508  1.644855173718  231.321147125482  9.362752597984  6.715207642254  2.123047766109  0.076269601123
+3.081071784525  6.074711099858  5.147436404232  7.646769794349  -3.242169487701  5.511999899972  3.005082026250  7.546850301791  9.614214116962  7.813033414183  3.553751956509  820.847209602913  6.706384582558  0.200564864997  8.471489717746  7.457721947317
+Information: The net parasitics of block cv32e40p_top are cleared. (TIM-123)
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p.dlib:cv32e40p_placement.design'. (TIM-125)
+
+Place-opt final QoR
+___________________
+Scenario Mapping Table
+1: func_ff
+2: func_ss
+3: func_tt
+
+Pathgroup Mapping Table
+1: **default**
+2: **async_default**
+3: **clock_gating_default**
+4: **in2reg_default**
+5: **reg2out_default**
+6: **in2out_default**
+7: clk_i
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+PATHGROUP QOR 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS    NSV       WHV        THV    NHV
+    1   1        -          -      -   0.0000     0.0000      0
+    1   2        -          -      -   0.0000     0.0000      0
+    1   3        -          -      -   0.0000     0.0000      0
+    1   4        -          -      -   0.0000     0.0000      0
+    1   5        -          -      -   0.0000     0.0000      0
+    1   6        -          -      -   0.0000     0.0000      0
+    1   7        -          -      -   0.0000     0.0000      0
+    2   1   0.0000     0.0000      0        -          -      -
+    2   2   0.0000     0.0000      0        -          -      -
+    2   3   0.0000     0.0000      0        -          -      -
+    2   4   0.0000     0.0000      0        -          -      -
+    2   5   0.0000     0.0000      0        -          -      -
+    2   6   0.0000     0.0000      0        -          -      -
+    2   7   0.0000     0.0000      0        -          -      -
+    3   1   0.0000     0.0000      0   0.0000     0.0000      0
+    3   2   0.0000     0.0000      0   0.0000     0.0000      0
+    3   3   0.0000     0.0000      0   0.0000     0.0000      0
+    3   4   0.0000     0.0000      0   0.0000     0.0000      0
+    3   5   0.0000     0.0000      0   0.0000     0.0000      0
+    3   6   0.0000     0.0000      0   0.0000     0.0000      0
+    3   7   0.0000     0.0000      0   0.0000     0.0000      0
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SCENARIO QOR 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS   R2RTNS    NSV       WHV        THV    NHV  MaxTrnV   MaxTranC  MaxCapV    Leakage
+    1   *        -          -        -      -   0.0000     0.0000      0        0     0.0000        0          -
+    2   *   0.0000     0.0000   0.0000      0        -          -      -        0     0.0000        4          -
+    3   *   0.0000     0.0000   0.0000      0   0.0000     0.0000      0        0     0.0000        0 4939484160
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DESIGN QOR 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS   R2RTNS    NSV       WHV        THV    NHV  MaxTrnV   MaxTranC  MaxCapV    Leakage         Area    InstCnt     BufCnt     InvCnt
+    *   *   0.0000     0.0000   0.0000      0   0.0000     0.0000      0        0     0.0000        4 4939484160     47420.48      13664        946        979
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Place-opt final QoR Summary         WNS        TNS   R2RTNS    NSV      WHV        THV    NHV  MaxTrnV  MaxCapV    Leakage         Area    InstCnt
+Place-opt final QoR Summary      0.0000     0.0000   0.0000      0   0.0000     0.0000      0        0        4 4939484160     47420.48      13664
+
+Place-opt command complete                CPU:   129 s (  0.04 hr )  ELAPSE:   131 s (  0.04 hr )  MEM-PEAK:  1086 MB
+Place-opt command statistics  CPU=89 sec (0.02 hr) ELAPSED=90 sec (0.02 hr) MEM-PEAK=1.061 GB
+Information: The net parasitics of block cv32e40p_top are cleared. (TIM-123)
+INFO: End environment monitoring: recipes
+INFO: Restored 0 timer status, 16 app options, 0 tcl gvars, 0 env vars
+Information: >>>>>>> 6 unique error and warning message tags while observing fusion: (MSG-3100)
+Information: #prnt #trgr #lmt    Tag  Level     Format (or last printed message)                                (MSG-3036)
+Information:     9     6  0 PDC-003   WARNING   Warning: Routing direction of metal layer PO is neither "hor... (MSG-3032)
+Information:     3     2  0 LGL-404   WARNING   Warning: auto_stagger is enabled in router for via ladder, b... (MSG-3032)
+Information:     1     1  0 OPT-035   WARNING   Warning: Power app option opt.power.effort has been deprecat... (MSG-3032)
+Information:     8     7  0 OPT-070   WARNING   Warning: Cannot find any default max transition constraint o... (MSG-3032)
+Information:     1     1  0 OPT-200   WARNING   Warning: No tie cell is available for constant fixing. (OPT-... (MSG-3032)
+Information:     9     8  0 OPT-902   WARNING   Warning: No clock routing rules were specified. Use set_cloc... (MSG-3032)
+Information:    31    25  0        6  <------   Total sum of messages (MSG-3038)
+Information: >>>>>>> Summary: 25 error&warning MSGs observed during fusion (MSG-3103)
+Information: Running auto PG connection. (NDM-099)
+INFO: End environment monitoring: UCF
+INFO: Restored 0 timer status, 131 app options, 0 tcl gvars, 0 env vars
+
+Information: Runtime Summary (All Commands) (FLW-9000)
+----------------------------------------------------------------------------
+    Elapse (Hrs)   Elapse (%)       CPU/Elapse       Category
+----------------------------------------------------------------------------
+      0.03           79.3%             1.0           Other 
+      0.00           10.9%             1.0           Placement 
+      0.00            4.8%             1.0           Global Route 
+      0.00            3.6%             1.0           Legalize 
+      0.00            1.3%             1.0           Full Timing Update 
+      0.00            0.0%             1.0           DFT Opt 
+      0.00            0.0%             0.6           Init 
+      0.00            0.0%             0.9           RC Refresh 
+----------------------------------------------------------------------------
+      0.03          100.0%             1.0           Total 
+----------------------------------------------------------------------------
+
+Host Options:
+-------------
+Max cores: 1
+
+Machine Spec:
+-------------
+INTEL(R) XEON(R) GOLD 6544Y / 64 CPUs  
+Sockets: 2, Cores: 16, HT/SMT, not-VM
+----------------------------------------------------------------------------
+
+Information: Running auto PG connection. (NDM-099)
+Information: Ending   'place_opt' (FLW-8001)
+Information: Time: 2026-12-10 21:45:31 / Session:  00:02:11 / Command:  00:02:00 / CPU:  00:01:59 / Memory: 1087 MB (FLW-8100)
+Information: Starting 'legalize_placement' (FLW-8000)
+Information: Time: 2026-12-10 21:45:31 / Session:  00:02:11 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 1087 MB (FLW-8100)
+Information: Initializing classic cellmap without advanced rules enabled and without NPLDRC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : true
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.1667 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+
+Warning: Routing direction of metal layer CO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+Information: Reading PG structure for 'cv32e40p.dlib:cv32e40p_placement.design'. (NPLDRC-003)
+NPLDRC: Read 101 libCell Equivalence info from file
+Connection checks for layer M2: blocked_pin pin_access_default track_none pin_extend0
+Connection checks for layer M3: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M4: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M5: blocked_pin pin_access_default track_none pin_extend1
+
+NPLDRC app_option (user set) values:
+---------------------------------------
+
+
+---------------------------------------
+
+---------------------------------------
+Warning: auto_stagger is enabled in router for via ladder, but it is not enabled in legalizer. (LGL-404)
+=====> Processed 106 ref cells (8 fillers) from library
+Design has no advanced rules
+Checking legality
+Checking cell legality:
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Sorting rows.
+Checking spacing rule legality.
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Checking packing rule legality.
+
+
+****************************************
+  Report : Legality
+****************************************
+
+VIOLATIONS BY CATEGORY:
+   MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+         0          0          0  Two objects overlap.
+         0          0          0  A cell violates a pnet.
+         0          0          0  A cell is illegal at a site.
+         0          0          0  A cell is not aligned with a site.
+         0          0          0  A cell has an illegal orientation.
+         0          0          0  A cell spacing rule is violated.
+         0          0          0  A layer rule is violated.
+         0          0          0  A cell is in the wrong region.
+         0          0          0  Two cells violate cts margins.
+         0          0          0  Two cells violate coloring.
+
+         0          0          0  TOTAL
+
+TOTAL 0 Violations.
+
+VIOLATIONS BY SUBCATEGORY:
+     MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+
+         0          0          0    Two objects overlap.
+           0          0          0    Two cells overlap.
+           0          0          0    Two cells have overlapping keepout margins.
+           0          0          0    A cell overlaps a blockage.
+           0          0          0    A cell keepout margin overlaps a blockage.
+
+         0          0          0    A cell violates a pnet.
+
+         0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates pin-track alignment rules.
+           0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates legal index rule.
+           0          0          0    A cell has the wrong variant for its location.
+
+         0          0          0    A cell is not aligned with a site.
+           0          0          0    A cell is not aligned with the base site.
+           0          0          0    A cell is not aligned with an overlaid site.
+
+         0          0          0    A cell has an illegal orientation.
+
+         0          0          0    A cell spacing rule is violated.
+           0          0          0    A spacing rule is violated in a row.
+           0          0          0    A spacing rule is violated between adjacent rows.
+           0          0          0    A cell violates vertical abutment rule.
+           0          0          0    A cell violates metal spacing rule.
+
+         0          0          0    A layer rule is violated.
+           0          0          0    A layer VTH rule is violated.
+           0          0          0    A layer OD rule is violated.
+           0          0          0    A layer OD max-width rule is violated.
+           0          0          0    A layer ALL_OD corner rule is violated.
+           0          0          0    A layer max-vertical-length rule is violated.
+           0          0          0    A layer TPO rule is violated.
+           0          0          0    Filler cell insertion cannot satisfy layer rules.
+
+         0          0          0    A cell is in the wrong region.
+           0          0          0    A cell is outside its hard bound.
+           0          0          0    A cell is in the wrong voltage area.
+           0          0          0    A cell violates an exclusive movebound.
+
+         0          0          0    Two cells violate cts margins.
+
+         0          0          0    Two cells violate coloring.
+
+NPLDRC: Processed 101 libCells; 100 unique
+NPLDRC: 101 LibCell Equivalence info written to file
+Information: Legalizing 0 cells and 13664 out of total 13664 cells will remain unchanged during legalization
+Information: There is no moveable violation found in incremental mode, skip legalization.
+Legalization succeeded.
+Total Legalizer CPU: 0.835
+----------------------------------------------------------------
+Information: Ending   'legalize_placement' (FLW-8001)
+Information: Time: 2026-12-10 21:45:32 / Session:  00:02:12 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 1087 MB (FLW-8100)
+Information: Starting 'update_timing' (FLW-8000)
+Information: Time: 2026-12-10 21:45:32 / Session:  00:02:12 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 1087 MB (FLW-8100)
+Information: The command 'update_timing' cleared the undo history. (UNDO-016)
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p.dlib:cv32e40p_placement.design'. (TIM-125)
+Information: Design Average RC for design cv32e40p_placement  (NEX-011)
+Information: r = 1.787806 ohm/um, via_r = 0.488380 ohm/cut, c = 0.077952 ff/um, cc = 0.000000 ff/um (X dir) (NEX-017)
+Information: r = 1.785714 ohm/um, via_r = 0.601315 ohm/cut, c = 0.091012 ff/um, cc = 0.000000 ff/um (Y dir) (NEX-017)
+Information: The RC mode used is VR for design 'cv32e40p_top'. (NEX-022)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 14522, routed nets = 0, across physical hierarchy nets = 0, parasitics cached nets = 14521, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+Information: Ending   'update_timing' (FLW-8001)
+Information: Time: 2026-12-10 21:45:34 / Session:  00:02:14 / Command:  00:00:02 / CPU:  00:00:02 / Memory: 1087 MB (FLW-8100)
+ECO max_cap: core_i/A18310 (AND2X4_RVT) sem versão maior; ignorada.
+ECO max_cap: core_i/HFSBUF_396_25958 NBUFFX2_RVT -> NBUFFX4_RVT
+ECO max_cap: core_i/id_stage_i/alu_operator_ex_o_reg[5] SDFFARX1_RVT -> SDFFARX2_RVT
+ECO max_cap: core_i/id_stage_i/register_file_i/gen_clock_gate[12].clock_gate_i/clk_en_reg LATCHX1_RVT -> LATCHX2_RVT
+ECO max_cap: iteração 1, 3 célula(s) trocada(s).
+Information: Starting 'update_timing' (FLW-8000)
+Information: Time: 2026-12-10 21:45:35 / Session:  00:02:15 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 1087 MB (FLW-8100)
+Information: The command 'update_timing' cleared the undo history. (UNDO-016)
+Information: Ending   'update_timing' (FLW-8001)
+Information: Time: 2026-12-10 21:45:35 / Session:  00:02:15 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 1087 MB (FLW-8100)
+ECO max_cap: core_i/A18310 (AND2X4_RVT) sem versão maior; ignorada.
+ECO max_cap: iteração 2, 0 célula(s) trocada(s).
+Information: Starting 'legalize_placement' (FLW-8000)
+Information: Time: 2026-12-10 21:45:35 / Session:  00:02:15 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 1087 MB (FLW-8100)
+Information: Initializing classic cellmap without advanced rules enabled and without NPLDRC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : true
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0311 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+
+Warning: Routing direction of metal layer CO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+Information: Reading PG structure for 'cv32e40p.dlib:cv32e40p_placement.design'. (NPLDRC-003)
+NPLDRC: Read 101 libCell Equivalence info from file
+Connection checks for layer M2: blocked_pin pin_access_default track_none pin_extend0
+Connection checks for layer M3: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M4: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M5: blocked_pin pin_access_default track_none pin_extend1
+
+NPLDRC app_option (user set) values:
+---------------------------------------
+
+
+---------------------------------------
+
+---------------------------------------
+Warning: auto_stagger is enabled in router for via ladder, but it is not enabled in legalizer. (LGL-404)
+=====> Processed 107 ref cells (8 fillers) from library
+Design has no advanced rules
+Checking legality
+Checking cell legality:
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Sorting rows.
+Checking spacing rule legality.
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Checking packing rule legality.
+
+
+****************************************
+  Report : Legality
+****************************************
+
+VIOLATIONS BY CATEGORY:
+   MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+         2          0          0  Two objects overlap.
+         0          0          0  A cell violates a pnet.
+         0          0          0  A cell is illegal at a site.
+         0          0          0  A cell is not aligned with a site.
+         0          0          0  A cell has an illegal orientation.
+         0          0          0  A cell spacing rule is violated.
+         0          0          0  A layer rule is violated.
+         0          0          0  A cell is in the wrong region.
+         0          0          0  Two cells violate cts margins.
+         0          0          0  Two cells violate coloring.
+
+         2          0          0  TOTAL
+
+TOTAL 2 Violations.
+
+VIOLATIONS BY SUBCATEGORY:
+     MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+
+         2          0          0    Two objects overlap.
+           2          0          0    Two cells overlap.
+           0          0          0    Two cells have overlapping keepout margins.
+           0          0          0    A cell overlaps a blockage.
+           0          0          0    A cell keepout margin overlaps a blockage.
+
+         0          0          0    A cell violates a pnet.
+
+         0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates pin-track alignment rules.
+           0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates legal index rule.
+           0          0          0    A cell has the wrong variant for its location.
+
+         0          0          0    A cell is not aligned with a site.
+           0          0          0    A cell is not aligned with the base site.
+           0          0          0    A cell is not aligned with an overlaid site.
+
+         0          0          0    A cell has an illegal orientation.
+
+         0          0          0    A cell spacing rule is violated.
+           0          0          0    A spacing rule is violated in a row.
+           0          0          0    A spacing rule is violated between adjacent rows.
+           0          0          0    A cell violates vertical abutment rule.
+           0          0          0    A cell violates metal spacing rule.
+
+         0          0          0    A layer rule is violated.
+           0          0          0    A layer VTH rule is violated.
+           0          0          0    A layer OD rule is violated.
+           0          0          0    A layer OD max-width rule is violated.
+           0          0          0    A layer ALL_OD corner rule is violated.
+           0          0          0    A layer max-vertical-length rule is violated.
+           0          0          0    A layer TPO rule is violated.
+           0          0          0    Filler cell insertion cannot satisfy layer rules.
+
+         0          0          0    A cell is in the wrong region.
+           0          0          0    A cell is outside its hard bound.
+           0          0          0    A cell is in the wrong voltage area.
+           0          0          0    A cell violates an exclusive movebound.
+
+         0          0          0    Two cells violate cts margins.
+
+         0          0          0    Two cells violate coloring.
+
+NPLDRC: Processed 101 libCells; 100 unique
+NPLDRC: 101 LibCell Equivalence info written to file
+Information: Legalizing 4 cells and 13660 out of total 13664 cells will remain unchanged during legalization
+nplDplc2Placer::setParam(effort,1)
+nplDplc2Placer::setParam(debug,0)
+nplDplc2Placer::setParam(site_check,2)
+nplDplc2Placer::setParam(app_firm_wgt,0)
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+
+Warning: Routing direction of metal layer CO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+Information: Reading PG structure for 'cv32e40p.dlib:cv32e40p_placement.design'. (NPLDRC-003)
+NPLDRC: Read 101 libCell Equivalence info from file
+Connection checks for layer M2: blocked_pin pin_access_default track_none pin_extend0
+Connection checks for layer M3: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M4: blocked_pin pin_access_default track_none pin_extend1
+Connection checks for layer M5: blocked_pin pin_access_default track_none pin_extend1
+
+NPLDRC app_option (user set) values:
+---------------------------------------
+
+
+---------------------------------------
+
+---------------------------------------
+Warning: auto_stagger is enabled in router for via ladder, but it is not enabled in legalizer. (LGL-404)
+
+Legalizing Top Level Design cv32e40p_top ... 
+Information: Initializing classic cellmap without advanced rules enabled and without NPLDRC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : true
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0303 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+=====> Processed 107 ref cells (8 fillers) from library
+
+Bounds/Regions In This Design:
+        Area    Num Cells  Exclusive Name
+ (square um)
+     74565.8        13664        Yes DEFAULT_VA
+
+Starting legalizer.
+Warning: There is high fragmentation caused by many blockages or fixed cells.
+	The median subrow width (space between blockages) is 25 sites
+	and the median cell width is 22 sites. This makes it difficult for
+	the legalizer to pack in the cells and can result in high
+	displacements and long runtimes.
+Please look for the GIF files that are written out at the end of
+	legalization to see the impact of the fragmentation.
+Warning: Exclusive bound 'DEFAULT' has no cells.
+Optimizing Exclusive Bound 'DEFAULT_VA' (2/2)
+Warning: There is high fragmentation caused by many blockages or fixed cells.
+	The median subrow width (space between blockages) is 25 sites
+	and the median cell width is 22 sites. This makes it difficult for
+	the legalizer to pack in the cells and can result in high
+	displacements and long runtimes.
+Please look for the GIF files that are written out at the end of
+	legalization to see the impact of the fragmentation.
+    Done Exclusive Bound 'DEFAULT_VA' (2/2) (0 sec)
+Writing GIF plot to file './legalizer_debug_plots/cv32e40p_placement_SITE_unit.001-0001-max_displacements.gif'.
+Writing GIF plot to file './legalizer_debug_plots/cv32e40p_placement_SITE_unit.001-0002-colored_displacements.gif'.
+Legalization complete (0 total sec)
+
+****************************************
+  Report : Placement Attempts
+  Site   : unit
+****************************************
+
+number of cells:                  13664
+number of references:               107
+number of site rows:                163
+number of locations attempted:       28
+number of locations failed:           0  (0.0%)
+
+Legality of references at locations:
+0 references had failures.
+
+Legality of references in rows:
+0 references had row failures.
+
+****************************************
+  Report : Cell Displacements
+****************************************
+
+number of cells aggregated:           4 (78 total sites)
+avg row height over cells:        1.672 um
+rms cell displacement:            0.578 um ( 0.35 row height)
+rms weighted cell displacement:   0.578 um ( 0.35 row height)
+max cell displacement:            1.679 um ( 1.00 row height)
+avg cell displacement:            0.320 um ( 0.19 row height)
+avg weighted cell displacement:   0.320 um ( 0.19 row height)
+number of cells moved:                2
+number of large displacements:        0
+large displacement threshold:     3.000 row height
+
+Displacements of worst 4 cells:
+Cell: core_i/ZBUF_17_inst_28337 (NBUFFX2_RVT)
+  Input location: (77.76,270.8)
+  Legal location: (77.608,272.472)
+  Displacement:   1.679 um ( 1.00 row height)
+Cell: core_i/id_stage_i/alu_operator_ex_o_reg[5] (SDFFARX2_RVT)
+  Input location: (165.312,192.216)
+  Legal location: (165.008,192.216)
+  Displacement:   0.304 um ( 0.18 row height)
+Cell: ZBUF_4_inst_28609 (NBUFFX4_RVT)
+  Input location: (170.784,192.216)
+  Legal location: (170.784,192.216)
+  Displacement:   0.000 um ( 0.00 row height)
+Cell: core_i/id_stage_i/register_file_i/gen_clock_gate[12].clock_gate_i/clk_en_reg (LATCHX2_RVT)
+  Input location: (74.72,270.8)
+  Legal location: (74.72,270.8)
+  Displacement:   0.000 um ( 0.00 row height)
+
+NPLDRC: Processed 101 libCells; 100 unique
+NPLDRC: 101 LibCell Equivalence info written to file
+Legalization succeeded.
+Total Legalizer CPU: 1.228
+Total Legalizer Wall Time: 1.231
+----------------------------------------------------------------
+Information: Ending   'legalize_placement' (FLW-8001)
+Information: Time: 2026-12-10 21:45:36 / Session:  00:02:16 / Command:  00:00:01 / CPU:  00:00:01 / Memory: 1087 MB (FLW-8100)
+Information: Connecting to PG and tie pins in automatic mode. (MV-396)
+****************************************
+Report : Power/Ground Connection Summary
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:45:36 2026
+****************************************
+P/G net name                  P/G pin count(previous/current)
+--------------------------------------------------------------------------------
+Power net VDD                 13664/13664
+Ground net VSS                13664/13664
+--------------------------------------------------------------------------------
+Information: connections of 0 power/ground pin(s) are created or changed. (MV-382)
+
+****************************************
+Report : Data Mismatches
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:45:53 2026
+****************************************
+No mismatches exist on the design.
+Information: Fill shapes with 'active_fill' purpose will be skipped from output DEF. (DEFW-032)
+Information: Creating dummy net '_dummynet0' for unconnected port 'pulp_clock_en_i'. (DEFW-006)
+Information: Creating dummy net '_dummynet1' for unconnected port 'boot_addr_i[1]'. (DEFW-006)
+Information: Creating dummy net '_dummynet2' for unconnected port 'boot_addr_i[0]'. (DEFW-006)
+Information: Creating dummy net '_dummynet3' for unconnected port 'mtvec_addr_i[7]'. (DEFW-006)
+Information: Creating dummy net '_dummynet4' for unconnected port 'mtvec_addr_i[6]'. (DEFW-006)
+Information: Creating dummy net '_dummynet5' for unconnected port 'mtvec_addr_i[5]'. (DEFW-006)
+Information: Creating dummy net '_dummynet6' for unconnected port 'mtvec_addr_i[4]'. (DEFW-006)
+Information: Creating dummy net '_dummynet7' for unconnected port 'mtvec_addr_i[3]'. (DEFW-006)
+Information: Creating dummy net '_dummynet8' for unconnected port 'mtvec_addr_i[2]'. (DEFW-006)
+Information: Creating dummy net '_dummynet9' for unconnected port 'mtvec_addr_i[1]'. (DEFW-006)
+Information: Creating dummy net '_dummynet10' for unconnected port 'mtvec_addr_i[0]'. (DEFW-006)
+Information: Creating dummy net '_dummynet11' for unconnected port 'dm_halt_addr_i[1]'. (DEFW-006)
+Information: Creating dummy net '_dummynet12' for unconnected port 'dm_halt_addr_i[0]'. (DEFW-006)
+Information: Creating dummy net '_dummynet13' for unconnected port 'dm_exception_addr_i[1]'. (DEFW-006)
+Information: Creating dummy net '_dummynet14' for unconnected port 'dm_exception_addr_i[0]'. (DEFW-006)
+Information: Creating dummy net '_dummynet15' for unconnected port 'irq_i[15]'. (DEFW-006)
+Information: Creating dummy net '_dummynet16' for unconnected port 'irq_i[14]'. (DEFW-006)
+Information: Creating dummy net '_dummynet17' for unconnected port 'irq_i[13]'. (DEFW-006)
+Information: Creating dummy net '_dummynet18' for unconnected port 'irq_i[12]'. (DEFW-006)
+Information: Creating dummy net '_dummynet19' for unconnected port 'irq_i[10]'. (DEFW-006)
+Information: Creating dummy net '_dummynet20' for unconnected port 'irq_i[9]'. (DEFW-006)
+Information: Creating dummy net '_dummynet21' for unconnected port 'irq_i[8]'. (DEFW-006)
+Information: Creating dummy net '_dummynet22' for unconnected port 'irq_i[6]'. (DEFW-006)
+Information: Creating dummy net '_dummynet23' for unconnected port 'irq_i[5]'. (DEFW-006)
+Information: Creating dummy net '_dummynet24' for unconnected port 'irq_i[4]'. (DEFW-006)
+Information: Creating dummy net '_dummynet25' for unconnected port 'irq_i[2]'. (DEFW-006)
+Information: Creating dummy net '_dummynet26' for unconnected port 'irq_i[1]'. (DEFW-006)
+Information: Creating dummy net '_dummynet27' for unconnected port 'irq_i[0]'. (DEFW-006)
+---------------------------------------
+Number of Written DEF Constructs
+---------------------------------------
+VERSION                        : 1
+DIVIDERCHAR                    : 1
+BUSBITCHARS                    : 1
+DESIGN                         : 1
+UNITS                          : 1
+PROPERTYDEFINITIONS            : 1
+DIEAREA                        : 1
+ROW                            : 163
+TRACKS                         : 20
+VIAS                           : 19
+NONDEFAULTRULES                : 1
+COMPONENTS                     : 13664
+PINS                           : 381
+PINPROPERTIES                  : 379
+BLOCKAGES                      : 18
+SPECIALNETS                    : 2
+NETS                           : 14523
+Information: The command 'save_block' cleared the undo history. (UNDO-016)
+Information: Saving block 'cv32e40p.dlib:cv32e40p_placement.design'
+Saving library 'cv32e40p.dlib'
+********************************************************************************
+INFO: O PLACEMENT de cv32e40p foi concluído.
+********************************************************************************
+Information: 8889 out of 8899 POW-046 messages were not printed due to limit 10 (after 'source' at run_placement.tcl:1) (MSG-3913)
+Information: 563 out of 573 POW-069 messages were not printed due to limit 10 (after 'source' at run_placement.tcl:1) (MSG-3913)
+exit
+Maximum memory usage for this session: 1212.91 MB
+Maximum memory usage for this session including child processes: 1212.91 MB
+CPU usage for this session:    152 seconds (  0.04 hours)
+Elapsed time for this session:    154 seconds (  0.04 hours)
+Thank you for using Fusion Compiler.

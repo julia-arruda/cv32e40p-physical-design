@@ -1,0 +1,1678 @@
+Warning: Scenario func_ff is not configured for setup analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 10
+        -report_by design
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 19:21:24 2026
+****************************************
+
+  Startpoint: core_i/cs_registers_i/mhpmcounter_q_reg[0][0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmcounter_q_reg[0][63] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ss
+  Scenario: func_ss
+  Path Group: clk_i
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][0]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][0]/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/add_1387/U0/U_0/Y (INVX1_RVT)
+                                                   0.01      0.01 f
+  core_i/cs_registers_i/add_1387/U0/U_1/Y (INVX1_RVT)
+                                                   0.02      0.03 r
+  core_i/cs_registers_i/add_1387/U0/U_2/CO (FADDX1_RVT)
+                                                   0.09      0.13 r
+  core_i/cs_registers_i/add_1387/U0/U_4/CO (FADDX1_RVT)
+                                                   0.10      0.23 r
+  core_i/cs_registers_i/add_1387/U0/U_7/CO (FADDX1_RVT)
+                                                   0.10      0.33 r
+  core_i/cs_registers_i/add_1387/U0/U_9/CO (FADDX1_RVT)
+                                                   0.10      0.43 r
+  core_i/cs_registers_i/add_1387/U0/U_12/CO (FADDX1_RVT)
+                                                   0.10      0.53 r
+  core_i/cs_registers_i/add_1387/U0/U_14/CO (FADDX1_RVT)
+                                                   0.10      0.63 r
+  core_i/cs_registers_i/add_1387/U0/U_17/CO (FADDX1_RVT)
+                                                   0.10      0.73 r
+  core_i/cs_registers_i/add_1387/U0/U_19/CO (FADDX1_RVT)
+                                                   0.10      0.83 r
+  core_i/cs_registers_i/add_1387/U0/U_22/CO (FADDX1_RVT)
+                                                   0.10      0.93 r
+  core_i/cs_registers_i/add_1387/U0/U_24/CO (FADDX1_RVT)
+                                                   0.10      1.03 r
+  core_i/cs_registers_i/add_1387/U0/U_27/CO (FADDX1_RVT)
+                                                   0.10      1.13 r
+  core_i/cs_registers_i/add_1387/U0/U_29/CO (FADDX1_RVT)
+                                                   0.10      1.23 r
+  core_i/cs_registers_i/add_1387/U0/U_32/CO (FADDX1_RVT)
+                                                   0.10      1.33 r
+  core_i/cs_registers_i/add_1387/U0/U_34/CO (FADDX1_RVT)
+                                                   0.10      1.43 r
+  core_i/cs_registers_i/add_1387/U0/U_37/CO (FADDX1_RVT)
+                                                   0.10      1.53 r
+  core_i/cs_registers_i/add_1387/U0/U_39/CO (FADDX1_RVT)
+                                                   0.10      1.63 r
+  core_i/cs_registers_i/add_1387/U0/U_42/CO (FADDX1_RVT)
+                                                   0.10      1.73 r
+  core_i/cs_registers_i/add_1387/U0/U_44/CO (FADDX1_RVT)
+                                                   0.10      1.84 r
+  core_i/cs_registers_i/add_1387/U0/U_47/CO (FADDX1_RVT)
+                                                   0.10      1.94 r
+  core_i/cs_registers_i/add_1387/U0/U_49/CO (FADDX1_RVT)
+                                                   0.10      2.04 r
+  core_i/cs_registers_i/add_1387/U0/U_52/CO (FADDX1_RVT)
+                                                   0.10      2.14 r
+  core_i/cs_registers_i/add_1387/U0/U_54/CO (FADDX1_RVT)
+                                                   0.10      2.24 r
+  core_i/cs_registers_i/add_1387/U0/U_57/CO (FADDX1_RVT)
+                                                   0.10      2.34 r
+  core_i/cs_registers_i/add_1387/U0/U_59/CO (FADDX1_RVT)
+                                                   0.10      2.44 r
+  core_i/cs_registers_i/add_1387/U0/U_62/CO (FADDX1_RVT)
+                                                   0.10      2.54 r
+  core_i/cs_registers_i/add_1387/U0/U_64/CO (FADDX1_RVT)
+                                                   0.10      2.64 r
+  core_i/cs_registers_i/add_1387/U0/U_67/CO (FADDX1_RVT)
+                                                   0.10      2.74 r
+  core_i/cs_registers_i/add_1387/U0/U_69/CO (FADDX1_RVT)
+                                                   0.10      2.84 r
+  core_i/cs_registers_i/add_1387/U0/U_72/CO (FADDX1_RVT)
+                                                   0.10      2.94 r
+  core_i/cs_registers_i/add_1387/U0/U_74/CO (FADDX1_RVT)
+                                                   0.10      3.04 r
+  core_i/cs_registers_i/add_1387/U0/U_77/CO (FADDX1_RVT)
+                                                   0.10      3.14 r
+  core_i/cs_registers_i/add_1387/U0/U_79/CO (FADDX1_RVT)
+                                                   0.10      3.24 r
+  core_i/cs_registers_i/add_1387/U0/U_82/CO (FADDX1_RVT)
+                                                   0.10      3.34 r
+  core_i/cs_registers_i/add_1387/U0/U_84/CO (FADDX1_RVT)
+                                                   0.10      3.44 r
+  core_i/cs_registers_i/add_1387/U0/U_87/CO (FADDX1_RVT)
+                                                   0.10      3.54 r
+  core_i/cs_registers_i/add_1387/U0/U_89/CO (FADDX1_RVT)
+                                                   0.10      3.65 r
+  core_i/cs_registers_i/add_1387/U0/U_92/CO (FADDX1_RVT)
+                                                   0.10      3.75 r
+  core_i/cs_registers_i/add_1387/U0/U_94/CO (FADDX1_RVT)
+                                                   0.10      3.85 r
+  core_i/cs_registers_i/add_1387/U0/U_97/CO (FADDX1_RVT)
+                                                   0.10      3.95 r
+  core_i/cs_registers_i/add_1387/U0/U_99/CO (FADDX1_RVT)
+                                                   0.10      4.05 r
+  core_i/cs_registers_i/add_1387/U0/U_102/CO (FADDX1_RVT)
+                                                   0.10      4.15 r
+  core_i/cs_registers_i/add_1387/U0/U_104/CO (FADDX1_RVT)
+                                                   0.10      4.25 r
+  core_i/cs_registers_i/add_1387/U0/U_107/CO (FADDX1_RVT)
+                                                   0.10      4.35 r
+  core_i/cs_registers_i/add_1387/U0/U_109/CO (FADDX1_RVT)
+                                                   0.10      4.45 r
+  core_i/cs_registers_i/add_1387/U0/U_112/CO (FADDX1_RVT)
+                                                   0.10      4.55 r
+  core_i/cs_registers_i/add_1387/U0/U_114/CO (FADDX1_RVT)
+                                                   0.10      4.65 r
+  core_i/cs_registers_i/add_1387/U0/U_117/CO (FADDX1_RVT)
+                                                   0.10      4.75 r
+  core_i/cs_registers_i/add_1387/U0/U_119/CO (FADDX1_RVT)
+                                                   0.10      4.85 r
+  core_i/cs_registers_i/add_1387/U0/U_122/CO (FADDX1_RVT)
+                                                   0.10      4.95 r
+  core_i/cs_registers_i/add_1387/U0/U_124/CO (FADDX1_RVT)
+                                                   0.10      5.05 r
+  core_i/cs_registers_i/add_1387/U0/U_127/CO (FADDX1_RVT)
+                                                   0.10      5.15 r
+  core_i/cs_registers_i/add_1387/U0/U_129/CO (FADDX1_RVT)
+                                                   0.10      5.25 r
+  core_i/cs_registers_i/add_1387/U0/U_132/CO (FADDX1_RVT)
+                                                   0.10      5.35 r
+  core_i/cs_registers_i/add_1387/U0/U_134/CO (FADDX1_RVT)
+                                                   0.10      5.46 r
+  core_i/cs_registers_i/add_1387/U0/U_137/CO (FADDX1_RVT)
+                                                   0.10      5.56 r
+  core_i/cs_registers_i/add_1387/U0/U_139/CO (FADDX1_RVT)
+                                                   0.10      5.66 r
+  core_i/cs_registers_i/add_1387/U0/U_142/CO (FADDX1_RVT)
+                                                   0.10      5.76 r
+  core_i/cs_registers_i/add_1387/U0/U_144/CO (FADDX1_RVT)
+                                                   0.10      5.86 r
+  core_i/cs_registers_i/add_1387/U0/U_147/CO (FADDX1_RVT)
+                                                   0.10      5.96 r
+  core_i/cs_registers_i/add_1387/U0/U_149/CO (FADDX1_RVT)
+                                                   0.10      6.06 r
+  core_i/cs_registers_i/add_1387/U0/U_152/CO (FADDX1_RVT)
+                                                   0.10      6.16 r
+  core_i/cs_registers_i/add_1387/U0/U_154/CO (FADDX1_RVT)
+                                                   0.10      6.26 r
+  core_i/cs_registers_i/add_1387/U0/U_157/CO (FADDX1_RVT)
+                                                   0.10      6.36 r
+  core_i/cs_registers_i/add_1387/U0/U_159/S (FADDX1_RVT)
+                                                   0.15      6.51 f
+  core_i/cs_registers_i/C14647/Z[31] (*SELECT_OP.2_32_2_1_32_65)
+                                                   0.00      6.51 f ~
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][63]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      6.51 f
+  data arrival time                                          6.51
+
+  clock clk_i (rise edge)                          5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][63]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      5.00 r
+  library setup time                              -0.00      5.00
+  data required time                                         5.00
+  ------------------------------------------------------------------------
+  data required time                                         5.00
+  data arrival time                                         -6.51
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -1.51
+
+
+
+  Startpoint: core_i/cs_registers_i/mhpmcounter_q_reg[2][0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmcounter_q_reg[2][63] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ss
+  Scenario: func_ss
+  Path Group: clk_i
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][0]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][0]/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/add_1387_G3/U0/U_0/Y (INVX1_RVT)
+                                                   0.01      0.01 f
+  core_i/cs_registers_i/add_1387_G3/U0/U_1/Y (INVX1_RVT)
+                                                   0.02      0.03 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_2/CO (FADDX1_RVT)
+                                                   0.09      0.13 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_4/CO (FADDX1_RVT)
+                                                   0.10      0.23 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_7/CO (FADDX1_RVT)
+                                                   0.10      0.33 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_9/CO (FADDX1_RVT)
+                                                   0.10      0.43 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_12/CO (FADDX1_RVT)
+                                                   0.10      0.53 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_14/CO (FADDX1_RVT)
+                                                   0.10      0.63 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_17/CO (FADDX1_RVT)
+                                                   0.10      0.73 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_19/CO (FADDX1_RVT)
+                                                   0.10      0.83 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_22/CO (FADDX1_RVT)
+                                                   0.10      0.93 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_24/CO (FADDX1_RVT)
+                                                   0.10      1.03 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_27/CO (FADDX1_RVT)
+                                                   0.10      1.13 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_29/CO (FADDX1_RVT)
+                                                   0.10      1.23 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_32/CO (FADDX1_RVT)
+                                                   0.10      1.33 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_34/CO (FADDX1_RVT)
+                                                   0.10      1.43 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_37/CO (FADDX1_RVT)
+                                                   0.10      1.53 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_39/CO (FADDX1_RVT)
+                                                   0.10      1.63 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_42/CO (FADDX1_RVT)
+                                                   0.10      1.73 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_44/CO (FADDX1_RVT)
+                                                   0.10      1.84 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_47/CO (FADDX1_RVT)
+                                                   0.10      1.94 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_49/CO (FADDX1_RVT)
+                                                   0.10      2.04 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_52/CO (FADDX1_RVT)
+                                                   0.10      2.14 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_54/CO (FADDX1_RVT)
+                                                   0.10      2.24 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_57/CO (FADDX1_RVT)
+                                                   0.10      2.34 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_59/CO (FADDX1_RVT)
+                                                   0.10      2.44 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_62/CO (FADDX1_RVT)
+                                                   0.10      2.54 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_64/CO (FADDX1_RVT)
+                                                   0.10      2.64 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_67/CO (FADDX1_RVT)
+                                                   0.10      2.74 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_69/CO (FADDX1_RVT)
+                                                   0.10      2.84 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_72/CO (FADDX1_RVT)
+                                                   0.10      2.94 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_74/CO (FADDX1_RVT)
+                                                   0.10      3.04 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_77/CO (FADDX1_RVT)
+                                                   0.10      3.14 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_79/CO (FADDX1_RVT)
+                                                   0.10      3.24 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_82/CO (FADDX1_RVT)
+                                                   0.10      3.34 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_84/CO (FADDX1_RVT)
+                                                   0.10      3.44 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_87/CO (FADDX1_RVT)
+                                                   0.10      3.54 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_89/CO (FADDX1_RVT)
+                                                   0.10      3.65 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_92/CO (FADDX1_RVT)
+                                                   0.10      3.75 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_94/CO (FADDX1_RVT)
+                                                   0.10      3.85 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_97/CO (FADDX1_RVT)
+                                                   0.10      3.95 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_99/CO (FADDX1_RVT)
+                                                   0.10      4.05 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_102/CO (FADDX1_RVT)
+                                                   0.10      4.15 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_104/CO (FADDX1_RVT)
+                                                   0.10      4.25 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_107/CO (FADDX1_RVT)
+                                                   0.10      4.35 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_109/CO (FADDX1_RVT)
+                                                   0.10      4.45 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_112/CO (FADDX1_RVT)
+                                                   0.10      4.55 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_114/CO (FADDX1_RVT)
+                                                   0.10      4.65 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_117/CO (FADDX1_RVT)
+                                                   0.10      4.75 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_119/CO (FADDX1_RVT)
+                                                   0.10      4.85 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_122/CO (FADDX1_RVT)
+                                                   0.10      4.95 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_124/CO (FADDX1_RVT)
+                                                   0.10      5.05 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_127/CO (FADDX1_RVT)
+                                                   0.10      5.15 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_129/CO (FADDX1_RVT)
+                                                   0.10      5.25 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_132/CO (FADDX1_RVT)
+                                                   0.10      5.35 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_134/CO (FADDX1_RVT)
+                                                   0.10      5.46 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_137/CO (FADDX1_RVT)
+                                                   0.10      5.56 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_139/CO (FADDX1_RVT)
+                                                   0.10      5.66 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_142/CO (FADDX1_RVT)
+                                                   0.10      5.76 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_144/CO (FADDX1_RVT)
+                                                   0.10      5.86 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_147/CO (FADDX1_RVT)
+                                                   0.10      5.96 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_149/CO (FADDX1_RVT)
+                                                   0.10      6.06 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_152/CO (FADDX1_RVT)
+                                                   0.10      6.16 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_154/CO (FADDX1_RVT)
+                                                   0.10      6.26 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_157/CO (FADDX1_RVT)
+                                                   0.10      6.36 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_159/S (FADDX1_RVT)
+                                                   0.15      6.51 f
+  core_i/cs_registers_i/C14650/Z[31] (*SELECT_OP.2_32_2_1_32_65)
+                                                   0.00      6.51 f ~
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][63]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      6.51 f
+  data arrival time                                          6.51
+
+  clock clk_i (rise edge)                          5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][63]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      5.00 r
+  library setup time                              -0.00      5.00
+  data required time                                         5.00
+  ------------------------------------------------------------------------
+  data required time                                         5.00
+  data arrival time                                         -6.51
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -1.51
+
+
+
+  Startpoint: core_i/cs_registers_i/mhpmcounter_q_reg[3][0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmcounter_q_reg[3][63] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ss
+  Scenario: func_ss
+  Path Group: clk_i
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][0]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][0]/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/add_1387_G4/U0/U_0/Y (INVX1_RVT)
+                                                   0.01      0.01 f
+  core_i/cs_registers_i/add_1387_G4/U0/U_1/Y (INVX1_RVT)
+                                                   0.02      0.03 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_2/CO (FADDX1_RVT)
+                                                   0.09      0.13 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_4/CO (FADDX1_RVT)
+                                                   0.10      0.23 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_7/CO (FADDX1_RVT)
+                                                   0.10      0.33 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_9/CO (FADDX1_RVT)
+                                                   0.10      0.43 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_12/CO (FADDX1_RVT)
+                                                   0.10      0.53 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_14/CO (FADDX1_RVT)
+                                                   0.10      0.63 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_17/CO (FADDX1_RVT)
+                                                   0.10      0.73 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_19/CO (FADDX1_RVT)
+                                                   0.10      0.83 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_22/CO (FADDX1_RVT)
+                                                   0.10      0.93 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_24/CO (FADDX1_RVT)
+                                                   0.10      1.03 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_27/CO (FADDX1_RVT)
+                                                   0.10      1.13 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_29/CO (FADDX1_RVT)
+                                                   0.10      1.23 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_32/CO (FADDX1_RVT)
+                                                   0.10      1.33 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_34/CO (FADDX1_RVT)
+                                                   0.10      1.43 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_37/CO (FADDX1_RVT)
+                                                   0.10      1.53 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_39/CO (FADDX1_RVT)
+                                                   0.10      1.63 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_42/CO (FADDX1_RVT)
+                                                   0.10      1.73 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_44/CO (FADDX1_RVT)
+                                                   0.10      1.84 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_47/CO (FADDX1_RVT)
+                                                   0.10      1.94 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_49/CO (FADDX1_RVT)
+                                                   0.10      2.04 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_52/CO (FADDX1_RVT)
+                                                   0.10      2.14 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_54/CO (FADDX1_RVT)
+                                                   0.10      2.24 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_57/CO (FADDX1_RVT)
+                                                   0.10      2.34 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_59/CO (FADDX1_RVT)
+                                                   0.10      2.44 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_62/CO (FADDX1_RVT)
+                                                   0.10      2.54 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_64/CO (FADDX1_RVT)
+                                                   0.10      2.64 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_67/CO (FADDX1_RVT)
+                                                   0.10      2.74 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_69/CO (FADDX1_RVT)
+                                                   0.10      2.84 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_72/CO (FADDX1_RVT)
+                                                   0.10      2.94 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_74/CO (FADDX1_RVT)
+                                                   0.10      3.04 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_77/CO (FADDX1_RVT)
+                                                   0.10      3.14 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_79/CO (FADDX1_RVT)
+                                                   0.10      3.24 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_82/CO (FADDX1_RVT)
+                                                   0.10      3.34 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_84/CO (FADDX1_RVT)
+                                                   0.10      3.44 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_87/CO (FADDX1_RVT)
+                                                   0.10      3.54 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_89/CO (FADDX1_RVT)
+                                                   0.10      3.65 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_92/CO (FADDX1_RVT)
+                                                   0.10      3.75 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_94/CO (FADDX1_RVT)
+                                                   0.10      3.85 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_97/CO (FADDX1_RVT)
+                                                   0.10      3.95 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_99/CO (FADDX1_RVT)
+                                                   0.10      4.05 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_102/CO (FADDX1_RVT)
+                                                   0.10      4.15 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_104/CO (FADDX1_RVT)
+                                                   0.10      4.25 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_107/CO (FADDX1_RVT)
+                                                   0.10      4.35 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_109/CO (FADDX1_RVT)
+                                                   0.10      4.45 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_112/CO (FADDX1_RVT)
+                                                   0.10      4.55 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_114/CO (FADDX1_RVT)
+                                                   0.10      4.65 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_117/CO (FADDX1_RVT)
+                                                   0.10      4.75 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_119/CO (FADDX1_RVT)
+                                                   0.10      4.85 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_122/CO (FADDX1_RVT)
+                                                   0.10      4.95 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_124/CO (FADDX1_RVT)
+                                                   0.10      5.05 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_127/CO (FADDX1_RVT)
+                                                   0.10      5.15 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_129/CO (FADDX1_RVT)
+                                                   0.10      5.25 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_132/CO (FADDX1_RVT)
+                                                   0.10      5.35 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_134/CO (FADDX1_RVT)
+                                                   0.10      5.46 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_137/CO (FADDX1_RVT)
+                                                   0.10      5.56 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_139/CO (FADDX1_RVT)
+                                                   0.10      5.66 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_142/CO (FADDX1_RVT)
+                                                   0.10      5.76 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_144/CO (FADDX1_RVT)
+                                                   0.10      5.86 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_147/CO (FADDX1_RVT)
+                                                   0.10      5.96 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_149/CO (FADDX1_RVT)
+                                                   0.10      6.06 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_152/CO (FADDX1_RVT)
+                                                   0.10      6.16 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_154/CO (FADDX1_RVT)
+                                                   0.10      6.26 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_157/CO (FADDX1_RVT)
+                                                   0.10      6.36 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_159/S (FADDX1_RVT)
+                                                   0.15      6.51 f
+  core_i/cs_registers_i/C14653/Z[31] (*SELECT_OP.2_32_2_1_32_65)
+                                                   0.00      6.51 f ~
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][63]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      6.51 f
+  data arrival time                                          6.51
+
+  clock clk_i (rise edge)                          5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][63]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      5.00 r
+  library setup time                              -0.00      5.00
+  data required time                                         5.00
+  ------------------------------------------------------------------------
+  data required time                                         5.00
+  data arrival time                                         -6.51
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -1.51
+
+
+
+  Startpoint: core_i/cs_registers_i/mhpmcounter_q_reg[0][0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmcounter_q_reg[0][62] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ss
+  Scenario: func_ss
+  Path Group: clk_i
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][0]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][0]/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/add_1387/U0/U_0/Y (INVX1_RVT)
+                                                   0.01      0.01 f
+  core_i/cs_registers_i/add_1387/U0/U_1/Y (INVX1_RVT)
+                                                   0.02      0.03 r
+  core_i/cs_registers_i/add_1387/U0/U_2/CO (FADDX1_RVT)
+                                                   0.09      0.13 r
+  core_i/cs_registers_i/add_1387/U0/U_4/CO (FADDX1_RVT)
+                                                   0.10      0.23 r
+  core_i/cs_registers_i/add_1387/U0/U_7/CO (FADDX1_RVT)
+                                                   0.10      0.33 r
+  core_i/cs_registers_i/add_1387/U0/U_9/CO (FADDX1_RVT)
+                                                   0.10      0.43 r
+  core_i/cs_registers_i/add_1387/U0/U_12/CO (FADDX1_RVT)
+                                                   0.10      0.53 r
+  core_i/cs_registers_i/add_1387/U0/U_14/CO (FADDX1_RVT)
+                                                   0.10      0.63 r
+  core_i/cs_registers_i/add_1387/U0/U_17/CO (FADDX1_RVT)
+                                                   0.10      0.73 r
+  core_i/cs_registers_i/add_1387/U0/U_19/CO (FADDX1_RVT)
+                                                   0.10      0.83 r
+  core_i/cs_registers_i/add_1387/U0/U_22/CO (FADDX1_RVT)
+                                                   0.10      0.93 r
+  core_i/cs_registers_i/add_1387/U0/U_24/CO (FADDX1_RVT)
+                                                   0.10      1.03 r
+  core_i/cs_registers_i/add_1387/U0/U_27/CO (FADDX1_RVT)
+                                                   0.10      1.13 r
+  core_i/cs_registers_i/add_1387/U0/U_29/CO (FADDX1_RVT)
+                                                   0.10      1.23 r
+  core_i/cs_registers_i/add_1387/U0/U_32/CO (FADDX1_RVT)
+                                                   0.10      1.33 r
+  core_i/cs_registers_i/add_1387/U0/U_34/CO (FADDX1_RVT)
+                                                   0.10      1.43 r
+  core_i/cs_registers_i/add_1387/U0/U_37/CO (FADDX1_RVT)
+                                                   0.10      1.53 r
+  core_i/cs_registers_i/add_1387/U0/U_39/CO (FADDX1_RVT)
+                                                   0.10      1.63 r
+  core_i/cs_registers_i/add_1387/U0/U_42/CO (FADDX1_RVT)
+                                                   0.10      1.73 r
+  core_i/cs_registers_i/add_1387/U0/U_44/CO (FADDX1_RVT)
+                                                   0.10      1.84 r
+  core_i/cs_registers_i/add_1387/U0/U_47/CO (FADDX1_RVT)
+                                                   0.10      1.94 r
+  core_i/cs_registers_i/add_1387/U0/U_49/CO (FADDX1_RVT)
+                                                   0.10      2.04 r
+  core_i/cs_registers_i/add_1387/U0/U_52/CO (FADDX1_RVT)
+                                                   0.10      2.14 r
+  core_i/cs_registers_i/add_1387/U0/U_54/CO (FADDX1_RVT)
+                                                   0.10      2.24 r
+  core_i/cs_registers_i/add_1387/U0/U_57/CO (FADDX1_RVT)
+                                                   0.10      2.34 r
+  core_i/cs_registers_i/add_1387/U0/U_59/CO (FADDX1_RVT)
+                                                   0.10      2.44 r
+  core_i/cs_registers_i/add_1387/U0/U_62/CO (FADDX1_RVT)
+                                                   0.10      2.54 r
+  core_i/cs_registers_i/add_1387/U0/U_64/CO (FADDX1_RVT)
+                                                   0.10      2.64 r
+  core_i/cs_registers_i/add_1387/U0/U_67/CO (FADDX1_RVT)
+                                                   0.10      2.74 r
+  core_i/cs_registers_i/add_1387/U0/U_69/CO (FADDX1_RVT)
+                                                   0.10      2.84 r
+  core_i/cs_registers_i/add_1387/U0/U_72/CO (FADDX1_RVT)
+                                                   0.10      2.94 r
+  core_i/cs_registers_i/add_1387/U0/U_74/CO (FADDX1_RVT)
+                                                   0.10      3.04 r
+  core_i/cs_registers_i/add_1387/U0/U_77/CO (FADDX1_RVT)
+                                                   0.10      3.14 r
+  core_i/cs_registers_i/add_1387/U0/U_79/CO (FADDX1_RVT)
+                                                   0.10      3.24 r
+  core_i/cs_registers_i/add_1387/U0/U_82/CO (FADDX1_RVT)
+                                                   0.10      3.34 r
+  core_i/cs_registers_i/add_1387/U0/U_84/CO (FADDX1_RVT)
+                                                   0.10      3.44 r
+  core_i/cs_registers_i/add_1387/U0/U_87/CO (FADDX1_RVT)
+                                                   0.10      3.54 r
+  core_i/cs_registers_i/add_1387/U0/U_89/CO (FADDX1_RVT)
+                                                   0.10      3.65 r
+  core_i/cs_registers_i/add_1387/U0/U_92/CO (FADDX1_RVT)
+                                                   0.10      3.75 r
+  core_i/cs_registers_i/add_1387/U0/U_94/CO (FADDX1_RVT)
+                                                   0.10      3.85 r
+  core_i/cs_registers_i/add_1387/U0/U_97/CO (FADDX1_RVT)
+                                                   0.10      3.95 r
+  core_i/cs_registers_i/add_1387/U0/U_99/CO (FADDX1_RVT)
+                                                   0.10      4.05 r
+  core_i/cs_registers_i/add_1387/U0/U_102/CO (FADDX1_RVT)
+                                                   0.10      4.15 r
+  core_i/cs_registers_i/add_1387/U0/U_104/CO (FADDX1_RVT)
+                                                   0.10      4.25 r
+  core_i/cs_registers_i/add_1387/U0/U_107/CO (FADDX1_RVT)
+                                                   0.10      4.35 r
+  core_i/cs_registers_i/add_1387/U0/U_109/CO (FADDX1_RVT)
+                                                   0.10      4.45 r
+  core_i/cs_registers_i/add_1387/U0/U_112/CO (FADDX1_RVT)
+                                                   0.10      4.55 r
+  core_i/cs_registers_i/add_1387/U0/U_114/CO (FADDX1_RVT)
+                                                   0.10      4.65 r
+  core_i/cs_registers_i/add_1387/U0/U_117/CO (FADDX1_RVT)
+                                                   0.10      4.75 r
+  core_i/cs_registers_i/add_1387/U0/U_119/CO (FADDX1_RVT)
+                                                   0.10      4.85 r
+  core_i/cs_registers_i/add_1387/U0/U_122/CO (FADDX1_RVT)
+                                                   0.10      4.95 r
+  core_i/cs_registers_i/add_1387/U0/U_124/CO (FADDX1_RVT)
+                                                   0.10      5.05 r
+  core_i/cs_registers_i/add_1387/U0/U_127/CO (FADDX1_RVT)
+                                                   0.10      5.15 r
+  core_i/cs_registers_i/add_1387/U0/U_129/CO (FADDX1_RVT)
+                                                   0.10      5.25 r
+  core_i/cs_registers_i/add_1387/U0/U_132/CO (FADDX1_RVT)
+                                                   0.10      5.35 r
+  core_i/cs_registers_i/add_1387/U0/U_134/CO (FADDX1_RVT)
+                                                   0.10      5.46 r
+  core_i/cs_registers_i/add_1387/U0/U_137/CO (FADDX1_RVT)
+                                                   0.10      5.56 r
+  core_i/cs_registers_i/add_1387/U0/U_139/CO (FADDX1_RVT)
+                                                   0.10      5.66 r
+  core_i/cs_registers_i/add_1387/U0/U_142/CO (FADDX1_RVT)
+                                                   0.10      5.76 r
+  core_i/cs_registers_i/add_1387/U0/U_144/CO (FADDX1_RVT)
+                                                   0.10      5.86 r
+  core_i/cs_registers_i/add_1387/U0/U_147/CO (FADDX1_RVT)
+                                                   0.10      5.96 r
+  core_i/cs_registers_i/add_1387/U0/U_149/CO (FADDX1_RVT)
+                                                   0.10      6.06 r
+  core_i/cs_registers_i/add_1387/U0/U_152/CO (FADDX1_RVT)
+                                                   0.10      6.16 r
+  core_i/cs_registers_i/add_1387/U0/U_154/CO (FADDX1_RVT)
+                                                   0.10      6.26 r
+  core_i/cs_registers_i/add_1387/U0/U_157/S (FADDX1_RVT)
+                                                   0.14      6.40 f
+  core_i/cs_registers_i/C14647/Z[30] (*SELECT_OP.2_32_2_1_32_65)
+                                                   0.00      6.40 f ~
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][62]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      6.40 f
+  data arrival time                                          6.40
+
+  clock clk_i (rise edge)                          5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][62]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      5.00 r
+  library setup time                              -0.00      5.00
+  data required time                                         5.00
+  ------------------------------------------------------------------------
+  data required time                                         5.00
+  data arrival time                                         -6.40
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -1.40
+
+
+
+  Startpoint: core_i/cs_registers_i/mhpmcounter_q_reg[2][0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmcounter_q_reg[2][62] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ss
+  Scenario: func_ss
+  Path Group: clk_i
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][0]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][0]/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/add_1387_G3/U0/U_0/Y (INVX1_RVT)
+                                                   0.01      0.01 f
+  core_i/cs_registers_i/add_1387_G3/U0/U_1/Y (INVX1_RVT)
+                                                   0.02      0.03 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_2/CO (FADDX1_RVT)
+                                                   0.09      0.13 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_4/CO (FADDX1_RVT)
+                                                   0.10      0.23 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_7/CO (FADDX1_RVT)
+                                                   0.10      0.33 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_9/CO (FADDX1_RVT)
+                                                   0.10      0.43 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_12/CO (FADDX1_RVT)
+                                                   0.10      0.53 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_14/CO (FADDX1_RVT)
+                                                   0.10      0.63 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_17/CO (FADDX1_RVT)
+                                                   0.10      0.73 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_19/CO (FADDX1_RVT)
+                                                   0.10      0.83 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_22/CO (FADDX1_RVT)
+                                                   0.10      0.93 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_24/CO (FADDX1_RVT)
+                                                   0.10      1.03 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_27/CO (FADDX1_RVT)
+                                                   0.10      1.13 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_29/CO (FADDX1_RVT)
+                                                   0.10      1.23 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_32/CO (FADDX1_RVT)
+                                                   0.10      1.33 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_34/CO (FADDX1_RVT)
+                                                   0.10      1.43 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_37/CO (FADDX1_RVT)
+                                                   0.10      1.53 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_39/CO (FADDX1_RVT)
+                                                   0.10      1.63 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_42/CO (FADDX1_RVT)
+                                                   0.10      1.73 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_44/CO (FADDX1_RVT)
+                                                   0.10      1.84 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_47/CO (FADDX1_RVT)
+                                                   0.10      1.94 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_49/CO (FADDX1_RVT)
+                                                   0.10      2.04 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_52/CO (FADDX1_RVT)
+                                                   0.10      2.14 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_54/CO (FADDX1_RVT)
+                                                   0.10      2.24 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_57/CO (FADDX1_RVT)
+                                                   0.10      2.34 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_59/CO (FADDX1_RVT)
+                                                   0.10      2.44 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_62/CO (FADDX1_RVT)
+                                                   0.10      2.54 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_64/CO (FADDX1_RVT)
+                                                   0.10      2.64 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_67/CO (FADDX1_RVT)
+                                                   0.10      2.74 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_69/CO (FADDX1_RVT)
+                                                   0.10      2.84 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_72/CO (FADDX1_RVT)
+                                                   0.10      2.94 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_74/CO (FADDX1_RVT)
+                                                   0.10      3.04 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_77/CO (FADDX1_RVT)
+                                                   0.10      3.14 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_79/CO (FADDX1_RVT)
+                                                   0.10      3.24 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_82/CO (FADDX1_RVT)
+                                                   0.10      3.34 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_84/CO (FADDX1_RVT)
+                                                   0.10      3.44 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_87/CO (FADDX1_RVT)
+                                                   0.10      3.54 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_89/CO (FADDX1_RVT)
+                                                   0.10      3.65 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_92/CO (FADDX1_RVT)
+                                                   0.10      3.75 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_94/CO (FADDX1_RVT)
+                                                   0.10      3.85 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_97/CO (FADDX1_RVT)
+                                                   0.10      3.95 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_99/CO (FADDX1_RVT)
+                                                   0.10      4.05 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_102/CO (FADDX1_RVT)
+                                                   0.10      4.15 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_104/CO (FADDX1_RVT)
+                                                   0.10      4.25 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_107/CO (FADDX1_RVT)
+                                                   0.10      4.35 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_109/CO (FADDX1_RVT)
+                                                   0.10      4.45 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_112/CO (FADDX1_RVT)
+                                                   0.10      4.55 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_114/CO (FADDX1_RVT)
+                                                   0.10      4.65 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_117/CO (FADDX1_RVT)
+                                                   0.10      4.75 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_119/CO (FADDX1_RVT)
+                                                   0.10      4.85 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_122/CO (FADDX1_RVT)
+                                                   0.10      4.95 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_124/CO (FADDX1_RVT)
+                                                   0.10      5.05 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_127/CO (FADDX1_RVT)
+                                                   0.10      5.15 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_129/CO (FADDX1_RVT)
+                                                   0.10      5.25 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_132/CO (FADDX1_RVT)
+                                                   0.10      5.35 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_134/CO (FADDX1_RVT)
+                                                   0.10      5.46 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_137/CO (FADDX1_RVT)
+                                                   0.10      5.56 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_139/CO (FADDX1_RVT)
+                                                   0.10      5.66 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_142/CO (FADDX1_RVT)
+                                                   0.10      5.76 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_144/CO (FADDX1_RVT)
+                                                   0.10      5.86 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_147/CO (FADDX1_RVT)
+                                                   0.10      5.96 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_149/CO (FADDX1_RVT)
+                                                   0.10      6.06 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_152/CO (FADDX1_RVT)
+                                                   0.10      6.16 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_154/CO (FADDX1_RVT)
+                                                   0.10      6.26 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_157/S (FADDX1_RVT)
+                                                   0.14      6.40 f
+  core_i/cs_registers_i/C14650/Z[30] (*SELECT_OP.2_32_2_1_32_65)
+                                                   0.00      6.40 f ~
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][62]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      6.40 f
+  data arrival time                                          6.40
+
+  clock clk_i (rise edge)                          5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][62]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      5.00 r
+  library setup time                              -0.00      5.00
+  data required time                                         5.00
+  ------------------------------------------------------------------------
+  data required time                                         5.00
+  data arrival time                                         -6.40
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -1.40
+
+
+
+  Startpoint: core_i/cs_registers_i/mhpmcounter_q_reg[3][0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmcounter_q_reg[3][62] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ss
+  Scenario: func_ss
+  Path Group: clk_i
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][0]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][0]/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/add_1387_G4/U0/U_0/Y (INVX1_RVT)
+                                                   0.01      0.01 f
+  core_i/cs_registers_i/add_1387_G4/U0/U_1/Y (INVX1_RVT)
+                                                   0.02      0.03 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_2/CO (FADDX1_RVT)
+                                                   0.09      0.13 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_4/CO (FADDX1_RVT)
+                                                   0.10      0.23 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_7/CO (FADDX1_RVT)
+                                                   0.10      0.33 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_9/CO (FADDX1_RVT)
+                                                   0.10      0.43 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_12/CO (FADDX1_RVT)
+                                                   0.10      0.53 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_14/CO (FADDX1_RVT)
+                                                   0.10      0.63 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_17/CO (FADDX1_RVT)
+                                                   0.10      0.73 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_19/CO (FADDX1_RVT)
+                                                   0.10      0.83 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_22/CO (FADDX1_RVT)
+                                                   0.10      0.93 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_24/CO (FADDX1_RVT)
+                                                   0.10      1.03 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_27/CO (FADDX1_RVT)
+                                                   0.10      1.13 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_29/CO (FADDX1_RVT)
+                                                   0.10      1.23 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_32/CO (FADDX1_RVT)
+                                                   0.10      1.33 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_34/CO (FADDX1_RVT)
+                                                   0.10      1.43 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_37/CO (FADDX1_RVT)
+                                                   0.10      1.53 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_39/CO (FADDX1_RVT)
+                                                   0.10      1.63 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_42/CO (FADDX1_RVT)
+                                                   0.10      1.73 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_44/CO (FADDX1_RVT)
+                                                   0.10      1.84 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_47/CO (FADDX1_RVT)
+                                                   0.10      1.94 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_49/CO (FADDX1_RVT)
+                                                   0.10      2.04 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_52/CO (FADDX1_RVT)
+                                                   0.10      2.14 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_54/CO (FADDX1_RVT)
+                                                   0.10      2.24 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_57/CO (FADDX1_RVT)
+                                                   0.10      2.34 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_59/CO (FADDX1_RVT)
+                                                   0.10      2.44 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_62/CO (FADDX1_RVT)
+                                                   0.10      2.54 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_64/CO (FADDX1_RVT)
+                                                   0.10      2.64 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_67/CO (FADDX1_RVT)
+                                                   0.10      2.74 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_69/CO (FADDX1_RVT)
+                                                   0.10      2.84 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_72/CO (FADDX1_RVT)
+                                                   0.10      2.94 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_74/CO (FADDX1_RVT)
+                                                   0.10      3.04 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_77/CO (FADDX1_RVT)
+                                                   0.10      3.14 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_79/CO (FADDX1_RVT)
+                                                   0.10      3.24 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_82/CO (FADDX1_RVT)
+                                                   0.10      3.34 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_84/CO (FADDX1_RVT)
+                                                   0.10      3.44 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_87/CO (FADDX1_RVT)
+                                                   0.10      3.54 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_89/CO (FADDX1_RVT)
+                                                   0.10      3.65 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_92/CO (FADDX1_RVT)
+                                                   0.10      3.75 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_94/CO (FADDX1_RVT)
+                                                   0.10      3.85 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_97/CO (FADDX1_RVT)
+                                                   0.10      3.95 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_99/CO (FADDX1_RVT)
+                                                   0.10      4.05 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_102/CO (FADDX1_RVT)
+                                                   0.10      4.15 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_104/CO (FADDX1_RVT)
+                                                   0.10      4.25 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_107/CO (FADDX1_RVT)
+                                                   0.10      4.35 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_109/CO (FADDX1_RVT)
+                                                   0.10      4.45 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_112/CO (FADDX1_RVT)
+                                                   0.10      4.55 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_114/CO (FADDX1_RVT)
+                                                   0.10      4.65 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_117/CO (FADDX1_RVT)
+                                                   0.10      4.75 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_119/CO (FADDX1_RVT)
+                                                   0.10      4.85 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_122/CO (FADDX1_RVT)
+                                                   0.10      4.95 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_124/CO (FADDX1_RVT)
+                                                   0.10      5.05 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_127/CO (FADDX1_RVT)
+                                                   0.10      5.15 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_129/CO (FADDX1_RVT)
+                                                   0.10      5.25 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_132/CO (FADDX1_RVT)
+                                                   0.10      5.35 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_134/CO (FADDX1_RVT)
+                                                   0.10      5.46 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_137/CO (FADDX1_RVT)
+                                                   0.10      5.56 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_139/CO (FADDX1_RVT)
+                                                   0.10      5.66 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_142/CO (FADDX1_RVT)
+                                                   0.10      5.76 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_144/CO (FADDX1_RVT)
+                                                   0.10      5.86 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_147/CO (FADDX1_RVT)
+                                                   0.10      5.96 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_149/CO (FADDX1_RVT)
+                                                   0.10      6.06 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_152/CO (FADDX1_RVT)
+                                                   0.10      6.16 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_154/CO (FADDX1_RVT)
+                                                   0.10      6.26 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_157/S (FADDX1_RVT)
+                                                   0.14      6.40 f
+  core_i/cs_registers_i/C14653/Z[30] (*SELECT_OP.2_32_2_1_32_65)
+                                                   0.00      6.40 f ~
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][62]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      6.40 f
+  data arrival time                                          6.40
+
+  clock clk_i (rise edge)                          5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][62]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      5.00 r
+  library setup time                              -0.00      5.00
+  data required time                                         5.00
+  ------------------------------------------------------------------------
+  data required time                                         5.00
+  data arrival time                                         -6.40
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -1.40
+
+
+
+  Startpoint: core_i/cs_registers_i/mhpmcounter_q_reg[0][0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmcounter_q_reg[0][61] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ss
+  Scenario: func_ss
+  Path Group: clk_i
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][0]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][0]/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/add_1387/U0/U_0/Y (INVX1_RVT)
+                                                   0.01      0.01 f
+  core_i/cs_registers_i/add_1387/U0/U_1/Y (INVX1_RVT)
+                                                   0.02      0.03 r
+  core_i/cs_registers_i/add_1387/U0/U_2/CO (FADDX1_RVT)
+                                                   0.09      0.13 r
+  core_i/cs_registers_i/add_1387/U0/U_4/CO (FADDX1_RVT)
+                                                   0.10      0.23 r
+  core_i/cs_registers_i/add_1387/U0/U_7/CO (FADDX1_RVT)
+                                                   0.10      0.33 r
+  core_i/cs_registers_i/add_1387/U0/U_9/CO (FADDX1_RVT)
+                                                   0.10      0.43 r
+  core_i/cs_registers_i/add_1387/U0/U_12/CO (FADDX1_RVT)
+                                                   0.10      0.53 r
+  core_i/cs_registers_i/add_1387/U0/U_14/CO (FADDX1_RVT)
+                                                   0.10      0.63 r
+  core_i/cs_registers_i/add_1387/U0/U_17/CO (FADDX1_RVT)
+                                                   0.10      0.73 r
+  core_i/cs_registers_i/add_1387/U0/U_19/CO (FADDX1_RVT)
+                                                   0.10      0.83 r
+  core_i/cs_registers_i/add_1387/U0/U_22/CO (FADDX1_RVT)
+                                                   0.10      0.93 r
+  core_i/cs_registers_i/add_1387/U0/U_24/CO (FADDX1_RVT)
+                                                   0.10      1.03 r
+  core_i/cs_registers_i/add_1387/U0/U_27/CO (FADDX1_RVT)
+                                                   0.10      1.13 r
+  core_i/cs_registers_i/add_1387/U0/U_29/CO (FADDX1_RVT)
+                                                   0.10      1.23 r
+  core_i/cs_registers_i/add_1387/U0/U_32/CO (FADDX1_RVT)
+                                                   0.10      1.33 r
+  core_i/cs_registers_i/add_1387/U0/U_34/CO (FADDX1_RVT)
+                                                   0.10      1.43 r
+  core_i/cs_registers_i/add_1387/U0/U_37/CO (FADDX1_RVT)
+                                                   0.10      1.53 r
+  core_i/cs_registers_i/add_1387/U0/U_39/CO (FADDX1_RVT)
+                                                   0.10      1.63 r
+  core_i/cs_registers_i/add_1387/U0/U_42/CO (FADDX1_RVT)
+                                                   0.10      1.73 r
+  core_i/cs_registers_i/add_1387/U0/U_44/CO (FADDX1_RVT)
+                                                   0.10      1.84 r
+  core_i/cs_registers_i/add_1387/U0/U_47/CO (FADDX1_RVT)
+                                                   0.10      1.94 r
+  core_i/cs_registers_i/add_1387/U0/U_49/CO (FADDX1_RVT)
+                                                   0.10      2.04 r
+  core_i/cs_registers_i/add_1387/U0/U_52/CO (FADDX1_RVT)
+                                                   0.10      2.14 r
+  core_i/cs_registers_i/add_1387/U0/U_54/CO (FADDX1_RVT)
+                                                   0.10      2.24 r
+  core_i/cs_registers_i/add_1387/U0/U_57/CO (FADDX1_RVT)
+                                                   0.10      2.34 r
+  core_i/cs_registers_i/add_1387/U0/U_59/CO (FADDX1_RVT)
+                                                   0.10      2.44 r
+  core_i/cs_registers_i/add_1387/U0/U_62/CO (FADDX1_RVT)
+                                                   0.10      2.54 r
+  core_i/cs_registers_i/add_1387/U0/U_64/CO (FADDX1_RVT)
+                                                   0.10      2.64 r
+  core_i/cs_registers_i/add_1387/U0/U_67/CO (FADDX1_RVT)
+                                                   0.10      2.74 r
+  core_i/cs_registers_i/add_1387/U0/U_69/CO (FADDX1_RVT)
+                                                   0.10      2.84 r
+  core_i/cs_registers_i/add_1387/U0/U_72/CO (FADDX1_RVT)
+                                                   0.10      2.94 r
+  core_i/cs_registers_i/add_1387/U0/U_74/CO (FADDX1_RVT)
+                                                   0.10      3.04 r
+  core_i/cs_registers_i/add_1387/U0/U_77/CO (FADDX1_RVT)
+                                                   0.10      3.14 r
+  core_i/cs_registers_i/add_1387/U0/U_79/CO (FADDX1_RVT)
+                                                   0.10      3.24 r
+  core_i/cs_registers_i/add_1387/U0/U_82/CO (FADDX1_RVT)
+                                                   0.10      3.34 r
+  core_i/cs_registers_i/add_1387/U0/U_84/CO (FADDX1_RVT)
+                                                   0.10      3.44 r
+  core_i/cs_registers_i/add_1387/U0/U_87/CO (FADDX1_RVT)
+                                                   0.10      3.54 r
+  core_i/cs_registers_i/add_1387/U0/U_89/CO (FADDX1_RVT)
+                                                   0.10      3.65 r
+  core_i/cs_registers_i/add_1387/U0/U_92/CO (FADDX1_RVT)
+                                                   0.10      3.75 r
+  core_i/cs_registers_i/add_1387/U0/U_94/CO (FADDX1_RVT)
+                                                   0.10      3.85 r
+  core_i/cs_registers_i/add_1387/U0/U_97/CO (FADDX1_RVT)
+                                                   0.10      3.95 r
+  core_i/cs_registers_i/add_1387/U0/U_99/CO (FADDX1_RVT)
+                                                   0.10      4.05 r
+  core_i/cs_registers_i/add_1387/U0/U_102/CO (FADDX1_RVT)
+                                                   0.10      4.15 r
+  core_i/cs_registers_i/add_1387/U0/U_104/CO (FADDX1_RVT)
+                                                   0.10      4.25 r
+  core_i/cs_registers_i/add_1387/U0/U_107/CO (FADDX1_RVT)
+                                                   0.10      4.35 r
+  core_i/cs_registers_i/add_1387/U0/U_109/CO (FADDX1_RVT)
+                                                   0.10      4.45 r
+  core_i/cs_registers_i/add_1387/U0/U_112/CO (FADDX1_RVT)
+                                                   0.10      4.55 r
+  core_i/cs_registers_i/add_1387/U0/U_114/CO (FADDX1_RVT)
+                                                   0.10      4.65 r
+  core_i/cs_registers_i/add_1387/U0/U_117/CO (FADDX1_RVT)
+                                                   0.10      4.75 r
+  core_i/cs_registers_i/add_1387/U0/U_119/CO (FADDX1_RVT)
+                                                   0.10      4.85 r
+  core_i/cs_registers_i/add_1387/U0/U_122/CO (FADDX1_RVT)
+                                                   0.10      4.95 r
+  core_i/cs_registers_i/add_1387/U0/U_124/CO (FADDX1_RVT)
+                                                   0.10      5.05 r
+  core_i/cs_registers_i/add_1387/U0/U_127/CO (FADDX1_RVT)
+                                                   0.10      5.15 r
+  core_i/cs_registers_i/add_1387/U0/U_129/CO (FADDX1_RVT)
+                                                   0.10      5.25 r
+  core_i/cs_registers_i/add_1387/U0/U_132/CO (FADDX1_RVT)
+                                                   0.10      5.35 r
+  core_i/cs_registers_i/add_1387/U0/U_134/CO (FADDX1_RVT)
+                                                   0.10      5.46 r
+  core_i/cs_registers_i/add_1387/U0/U_137/CO (FADDX1_RVT)
+                                                   0.10      5.56 r
+  core_i/cs_registers_i/add_1387/U0/U_139/CO (FADDX1_RVT)
+                                                   0.10      5.66 r
+  core_i/cs_registers_i/add_1387/U0/U_142/CO (FADDX1_RVT)
+                                                   0.10      5.76 r
+  core_i/cs_registers_i/add_1387/U0/U_144/CO (FADDX1_RVT)
+                                                   0.10      5.86 r
+  core_i/cs_registers_i/add_1387/U0/U_147/CO (FADDX1_RVT)
+                                                   0.10      5.96 r
+  core_i/cs_registers_i/add_1387/U0/U_149/CO (FADDX1_RVT)
+                                                   0.10      6.06 r
+  core_i/cs_registers_i/add_1387/U0/U_152/CO (FADDX1_RVT)
+                                                   0.10      6.16 r
+  core_i/cs_registers_i/add_1387/U0/U_154/S (FADDX1_RVT)
+                                                   0.15      6.31 f
+  core_i/cs_registers_i/C14647/Z[29] (*SELECT_OP.2_32_2_1_32_65)
+                                                   0.00      6.31 f ~
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][61]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      6.31 f
+  data arrival time                                          6.31
+
+  clock clk_i (rise edge)                          5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][61]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      5.00 r
+  library setup time                              -0.00      5.00
+  data required time                                         5.00
+  ------------------------------------------------------------------------
+  data required time                                         5.00
+  data arrival time                                         -6.31
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -1.31
+
+
+
+  Startpoint: core_i/cs_registers_i/mhpmcounter_q_reg[2][0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmcounter_q_reg[2][61] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ss
+  Scenario: func_ss
+  Path Group: clk_i
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][0]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][0]/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/add_1387_G3/U0/U_0/Y (INVX1_RVT)
+                                                   0.01      0.01 f
+  core_i/cs_registers_i/add_1387_G3/U0/U_1/Y (INVX1_RVT)
+                                                   0.02      0.03 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_2/CO (FADDX1_RVT)
+                                                   0.09      0.13 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_4/CO (FADDX1_RVT)
+                                                   0.10      0.23 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_7/CO (FADDX1_RVT)
+                                                   0.10      0.33 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_9/CO (FADDX1_RVT)
+                                                   0.10      0.43 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_12/CO (FADDX1_RVT)
+                                                   0.10      0.53 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_14/CO (FADDX1_RVT)
+                                                   0.10      0.63 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_17/CO (FADDX1_RVT)
+                                                   0.10      0.73 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_19/CO (FADDX1_RVT)
+                                                   0.10      0.83 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_22/CO (FADDX1_RVT)
+                                                   0.10      0.93 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_24/CO (FADDX1_RVT)
+                                                   0.10      1.03 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_27/CO (FADDX1_RVT)
+                                                   0.10      1.13 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_29/CO (FADDX1_RVT)
+                                                   0.10      1.23 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_32/CO (FADDX1_RVT)
+                                                   0.10      1.33 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_34/CO (FADDX1_RVT)
+                                                   0.10      1.43 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_37/CO (FADDX1_RVT)
+                                                   0.10      1.53 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_39/CO (FADDX1_RVT)
+                                                   0.10      1.63 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_42/CO (FADDX1_RVT)
+                                                   0.10      1.73 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_44/CO (FADDX1_RVT)
+                                                   0.10      1.84 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_47/CO (FADDX1_RVT)
+                                                   0.10      1.94 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_49/CO (FADDX1_RVT)
+                                                   0.10      2.04 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_52/CO (FADDX1_RVT)
+                                                   0.10      2.14 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_54/CO (FADDX1_RVT)
+                                                   0.10      2.24 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_57/CO (FADDX1_RVT)
+                                                   0.10      2.34 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_59/CO (FADDX1_RVT)
+                                                   0.10      2.44 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_62/CO (FADDX1_RVT)
+                                                   0.10      2.54 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_64/CO (FADDX1_RVT)
+                                                   0.10      2.64 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_67/CO (FADDX1_RVT)
+                                                   0.10      2.74 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_69/CO (FADDX1_RVT)
+                                                   0.10      2.84 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_72/CO (FADDX1_RVT)
+                                                   0.10      2.94 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_74/CO (FADDX1_RVT)
+                                                   0.10      3.04 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_77/CO (FADDX1_RVT)
+                                                   0.10      3.14 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_79/CO (FADDX1_RVT)
+                                                   0.10      3.24 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_82/CO (FADDX1_RVT)
+                                                   0.10      3.34 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_84/CO (FADDX1_RVT)
+                                                   0.10      3.44 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_87/CO (FADDX1_RVT)
+                                                   0.10      3.54 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_89/CO (FADDX1_RVT)
+                                                   0.10      3.65 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_92/CO (FADDX1_RVT)
+                                                   0.10      3.75 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_94/CO (FADDX1_RVT)
+                                                   0.10      3.85 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_97/CO (FADDX1_RVT)
+                                                   0.10      3.95 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_99/CO (FADDX1_RVT)
+                                                   0.10      4.05 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_102/CO (FADDX1_RVT)
+                                                   0.10      4.15 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_104/CO (FADDX1_RVT)
+                                                   0.10      4.25 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_107/CO (FADDX1_RVT)
+                                                   0.10      4.35 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_109/CO (FADDX1_RVT)
+                                                   0.10      4.45 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_112/CO (FADDX1_RVT)
+                                                   0.10      4.55 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_114/CO (FADDX1_RVT)
+                                                   0.10      4.65 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_117/CO (FADDX1_RVT)
+                                                   0.10      4.75 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_119/CO (FADDX1_RVT)
+                                                   0.10      4.85 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_122/CO (FADDX1_RVT)
+                                                   0.10      4.95 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_124/CO (FADDX1_RVT)
+                                                   0.10      5.05 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_127/CO (FADDX1_RVT)
+                                                   0.10      5.15 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_129/CO (FADDX1_RVT)
+                                                   0.10      5.25 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_132/CO (FADDX1_RVT)
+                                                   0.10      5.35 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_134/CO (FADDX1_RVT)
+                                                   0.10      5.46 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_137/CO (FADDX1_RVT)
+                                                   0.10      5.56 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_139/CO (FADDX1_RVT)
+                                                   0.10      5.66 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_142/CO (FADDX1_RVT)
+                                                   0.10      5.76 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_144/CO (FADDX1_RVT)
+                                                   0.10      5.86 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_147/CO (FADDX1_RVT)
+                                                   0.10      5.96 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_149/CO (FADDX1_RVT)
+                                                   0.10      6.06 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_152/CO (FADDX1_RVT)
+                                                   0.10      6.16 r
+  core_i/cs_registers_i/add_1387_G3/U0/U_154/S (FADDX1_RVT)
+                                                   0.15      6.31 f
+  core_i/cs_registers_i/C14650/Z[29] (*SELECT_OP.2_32_2_1_32_65)
+                                                   0.00      6.31 f ~
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][61]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      6.31 f
+  data arrival time                                          6.31
+
+  clock clk_i (rise edge)                          5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  core_i/cs_registers_i/mhpmcounter_q_reg[2][61]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      5.00 r
+  library setup time                              -0.00      5.00
+  data required time                                         5.00
+  ------------------------------------------------------------------------
+  data required time                                         5.00
+  data arrival time                                         -6.31
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -1.31
+
+
+
+  Startpoint: core_i/cs_registers_i/mhpmcounter_q_reg[3][0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmcounter_q_reg[3][61] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ss
+  Scenario: func_ss
+  Path Group: clk_i
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][0]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][0]/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/add_1387_G4/U0/U_0/Y (INVX1_RVT)
+                                                   0.01      0.01 f
+  core_i/cs_registers_i/add_1387_G4/U0/U_1/Y (INVX1_RVT)
+                                                   0.02      0.03 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_2/CO (FADDX1_RVT)
+                                                   0.09      0.13 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_4/CO (FADDX1_RVT)
+                                                   0.10      0.23 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_7/CO (FADDX1_RVT)
+                                                   0.10      0.33 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_9/CO (FADDX1_RVT)
+                                                   0.10      0.43 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_12/CO (FADDX1_RVT)
+                                                   0.10      0.53 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_14/CO (FADDX1_RVT)
+                                                   0.10      0.63 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_17/CO (FADDX1_RVT)
+                                                   0.10      0.73 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_19/CO (FADDX1_RVT)
+                                                   0.10      0.83 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_22/CO (FADDX1_RVT)
+                                                   0.10      0.93 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_24/CO (FADDX1_RVT)
+                                                   0.10      1.03 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_27/CO (FADDX1_RVT)
+                                                   0.10      1.13 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_29/CO (FADDX1_RVT)
+                                                   0.10      1.23 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_32/CO (FADDX1_RVT)
+                                                   0.10      1.33 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_34/CO (FADDX1_RVT)
+                                                   0.10      1.43 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_37/CO (FADDX1_RVT)
+                                                   0.10      1.53 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_39/CO (FADDX1_RVT)
+                                                   0.10      1.63 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_42/CO (FADDX1_RVT)
+                                                   0.10      1.73 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_44/CO (FADDX1_RVT)
+                                                   0.10      1.84 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_47/CO (FADDX1_RVT)
+                                                   0.10      1.94 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_49/CO (FADDX1_RVT)
+                                                   0.10      2.04 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_52/CO (FADDX1_RVT)
+                                                   0.10      2.14 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_54/CO (FADDX1_RVT)
+                                                   0.10      2.24 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_57/CO (FADDX1_RVT)
+                                                   0.10      2.34 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_59/CO (FADDX1_RVT)
+                                                   0.10      2.44 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_62/CO (FADDX1_RVT)
+                                                   0.10      2.54 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_64/CO (FADDX1_RVT)
+                                                   0.10      2.64 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_67/CO (FADDX1_RVT)
+                                                   0.10      2.74 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_69/CO (FADDX1_RVT)
+                                                   0.10      2.84 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_72/CO (FADDX1_RVT)
+                                                   0.10      2.94 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_74/CO (FADDX1_RVT)
+                                                   0.10      3.04 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_77/CO (FADDX1_RVT)
+                                                   0.10      3.14 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_79/CO (FADDX1_RVT)
+                                                   0.10      3.24 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_82/CO (FADDX1_RVT)
+                                                   0.10      3.34 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_84/CO (FADDX1_RVT)
+                                                   0.10      3.44 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_87/CO (FADDX1_RVT)
+                                                   0.10      3.54 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_89/CO (FADDX1_RVT)
+                                                   0.10      3.65 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_92/CO (FADDX1_RVT)
+                                                   0.10      3.75 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_94/CO (FADDX1_RVT)
+                                                   0.10      3.85 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_97/CO (FADDX1_RVT)
+                                                   0.10      3.95 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_99/CO (FADDX1_RVT)
+                                                   0.10      4.05 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_102/CO (FADDX1_RVT)
+                                                   0.10      4.15 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_104/CO (FADDX1_RVT)
+                                                   0.10      4.25 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_107/CO (FADDX1_RVT)
+                                                   0.10      4.35 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_109/CO (FADDX1_RVT)
+                                                   0.10      4.45 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_112/CO (FADDX1_RVT)
+                                                   0.10      4.55 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_114/CO (FADDX1_RVT)
+                                                   0.10      4.65 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_117/CO (FADDX1_RVT)
+                                                   0.10      4.75 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_119/CO (FADDX1_RVT)
+                                                   0.10      4.85 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_122/CO (FADDX1_RVT)
+                                                   0.10      4.95 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_124/CO (FADDX1_RVT)
+                                                   0.10      5.05 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_127/CO (FADDX1_RVT)
+                                                   0.10      5.15 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_129/CO (FADDX1_RVT)
+                                                   0.10      5.25 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_132/CO (FADDX1_RVT)
+                                                   0.10      5.35 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_134/CO (FADDX1_RVT)
+                                                   0.10      5.46 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_137/CO (FADDX1_RVT)
+                                                   0.10      5.56 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_139/CO (FADDX1_RVT)
+                                                   0.10      5.66 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_142/CO (FADDX1_RVT)
+                                                   0.10      5.76 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_144/CO (FADDX1_RVT)
+                                                   0.10      5.86 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_147/CO (FADDX1_RVT)
+                                                   0.10      5.96 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_149/CO (FADDX1_RVT)
+                                                   0.10      6.06 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_152/CO (FADDX1_RVT)
+                                                   0.10      6.16 r
+  core_i/cs_registers_i/add_1387_G4/U0/U_154/S (FADDX1_RVT)
+                                                   0.15      6.31 f
+  core_i/cs_registers_i/C14653/Z[29] (*SELECT_OP.2_32_2_1_32_65)
+                                                   0.00      6.31 f ~
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][61]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      6.31 f
+  data arrival time                                          6.31
+
+  clock clk_i (rise edge)                          5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  core_i/cs_registers_i/mhpmcounter_q_reg[3][61]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      5.00 r
+  library setup time                              -0.00      5.00
+  data required time                                         5.00
+  ------------------------------------------------------------------------
+  data required time                                         5.00
+  data arrival time                                         -6.31
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -1.31
+
+
+
+  Startpoint: core_i/cs_registers_i/mhpmcounter_q_reg[0][0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmcounter_q_reg[0][60] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ss
+  Scenario: func_ss
+  Path Group: clk_i
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][0]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][0]/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/add_1387/U0/U_0/Y (INVX1_RVT)
+                                                   0.01      0.01 f
+  core_i/cs_registers_i/add_1387/U0/U_1/Y (INVX1_RVT)
+                                                   0.02      0.03 r
+  core_i/cs_registers_i/add_1387/U0/U_2/CO (FADDX1_RVT)
+                                                   0.09      0.13 r
+  core_i/cs_registers_i/add_1387/U0/U_4/CO (FADDX1_RVT)
+                                                   0.10      0.23 r
+  core_i/cs_registers_i/add_1387/U0/U_7/CO (FADDX1_RVT)
+                                                   0.10      0.33 r
+  core_i/cs_registers_i/add_1387/U0/U_9/CO (FADDX1_RVT)
+                                                   0.10      0.43 r
+  core_i/cs_registers_i/add_1387/U0/U_12/CO (FADDX1_RVT)
+                                                   0.10      0.53 r
+  core_i/cs_registers_i/add_1387/U0/U_14/CO (FADDX1_RVT)
+                                                   0.10      0.63 r
+  core_i/cs_registers_i/add_1387/U0/U_17/CO (FADDX1_RVT)
+                                                   0.10      0.73 r
+  core_i/cs_registers_i/add_1387/U0/U_19/CO (FADDX1_RVT)
+                                                   0.10      0.83 r
+  core_i/cs_registers_i/add_1387/U0/U_22/CO (FADDX1_RVT)
+                                                   0.10      0.93 r
+  core_i/cs_registers_i/add_1387/U0/U_24/CO (FADDX1_RVT)
+                                                   0.10      1.03 r
+  core_i/cs_registers_i/add_1387/U0/U_27/CO (FADDX1_RVT)
+                                                   0.10      1.13 r
+  core_i/cs_registers_i/add_1387/U0/U_29/CO (FADDX1_RVT)
+                                                   0.10      1.23 r
+  core_i/cs_registers_i/add_1387/U0/U_32/CO (FADDX1_RVT)
+                                                   0.10      1.33 r
+  core_i/cs_registers_i/add_1387/U0/U_34/CO (FADDX1_RVT)
+                                                   0.10      1.43 r
+  core_i/cs_registers_i/add_1387/U0/U_37/CO (FADDX1_RVT)
+                                                   0.10      1.53 r
+  core_i/cs_registers_i/add_1387/U0/U_39/CO (FADDX1_RVT)
+                                                   0.10      1.63 r
+  core_i/cs_registers_i/add_1387/U0/U_42/CO (FADDX1_RVT)
+                                                   0.10      1.73 r
+  core_i/cs_registers_i/add_1387/U0/U_44/CO (FADDX1_RVT)
+                                                   0.10      1.84 r
+  core_i/cs_registers_i/add_1387/U0/U_47/CO (FADDX1_RVT)
+                                                   0.10      1.94 r
+  core_i/cs_registers_i/add_1387/U0/U_49/CO (FADDX1_RVT)
+                                                   0.10      2.04 r
+  core_i/cs_registers_i/add_1387/U0/U_52/CO (FADDX1_RVT)
+                                                   0.10      2.14 r
+  core_i/cs_registers_i/add_1387/U0/U_54/CO (FADDX1_RVT)
+                                                   0.10      2.24 r
+  core_i/cs_registers_i/add_1387/U0/U_57/CO (FADDX1_RVT)
+                                                   0.10      2.34 r
+  core_i/cs_registers_i/add_1387/U0/U_59/CO (FADDX1_RVT)
+                                                   0.10      2.44 r
+  core_i/cs_registers_i/add_1387/U0/U_62/CO (FADDX1_RVT)
+                                                   0.10      2.54 r
+  core_i/cs_registers_i/add_1387/U0/U_64/CO (FADDX1_RVT)
+                                                   0.10      2.64 r
+  core_i/cs_registers_i/add_1387/U0/U_67/CO (FADDX1_RVT)
+                                                   0.10      2.74 r
+  core_i/cs_registers_i/add_1387/U0/U_69/CO (FADDX1_RVT)
+                                                   0.10      2.84 r
+  core_i/cs_registers_i/add_1387/U0/U_72/CO (FADDX1_RVT)
+                                                   0.10      2.94 r
+  core_i/cs_registers_i/add_1387/U0/U_74/CO (FADDX1_RVT)
+                                                   0.10      3.04 r
+  core_i/cs_registers_i/add_1387/U0/U_77/CO (FADDX1_RVT)
+                                                   0.10      3.14 r
+  core_i/cs_registers_i/add_1387/U0/U_79/CO (FADDX1_RVT)
+                                                   0.10      3.24 r
+  core_i/cs_registers_i/add_1387/U0/U_82/CO (FADDX1_RVT)
+                                                   0.10      3.34 r
+  core_i/cs_registers_i/add_1387/U0/U_84/CO (FADDX1_RVT)
+                                                   0.10      3.44 r
+  core_i/cs_registers_i/add_1387/U0/U_87/CO (FADDX1_RVT)
+                                                   0.10      3.54 r
+  core_i/cs_registers_i/add_1387/U0/U_89/CO (FADDX1_RVT)
+                                                   0.10      3.65 r
+  core_i/cs_registers_i/add_1387/U0/U_92/CO (FADDX1_RVT)
+                                                   0.10      3.75 r
+  core_i/cs_registers_i/add_1387/U0/U_94/CO (FADDX1_RVT)
+                                                   0.10      3.85 r
+  core_i/cs_registers_i/add_1387/U0/U_97/CO (FADDX1_RVT)
+                                                   0.10      3.95 r
+  core_i/cs_registers_i/add_1387/U0/U_99/CO (FADDX1_RVT)
+                                                   0.10      4.05 r
+  core_i/cs_registers_i/add_1387/U0/U_102/CO (FADDX1_RVT)
+                                                   0.10      4.15 r
+  core_i/cs_registers_i/add_1387/U0/U_104/CO (FADDX1_RVT)
+                                                   0.10      4.25 r
+  core_i/cs_registers_i/add_1387/U0/U_107/CO (FADDX1_RVT)
+                                                   0.10      4.35 r
+  core_i/cs_registers_i/add_1387/U0/U_109/CO (FADDX1_RVT)
+                                                   0.10      4.45 r
+  core_i/cs_registers_i/add_1387/U0/U_112/CO (FADDX1_RVT)
+                                                   0.10      4.55 r
+  core_i/cs_registers_i/add_1387/U0/U_114/CO (FADDX1_RVT)
+                                                   0.10      4.65 r
+  core_i/cs_registers_i/add_1387/U0/U_117/CO (FADDX1_RVT)
+                                                   0.10      4.75 r
+  core_i/cs_registers_i/add_1387/U0/U_119/CO (FADDX1_RVT)
+                                                   0.10      4.85 r
+  core_i/cs_registers_i/add_1387/U0/U_122/CO (FADDX1_RVT)
+                                                   0.10      4.95 r
+  core_i/cs_registers_i/add_1387/U0/U_124/CO (FADDX1_RVT)
+                                                   0.10      5.05 r
+  core_i/cs_registers_i/add_1387/U0/U_127/CO (FADDX1_RVT)
+                                                   0.10      5.15 r
+  core_i/cs_registers_i/add_1387/U0/U_129/CO (FADDX1_RVT)
+                                                   0.10      5.25 r
+  core_i/cs_registers_i/add_1387/U0/U_132/CO (FADDX1_RVT)
+                                                   0.10      5.35 r
+  core_i/cs_registers_i/add_1387/U0/U_134/CO (FADDX1_RVT)
+                                                   0.10      5.46 r
+  core_i/cs_registers_i/add_1387/U0/U_137/CO (FADDX1_RVT)
+                                                   0.10      5.56 r
+  core_i/cs_registers_i/add_1387/U0/U_139/CO (FADDX1_RVT)
+                                                   0.10      5.66 r
+  core_i/cs_registers_i/add_1387/U0/U_142/CO (FADDX1_RVT)
+                                                   0.10      5.76 r
+  core_i/cs_registers_i/add_1387/U0/U_144/CO (FADDX1_RVT)
+                                                   0.10      5.86 r
+  core_i/cs_registers_i/add_1387/U0/U_147/CO (FADDX1_RVT)
+                                                   0.10      5.96 r
+  core_i/cs_registers_i/add_1387/U0/U_149/CO (FADDX1_RVT)
+                                                   0.10      6.06 r
+  core_i/cs_registers_i/add_1387/U0/U_152/S (FADDX1_RVT)
+                                                   0.14      6.20 f
+  core_i/cs_registers_i/C14647/Z[28] (*SELECT_OP.2_32_2_1_32_65)
+                                                   0.00      6.20 f ~
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][60]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      6.20 f
+  data arrival time                                          6.20
+
+  clock clk_i (rise edge)                          5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  core_i/cs_registers_i/mhpmcounter_q_reg[0][60]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      5.00 r
+  library setup time                              -0.00      5.00
+  data required time                                         5.00
+  ------------------------------------------------------------------------
+  data required time                                         5.00
+  data arrival time                                         -6.20
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -1.20
+
+
+1

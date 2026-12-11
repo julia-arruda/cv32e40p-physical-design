@@ -1,0 +1,38 @@
+****************************************
+ Report : check_design 
+ Options: { dp_pre_floorplan dp_floorplan_rules physical_constraints pin_placement }
+ Design : cv32e40p_top
+ Version: X-2025.06-SP3
+ Date   : Thu Dec 10 21:49:41 2026
+****************************************
+
+Running atomic-check 'dp_pre_floorplan'
+Running atomic-check 'dp_floorplan_rules'
+Running atomic-check 'physical_constraints'
+Running atomic-check 'pin_placement'
+
+  *** EMS Message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  DCHK-082     Warn   18         Placement blockage '%placement_blockage' lie partially or comple...
+  DCHK-104     Info   6          The layer '%layer' does not contain any PG shapes.
+  DCHK-105     Warn   44         The spacing of layer '%layer' is greater than the difference of ...
+  ----------------------------------------------------------------------------------------------------
+  Total 68 EMS messages : 0 errors, 62 warnings, 6 info.
+  ----------------------------------------------------------------------------------------------------
+
+  *** Non-EMS message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  DPCHK-008    Warn   1          Design '%s' does not have FinFET grid.
+  DPP-054      Info   1          Default error view %s is created in GUI error browser.
+  DPPA-268     Warn   1          Didn't find any enabled planning block for %s.
+  ----------------------------------------------------------------------------------------------------
+  Total 3 non-EMS messages : 0 errors, 2 warnings, 1 info.
+  ----------------------------------------------------------------------------------------------------
+
+Information: EMS database is saved to file 'check_design.ems'.
+Information: Non-EMS messages are saved into file 'check_design2026Dec10214940.log'.
+1

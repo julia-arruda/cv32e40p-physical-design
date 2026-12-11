@@ -1,0 +1,64 @@
+# Repositório do trabalho de Physical Design do CV32E40P.
+# Lista de inclusão: ignora tudo e libera só o que é trabalho próprio.
+# Fica de fora: PDK SAED32 (ref/, lef/), material de laboratório da Synopsys
+# (FC-Synthesis_*), dlibs do Fusion Compiler e arquivos temporários das ferramentas.
+/*
+!/.gitignore
+!/README.md
+!/README_cv32e40p_openhw.md
+!/LICENSE
+
+# RTL (OpenHW Group, licença Solderpad: ver LICENSE)
+!/rtl/
+/rtl/**/*.antes_*
+/rtl/**/*.bak
+
+# Restrições
+!/constraints/
+/constraints/*.antes_*
+
+# Scripts
+!/tool_data/
+/tool_data/*
+!/tool_data/fc/
+/tool_data/fc/*
+!/tool_data/fc/sintese/
+/tool_data/fc/sintese/*
+!/tool_data/fc/sintese/*.tcl
+!/tool_data/fc/sintese/*.md
+/tool_data/fc/sintese/*.tcl.*
+/tool_data/fc/sintese/init_design.tcl
+/tool_data/fc/sintese/scenarios.tcl
+/tool_data/fc/sintese/sintese.tcl
+/tool_data/fc/sintese/tech_setup.tcl
+!/tool_data/fc/sintese/work/
+/tool_data/fc/sintese/work/*
+!/tool_data/fc/sintese/work/run_init.tcl
+!/tool_data/fc/sintese/work/run_synth.tcl
+!/tool_data/fc/sintese/work/fc_init_20261210_1920.log
+!/tool_data/fc/sintese/work/fc_synth_20261210_1920.log
+!/tool_data/fc/pnr/
+/tool_data/fc/pnr/*
+!/tool_data/fc/pnr/*.tcl
+!/tool_data/fc/pnr/work/
+/tool_data/fc/pnr/work/*
+!/tool_data/fc/pnr/work/run_floorplan.tcl
+!/tool_data/fc/pnr/work/run_placement.tcl
+!/tool_data/fc/pnr/work/fc_floorplan.log
+!/tool_data/fc/pnr/work/fc_placement.log
+!/tool_data/fm/
+/tool_data/fm/*
+!/tool_data/fm/*.tcl
+/tool_data/fm/*.tcl.*
+!/tool_data/fm/work/
+/tool_data/fm/work/*
+!/tool_data/fm/work/fm_20261210_1920.log
+!/tool_data/fm/work/fm_placement.log
+!/tool_data/lm/
+/tool_data/lm/*
+!/tool_data/lm/*.tcl
+
+# Relatórios e saídas
+!/rpt/
+/rpt/relatorio_completo_cv32e40p.rpt
+!/outputs/

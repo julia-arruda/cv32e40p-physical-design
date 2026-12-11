@@ -1,0 +1,539 @@
+
+                                 Formality (R)
+
+               Version X-2025.06-SP3 for linux64 - Oct 13, 2025 
+
+                    Copyright (c) 1988 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Build: 10190302
+Hostname: srv-microeletronica2
+Current time: Thu Dec 10 19:29:35 2026
+
+Loading db file '/Tools/synopsys/fm/X-2025.06-SP3/libraries/syn/gtech.db'
+
+Script: ../fm_cv32e40p.tcl
+
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+# FORMALITY: Teste formal de equivalência matemática e a lógica do design. 
+# NAYARA RAMOS E JÚLIA ARRUDA |  RVT
+# Rodar em tool_data/fm/work:  fm_shell -f ../fm_cv32e40p.tcl | tee fm.log
+set PRJT_BASE  "/home/julia.arruda/Downloads/hands_on1/cv32e40p-master"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master
+set TOP        "cv32e40p_top"
+cv32e40p_top
+set RTL_DIR    "$PRJT_BASE/rtl"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl
+set FLIST      "$RTL_DIR/flist.f"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/flist.f
+set SVF        "$PRJT_BASE/outputs/fc/cv32e40p.svf"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p.svf
+set NETLIST    "$PRJT_BASE/outputs/fc/cv32e40p_syn.v"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p_syn.v
+set LIB_DB     "$PRJT_BASE/ref/DBs/saed32rvt_ss0p95v125c.db"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/ref/DBs/saed32rvt_ss0p95v125c.db
+set RPT        "$PRJT_BASE/rpt/fm"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rpt/fm
+file mkdir $RPT
+foreach f [list $FLIST $SVF $NETLIST $LIB_DB] {
+    if {![file exists $f]} { error "ERRO: arquivo não encontrado: $f" }
+}
+# Guia da síntese (renomeações, retiming, constantes...)
+set_svf $SVF
+SVF set to '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p.svf'.
+Info:  Configuring FM with Fusion settings...
+1
+# Biblioteca de células (mesmas células da netlist)
+read_db -technology_library $LIB_DB
+Loading db file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/ref/DBs/saed32rvt_ss0p95v125c.db'
+1
+set_app_var hdlin_error_on_mismatch_message false
+Info:  Use of 'hdlin_error_on_mismatch_message' is deprecated,  using 'set_mismatch_message_filter -warn' instead.
+false
+# Mesmos includes usados no init_design1.tcl
+foreach d [list $RTL_DIR/include \
+                $RTL_DIR/vendor/pulp_platform_common_cells/include \
+                $RTL_DIR/vendor/pulp_platform_fpnew/src] {
+    if {[file isdirectory $d]} { lappend search_path $d }
+}
+# Mesma leitura do flist.f do init_design1.tcl
+set RTL_FILES {}
+set fl [open $FLIST r]
+file13
+while {[gets $fl line] >= 0} {
+    set line [string trim $line]
+    if {$line eq "" || [string index $line 0] eq "#"} { continue }
+    if {[string match "+incdir+*" $line]} {
+        foreach d [split [string range $line 8 end] "+"] { if {$d ne ""} { lappend search_path $d } }
+        continue
+    }
+    if {[string index $line 0] eq "-"} { continue }
+    # Caminhos relativos no flist.f são relativos a $RTL_DIR (projeto autocontido)
+    if {[file pathtype $line] eq "relative"} { set line [file join $RTL_DIR $line] }
+    lappend RTL_FILES $line
+}
+close $fl
+read_sverilog -r -libname WORK $RTL_FILES
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/fdsu/rtl/pa_fdsu_top.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/cf_math_pkg.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/cb_filter_pkg.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/ecc_pkg.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_pkg.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/include/cv32e40p_apu_core_pkg.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/include/cv32e40p_fpu_pkg.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/include/cv32e40p_pkg.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/clock_divider.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/clock_divider_counter.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/fifo_v1.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/fifo_v2.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/find_first_one.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/generic_fifo.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/generic_fifo_adv.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/generic_LFSR_8bit.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/prioarbiter.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/pulp_sync.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/pulp_sync_wedge.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/rrarbiter.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/deprecated/sram.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/addr_decode.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/binary_to_gray.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/cb_filter.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/cdc_2phase.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/cdc_fifo_2phase.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/cdc_fifo_gray.sv'
+Loading include file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/include/common_cells/registers.svh'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/clk_div.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/counter.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/delta_counter.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/ecc_decode.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/ecc_encode.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/edge_detect.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/edge_propagator.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/edge_propagator_rx.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/edge_propagator_tx.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/exp_backoff.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/fall_through_register.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/fifo_v3.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/gray_to_binary.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/id_queue.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/isochronous_spill_register.sv'
+Loading include file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/include/common_cells/registers.svh'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/lfsr.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/lfsr_8bit.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/lfsr_16bit.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/lzc.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/max_counter.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/mv_filter.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/onehot_to_bin.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/plru_tree.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/popcount.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/rr_arb_tree.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/rstgen.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/rstgen_bypass.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/serial_deglitch.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/shift_reg.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/spill_register.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_arbiter.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_arbiter_flushable.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_delay.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_demux.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_fifo.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_filter.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_fork.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_fork_dynamic.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_intf.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_join.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_mux.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_omega_net.sv'
+Warning: INITIAL statements are not supported. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_omega_net.sv Line: 142)  (FMR_VLOG-101)
+Warning: INITIAL statements are not supported. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_omega_net.sv Line: 252)  (FMR_VLOG-101)
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_register.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_to_mem.sv'
+Loading include file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/include/common_cells/registers.svh'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/stream_xbar.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/sub_per_hash.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/sync.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/sync_wedge.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/src/unread.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_cast_multi.sv'
+Loading include file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/include/common_cells/registers.svh'
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_cast_multi.sv Line: 153)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_cast_multi.sv Line: 153)  (FMR_VLOG-075)
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_cast_multi.sv Line: 376)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_cast_multi.sv Line: 376)  (FMR_VLOG-075)
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_cast_multi.sv Line: 778)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_cast_multi.sv Line: 778)  (FMR_VLOG-075)
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_classifier.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_multi.sv'
+Loading include file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/include/common_cells/registers.svh'
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_multi.sv Line: 124)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_multi.sv Line: 124)  (FMR_VLOG-075)
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_multi.sv Line: 209)  (FMR_VLOG-075)
+Warning: Pragma '"simd_synch_done"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_multi.sv Line: 209)  (FMR_VLOG-075)
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_multi.sv Line: 357)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_multi.sv Line: 357)  (FMR_VLOG-075)
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_th_32.sv'
+Loading include file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/include/common_cells/registers.svh'
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_th_32.sv Line: 116)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_th_32.sv Line: 116)  (FMR_VLOG-075)
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_th_32.sv Line: 457)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_divsqrt_th_32.sv Line: 457)  (FMR_VLOG-075)
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma.sv'
+Loading include file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/include/common_cells/registers.svh'
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma.sv Line: 138)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma.sv Line: 138)  (FMR_VLOG-075)
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma.sv Line: 453)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma.sv Line: 453)  (FMR_VLOG-075)
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma.sv Line: 673)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma.sv Line: 673)  (FMR_VLOG-075)
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma_multi.sv'
+Loading include file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/include/common_cells/registers.svh'
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma_multi.sv Line: 153)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma_multi.sv Line: 153)  (FMR_VLOG-075)
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma_multi.sv Line: 539)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma_multi.sv Line: 539)  (FMR_VLOG-075)
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma_multi.sv Line: 822)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_fma_multi.sv Line: 822)  (FMR_VLOG-075)
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_noncomp.sv'
+Loading include file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/include/common_cells/registers.svh'
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_noncomp.sv Line: 123)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_noncomp.sv Line: 123)  (FMR_VLOG-075)
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_noncomp.sv Line: 391)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_noncomp.sv Line: 391)  (FMR_VLOG-075)
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_opgroup_block.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_opgroup_fmt_slice.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_opgroup_multifmt_slice.sv'
+Loading include file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_common_cells/include/common_cells/registers.svh'
+Warning: Pragma 'sync_set_reset' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_opgroup_multifmt_slice.sv Line: 465)  (FMR_VLOG-075)
+Warning: Pragma '"flush_i"' is not used by Formality. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_opgroup_multifmt_slice.sv Line: 465)  (FMR_VLOG-075)
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_rounding.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/src/fpnew_top.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/clk/rtl/gated_clk_cell.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/fdsu/rtl/pa_fdsu_ctrl.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/fdsu/rtl/pa_fdsu_ff1.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/fdsu/rtl/pa_fdsu_pack_single.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/fdsu/rtl/pa_fdsu_prepare.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/fdsu/rtl/pa_fdsu_round_single.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/fdsu/rtl/pa_fdsu_special.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/fdsu/rtl/pa_fdsu_srt_single.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/fpu/rtl/pa_fpu_dp.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/fpu/rtl/pa_fpu_frbus.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/vendor/pulp_platform_fpnew/vendor/opene906/E906_RTL_FACTORY/gen_rtl/fpu/rtl/pa_fpu_src_type.v'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_clock_gate.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_aligner.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_alu.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_alu_div.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_apu_disp.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_compressed_decoder.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_core.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_cs_registers.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_decoder.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_ex_stage.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_ff_one.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_fifo.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_fp_wrapper.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_hwloop_regs.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_id_stage.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_if_stage.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_int_controller.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_load_store_unit.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_obi_interface.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_popcnt.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_prefetch_buffer.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_prefetch_controller.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_register_file_latch.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_sleep_unit.sv'
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_top.sv'
+Current container set to 'r'
+1
+set_top r:/WORK/$TOP
+Setting top design to 'r:/WORK/cv32e40p_top'
+Status:   Elaborating design cv32e40p_top   ...  
+Status:   Elaborating design cv32e40p_core  COREV_PULP=0, COREV_CLUSTER=0, FPU=0, FPU_ADDMUL_LAT=0, FPU_OTHERS_LAT=0, ZFINX=0, NUM_MHPMCOUNTERS=1 ...  
+Information: Created design named 'cv32e40p_core_COREV_PULP0_COREV_CLUSTER0_FPU0_FPU_ADDMUL_LAT0_FPU_OTHERS_LAT0_ZFINX0_NUM_MHPMCOUNTERS1'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_sleep_unit  COREV_CLUSTER=0 ...  
+Information: Created design named 'cv32e40p_sleep_unit_COREV_CLUSTER0'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_clock_gate   ...  
+Status:   Elaborating design cv32e40p_if_stage  COREV_PULP=0, PULP_OBI=0, PULP_SECURE=0, FPU=0, ZFINX=0 ...  
+Information: Created design named 'cv32e40p_if_stage_COREV_PULP0_PULP_OBI0_PULP_SECURE0_FPU0_ZFINX0'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_prefetch_buffer  PULP_OBI=0, COREV_PULP=0 ...  
+Information: Created design named 'cv32e40p_prefetch_buffer_PULP_OBI0_COREV_PULP0'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_prefetch_controller  PULP_OBI=0, COREV_PULP=0, DEPTH=2 ...  
+Information: Created design named 'cv32e40p_prefetch_controller_PULP_OBI0_COREV_PULP0_DEPTH2'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_fifo  FALL_THROUGH=1'b0, DATA_WIDTH=32, DEPTH=2 ...  
+Warning: You are using the unique case but some items may overlap. (Signal: flush_i Block: /cv32e40p_fifo File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_fifo.sv Line: 119)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: flush_but_first_i Block: /cv32e40p_fifo File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_fifo.sv Line: 125)  (FMR_ELAB-116)
+Information: Created design named 'cv32e40p_fifo_0_32_2'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_obi_interface  TRANS_STABLE=0 ...  
+Information: Created design named 'cv32e40p_obi_interface_TRANS_STABLE0'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_aligner   ...  
+Status:   Elaborating design cv32e40p_compressed_decoder  FPU=0, ZFINX=0 ...  
+Information: Created design named 'cv32e40p_compressed_decoder_FPU0_ZFINX0'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_id_stage  COREV_PULP=0, COREV_CLUSTER=0, N_HWLP=2, PULP_SECURE=0, USE_PMP=0, A_EXTENSION=0, APU=0, FPU=0, FPU_ADDMUL_LAT=0, FPU_OTHERS_LAT=0, ZFINX=0, APU_NARGS_CPU=3, APU_WOP_CPU=6, APU_NDSFLAGS_CPU=15, APU_NUSFLAGS_CPU=5, DEBUG_TRIGGER_EN=1 ...  
+Information: Created design named 'cv32e40p_id_stage_COREV_PULP0_COREV_CLUSTER0_N_HWLP2_PULP_SECURE0_USE_PMP0_A_EXTENSION0_APU0_FPU0_FPU_ADDMUL_LAT0_FPU_OTHERS_LAT0_ZFINX0_APU_NARGS_CPU3_APU_WOP_CPU6_APU_NDSFLAGS_CPU15_APU_NUSFLAGS_CPU5_DEBUG_TRIGGER_EN1'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_register_file  ADDR_WIDTH=6, DATA_WIDTH=32, FPU=0, ZFINX=0 ...  
+Information: Created design named 'cv32e40p_register_file_ADDR_WIDTH6_DATA_WIDTH32_FPU0_ZFINX0'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_decoder  COREV_PULP=0, COREV_CLUSTER=0, A_EXTENSION=0, FPU=0, FPU_ADDMUL_LAT=0, FPU_OTHERS_LAT=0, ZFINX=0, PULP_SECURE=0, USE_PMP=0, APU_WOP_CPU=6, DEBUG_TRIGGER_EN=1 ...  
+Information: Created design named 'cv32e40p_decoder_COREV_PULP0_COREV_CLUSTER0_A_EXTENSION0_FPU0_FPU_ADDMUL_LAT0_FPU_OTHERS_LAT0_ZFINX0_PULP_SECURE0_USE_PMP0_APU_WOP_CPU6_DEBUG_TRIGGER_EN1'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_controller  COREV_CLUSTER=0, COREV_PULP=0, FPU=0 ...  
+Warning: You are using the unique case but some items may overlap. (Signal: jump_in_dec Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 543)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: ebrk_insn_i Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 556)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: wfi_active Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 574)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: ecall_insn_i Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 580)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: fencei_insn_i Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 586)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: <unknown> Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 592)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: csr_status_i Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 598)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: data_load_event_i Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 613)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: <unknown> Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 679)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: <unknown> Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 684)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: <unknown> Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 689)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: branch_in_id Block: /cv32e40p_controller/blk_decode_level1 File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 694)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: ebrk_insn_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 933)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: ecall_insn_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 938)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: ebrk_insn_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 1055)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: ecall_insn_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 1065)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: mret_insn_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 1076)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: uret_insn_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 1080)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: dret_insn_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 1084)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: csr_status_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 1089)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: wfi_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 1097)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: fencei_insn_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 1105)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: mret_dec_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 1123)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: uret_dec_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 1129)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: dret_dec_i Block: /cv32e40p_controller File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_controller.sv Line: 1135)  (FMR_ELAB-116)
+Information: Created design named 'cv32e40p_controller_COREV_CLUSTER0_COREV_PULP0_FPU0'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_int_controller  PULP_SECURE=0 ...  
+Information: Created design named 'cv32e40p_int_controller_PULP_SECURE0'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_ex_stage  COREV_PULP=0, FPU=0, APU_NARGS_CPU=3, APU_WOP_CPU=6, APU_NDSFLAGS_CPU=15, APU_NUSFLAGS_CPU=5 ...  
+Information: Created design named 'cv32e40p_ex_stage_COREV_PULP0_FPU0_APU_NARGS_CPU3_APU_WOP_CPU6_APU_NDSFLAGS_CPU15_APU_NUSFLAGS_CPU5'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_alu   ...  
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_alu.sv Line: 275)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_alu.sv Line: 278)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_alu.sv Line: 284)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_alu.sv Line: 287)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_alu.sv Line: 290)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_alu.sv Line: 293)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_alu.sv Line: 168)  (FMR_VLOG-063)
+Status:   Elaborating design cv32e40p_popcnt   ...  
+Status:   Elaborating design cv32e40p_ff_one   ...  
+Status:   Elaborating design cv32e40p_alu_div   ...  
+Status:   Elaborating design cv32e40p_mult   ...  
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 108)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 110)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 111)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 114)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 224)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 266)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 267)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 268)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 269)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 271)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 299)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 300)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 302)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 305)  (FMR_VLOG-063)
+Warning: Signed to unsigned assignment occurs. (File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_mult.sv Line: 312)  (FMR_VLOG-063)
+Status:   Elaborating design cv32e40p_load_store_unit  PULP_OBI=0 ...  
+Information: Created design named 'cv32e40p_load_store_unit_PULP_OBI0'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_obi_interface  TRANS_STABLE=1 ...  
+Information: Created design named 'cv32e40p_obi_interface_TRANS_STABLE1'. (FE-LINK-13)
+Status:   Elaborating design cv32e40p_cs_registers  N_HWLP=2, APU=0, A_EXTENSION=0, FPU=0, ZFINX=0, PULP_SECURE=0, USE_PMP=0, N_PMP_ENTRIES=16, NUM_MHPMCOUNTERS=1, COREV_PULP=0, COREV_CLUSTER=0, DEBUG_TRIGGER_EN=1 ...  
+Warning: You are using the unique case but some items may overlap. (Signal: csr_save_cause_i Block: /cv32e40p_cs_registers File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_cs_registers.sv Line: 1043)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: csr_restore_mret_i Block: /cv32e40p_cs_registers File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_cs_registers.sv Line: 1067)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: csr_restore_dret_i Block: /cv32e40p_cs_registers File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_cs_registers.sv Line: 1074)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: csr_save_if_i Block: /cv32e40p_cs_registers File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_cs_registers.sv Line: 1045)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: csr_save_id_i Block: /cv32e40p_cs_registers File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_cs_registers.sv Line: 1046)  (FMR_ELAB-116)
+Warning: You are using the unique case but some items may overlap. (Signal: csr_save_ex_i Block: /cv32e40p_cs_registers File: /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rtl/cv32e40p_cs_registers.sv Line: 1047)  (FMR_ELAB-116)
+Information: Created design named 'cv32e40p_cs_registers_N_HWLP2_APU0_A_EXTENSION0_FPU0_ZFINX0_PULP_SECURE0_USE_PMP0_N_PMP_ENTRIES16_NUM_MHPMCOUNTERS1_COREV_PULP0_COREV_CLUSTER0_DEBUG_TRIGGER_EN1'. (FE-LINK-13)
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  8 unlinked power cell(s) with unread pg pins.
+Warning:  1 unlinked power cell(s) with unread save/restore retention signals.
+Warning:  72 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design set to 'r:/WORK/cv32e40p_top' with warnings
+   ATTENTION: RTL interpretation messages were produced during link.
+              Verification results may disagree with a logic simulator.
+
+************ RTL Interpretation Summary ************
+************ Design: r:/WORK/cv32e40p_top
+33 FMR_ELAB-116 messages produced   
+
+Please refer to the Formality log file for more details,
+or execute report_hdlin_mismatches.
+****************************************************
+
+Reference design set to 'r:/WORK/cv32e40p_top'
+GHM BEGIN: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.097G, Current time: Thu Dec 10 19:29:40 2026
+GHM END: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.097G, Current time: Thu Dec 10 19:29:40 2026
+1
+# ---------------- IMPLEMENTAÇÃO: netlist ----------------
+read_verilog -i -libname WORK $NETLIST
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p_syn.v'
+Current container set to 'i'
+1
+set_top i:/WORK/$TOP
+Setting top design to 'i:/WORK/cv32e40p_top'
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  8 unlinked power cell(s) with unread pg pins.
+Warning:  1 unlinked power cell(s) with unread save/restore retention signals.
+Warning:  72 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'i:/WORK/cv32e40p_top'
+Implementation design set to 'i:/WORK/cv32e40p_top'
+1
+# ---------------- Comparação ----------------
+match
+Reference design is 'r:/WORK/cv32e40p_top'
+Implementation design is 'i:/WORK/cv32e40p_top'
+Status:  Checking designs...
+    Warning: 1024 (188) undriven nets found in reference (implementation) design; see formality.log for list (FM-399)
+Status:  Building verification models...
+Status:  Checking Consistency...
+    Info: Design(ref) vs SVF ...
+    Info: Completed
+
+    Info: Netlist(impl) vs SVF ...
+    Info: Completed
+
+Status:  Processing Guide Commands...
+    SVF BEGIN: Timestamp: Cpu: 0.002h, Wall: 0.002h, Mem: 1.097G, Current time: Thu Dec 10 19:29:40 2026
+    SVF END: Timestamp: Cpu: 0.005h, Wall: 0.006h, Mem: 1.191G, Current time: Thu Dec 10 19:29:55 2026
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected    Pending Unprocessed     Total
+----------------------------------------------------------------------------
+architecture_netlist:         10          0          0          0         10
+boundary            :         10          0          0          0         10
+boundary_netlist    :         10          0          0          0         10
+breakpoint          :          0          0          0          5          5
+change_names        :          6          0          0          0          6
+constant            :         10          0          0          0         10
+datapath            :         10          0          0          0         10
+environment         :         14          0          0          0         14
+eqop                :          2          0          0          0          2
+file_info           :         39          0          0          0         39
+hier_map            :         25          0          0          0         25
+instance_map        :          2          0          0          0          2
+inv_push            :          2          0          0          0          2
+mark                :         51          0          0          0         51
+merge               :          7          0          0          0          7
+reg_constant        :        238          0          0          0        238
+reg_merging         :          1          0          0          0          1
+replace             :         64          0          0          0         64
+ungroup             :        108          0          0          0        108
+----------------------------------------------------------------------------
+Total               :        609          0          0          5        614
+
+Note: If verification succeeds you can safely ignore unaccepted guidance commands.
+
+SVF files read:
+      /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p.svf
+
+SVF files produced:
+  /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/tool_data/fm/work/formality_svf/
+    svf.txt
+****************************************************************************
+
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 2370 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 238 Matched primary inputs, black-box outputs    
+ 1025(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+ 212(0) Unmatched reference(implementation) unread points    
+----------------------------------------------------------------------------------------    
+Unmatched Objects                                                        REF        IMPL    
+----------------------------------------------------------------------------------------    
+ Cut-points (Cut)                                                       1024           0    
+ Registers                                                                 1           0    
+   DFF                                                                     1           0    
+****************************************************************************************
+
+1
+report_unmatched_points > $RPT/unmatched.rpt
+set ok [verify]
+Reference design is 'r:/WORK/cv32e40p_top'
+Implementation design is 'i:/WORK/cv32e40p_top'
+    
+*********************************** Matching Results ***********************************    
+ 2370 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 238 Matched primary inputs, black-box outputs    
+ 1025(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+ 212(0) Unmatched reference(implementation) unread points    
+----------------------------------------------------------------------------------------    
+Unmatched Objects                                                        REF        IMPL    
+----------------------------------------------------------------------------------------    
+ Cut-points (Cut)                                                       1024           0    
+ Registers                                                                 1           0    
+   DFF                                                                     1           0    
+****************************************************************************************
+
+Status:  Verifying...
+. 0F/0A/2370P/0U (100% Verification completed) 12/10/26 19:30 1231MB/  51sec (36.0 hrs until timeout)
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+   ATTENTION: RTL interpretation messages were produced during link
+              of reference design.
+              Verification results may disagree with a logic simulator.
+-----------------------------------------------------------------------
+ Reference design: r:/WORK/cv32e40p_top
+ Implementation design: i:/WORK/cv32e40p_top
+ 2370 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0     113    1232    1025    2370
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1
+report_status             > $RPT/status.rpt
+report_failing_points     > $RPT/failing.rpt
+report_aborted_points     > $RPT/aborted.rpt
+report_guidance -summary  > $RPT/svf_summary.rpt
+analyze_points -failing   > $RPT/analyze_failing.rpt
+if {$ok} {
+    puts "INFO: FORMALITY PASSOU: RTL e netlist são equivalentes."
+} else {
+    puts "INFO: FORMALITY FALHOU: ver $RPT/failing.rpt e $RPT/unmatched.rpt"
+}
+INFO: FORMALITY PASSOU: RTL e netlist s�o equivalentes.
+exit
+
+Maximum memory usage for this session: 1232 MB
+CPU usage for this session: 51.45 seconds ( 0.01 hours )
+Current time: Thu Dec 10 19:30:31 2026
+Elapsed time: 56 seconds ( 0.02 hours )
+
+Thank you for using Formality (R)!

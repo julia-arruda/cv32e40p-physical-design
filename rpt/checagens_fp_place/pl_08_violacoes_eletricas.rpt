@@ -1,0 +1,79 @@
+****************************************
+Report : constraint
+        -all_violators
+        -max_transition
+        -max_capacitance
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:51:03 2026
+****************************************
+
+
+
+Information: Timer using 1 threads
+Timing Update Started(Full_timing_update) : updateCount: 1 / Mem-peak : 467 MB / Date: Thu Dec 10 21:51:03 2026
+
+Information: Corner ff: no PVT mismatches. (PVT-032)
+Information: Corner tt: no PVT mismatches. (PVT-032)
+Information: Corner ss: no PVT mismatches. (PVT-032)
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p.dlib:cv32e40p_placement.design'. (TIM-125)
+Information: Design Average RC for design cv32e40p_placement  (NEX-011)
+Information: r = 1.787806 ohm/um, via_r = 0.488380 ohm/cut, c = 0.077952 ff/um, cc = 0.000000 ff/um (X dir) (NEX-017)
+Information: r = 1.785714 ohm/um, via_r = 0.601315 ohm/cut, c = 0.091012 ff/um, cc = 0.000000 ff/um (Y dir) (NEX-017)
+Information: The RC mode used is VR for design 'cv32e40p_top'. (NEX-022)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 14522, routed nets = 0, across physical hierarchy nets = 0, parasitics cached nets = 14521, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+************************************************************
+Timer Settings:
+Delay Calculation Style:                   auto
+Signal Integrity Analysis:                 disabled
+Timing Window Analysis:                    disabled
+Advanced Waveform Propagation:             disabled
+Variation Type:                            fixed_derate
+Clock Reconvergence Pessimism Removal:     disabled
+Advanced Receiver Model:                   disabled
+LLE:                                       disabled
+ML Acceleration:                           off
+Smart Arc Optimization:                    disabled
+************************************************************
+Timing Update Completed: Mem-peak: 595 MB / Date: Thu Dec 10 21:51:06 2026
+
+   Mode: func Corner: ff
+   Scenario: func_ff
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 0
+
+   Mode: func Corner: ss
+   Scenario: func_ss
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 0
+
+   Mode: func Corner: tt
+   Scenario: func_tt
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 0
+
+   Mode: func Corner: ff
+   Scenario: func_ff
+  ---------------------------------------------------------------------------
+   Number of max_capacitance violation(s): 0
+
+   Mode: func Corner: ss
+   Scenario: func_ss
+   max_capacitance                                                             
+                             Required        Actual                            
+   Net                      Capacitance    Capacitance       Slack  Violation  
+  ---------------------------------------------------------------------------
+   core_i/N25389               32.00          32.15          -0.15  (VIOLATED) 
+     PIN : core_i/A18310/Y     32.00          32.15          -0.15  (VIOLATED) 
+
+  ---------------------------------------------------------------------------
+   Number of max_capacitance violation(s): 1
+
+   Mode: func Corner: tt
+   Scenario: func_tt
+  ---------------------------------------------------------------------------
+   Number of max_capacitance violation(s): 0
+
+   Total number of violation(s): 1
+1

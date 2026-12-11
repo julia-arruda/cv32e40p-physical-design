@@ -1,0 +1,32 @@
+
+****************************************
+Report : clock_gating
+Design : cv32e40p_init
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 19:29:31 2026
+****************************************
+
+
+                             Clock Gating Summary
+          ------------------------------------------------------------------
+          |  Number of Clock gating elements         |             2       |
+          |                                          |                     |
+          |  Number of Tool-Inserted Clock gates     |         0   (0.00%) |
+          |                                          |                     |
+          |  Number of Pre-Existing Clock gates      |         2 (100.00%) |
+          |                                          |                     |
+          |  Number of Gated registers               |      1229  (99.76%) |
+          |                                          |                     |
+          |  Number of Tool-Inserted Gated registers |         0   (0.00%) |
+          |                                          |                     |
+          |  Number of Pre-Existing Gated registers  |      1229  (99.76%) |
+          |                                          |                     |
+          |  Number of Ungated registers             |         3   (0.24%) |
+          |                                          |                     |
+          |  Total number of registers               |          1232       |
+          |                                          |                     |
+          |  Max number of Clock Gate Levels         |             2       |
+          ------------------------------------------------------------------
+
+
+1

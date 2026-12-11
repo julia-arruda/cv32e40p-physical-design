@@ -1,0 +1,80 @@
+****************************************
+Report : power
+        -significant_digits 2
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:45:50 2026
+****************************************
+Information: Activity propagation will be performed for scenario func_tt.
+Information: Doing activity propagation for mode 'func' and corner 'tt' with effort level 'medium'. (POW-024)
+Information: Timer-derived activity data is cached on scenario func_tt (POW-052)
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Running switching activity propagation in scalar mode!
+
+ **** Information : No. of simulation cycles = 6 ****
+Mode: func
+Corner: tt
+Scenario: func_tt
+Voltage: 1.05
+Temperature: 25.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+Warning: Power table extrapolation (extrapolation mode) for port Y on cell core_i/phfnr_buf_23368 for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.004158 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port D on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[2] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.016594 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[2] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[2] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port QN on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[2] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port A1 on cell core_i/ctmi_34989 for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Y on cell core_i/ctmi_34989 for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Y on cell core_i/ctmi_34989 for parameter Cout. Lowest table value = 0.000100, highest table value = 0.008000, value = 1000.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Y on cell core_i/ctmi_34987 for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Y on cell core_i/phfnr_buf_23375 for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.005398 (POW-046)
+Note - message 'POW-046' limit (10) exceeded. Remainder will be suppressed.
+Warning: Fall toggles on pin core_i/ex_stage_i/alu_i/alu_div_i/ResInv_SP_reg/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin core_i/cs_registers_i/dcsr_q_reg[step]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin core_i/cs_registers_i/gen_trigger_regs.tmatch_value_q_reg[31]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin core_i/cs_registers_i/gen_trigger_regs.tmatch_value_q_reg[28]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin core_i/cs_registers_i/gen_trigger_regs.tmatch_value_q_reg[24]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin core_i/cs_registers_i/gen_trigger_regs.tmatch_value_q_reg[23]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin core_i/cs_registers_i/gen_trigger_regs.tmatch_value_q_reg[21]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin core_i/cs_registers_i/gen_trigger_regs.tmatch_value_q_reg[20]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin core_i/cs_registers_i/gen_trigger_regs.tmatch_value_q_reg[18]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin core_i/cs_registers_i/gen_trigger_regs.tmatch_value_q_reg[17]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Note - message 'POW-069' limit (10) exceeded. Remainder will be suppressed.
+
+  Cell Internal Power    = -8.89e+08 pW ( -0.6%)
+  Net Switching Power    = 1.50e+11 pW (100.6%)
+Total Dynamic Power      = 1.49e+11 pW (100.0%)
+
+Cell Leakage Power       = 4.94e+09 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+black_box                 0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+clock_network            -9.68e+08               1.50e+11               7.11e+06               1.49e+11    ( 96.7%)        i
+register                  1.74e+07               7.64e+06               2.27e+09               2.30e+09    (  1.5%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             6.14e+07               1.15e+08               2.66e+09               2.84e+09    (  1.8%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                    -8.89e+08 pW            1.50e+11 pW            4.94e+09 pW            1.54e+11 pW
+1

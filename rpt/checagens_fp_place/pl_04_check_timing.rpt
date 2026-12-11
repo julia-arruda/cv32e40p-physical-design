@@ -1,0 +1,13 @@
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  TCK-001      Warn   2          The reported endpoint '%endpoint' is unconstrained. Reason: '%re...
+  ----------------------------------------------------------------------------------------------------
+Total messages: 2, Errors: 0, Warnings: 2, Info: 0, SevereError: 0, Fatal: 0
+
+
+Messages
+--------
+Warning: The reported endpoint 'instr_addr_o[1]' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+Warning: The reported endpoint 'instr_addr_o[0]' is unconstrained. Reason: 'case constant'. Mode:'func'. (TCK-001)
+1

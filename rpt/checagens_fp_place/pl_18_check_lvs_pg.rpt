@@ -1,0 +1,26 @@
+Information: Using 1 threads for LVS
+[Check Short] Stage 1	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 1-2	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 2	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 2-2	Elapsed =    0:00:01, CPU =    0:00:01
+[Check Short] Stage 3	Elapsed =    0:00:01, CPU =    0:00:01
+[Check Short] End	Elapsed =    0:00:01, CPU =    0:00:01
+[Check Net] Init	Elapsed =    0:00:01, CPU =    0:00:01
+[Check Net] All nets are submitted.
+[Check Net] 10% 	Elapsed =    0:00:01, CPU =    0:00:01
+[Check Net] 100%	Elapsed =    0:00:01, CPU =    0:00:01
+Information: Detected open violation for Net VSS. BBox: (10.0000 10.0000)(303.6000 302.5360). (RT-585)
+
+===============================================================
+    Maximum number of violations is set to 1000
+    Abort checking when more than 1000 violations are found
+    All violations might not be found.
+===============================================================
+Total number of input nets is 2.
+Total number of short violations is 0.
+Total number of open nets is 1.
+Open nets are VSS 
+Total number of floating route violations is 0.
+
+Elapsed =    0:00:01, CPU =    0:00:01
+1

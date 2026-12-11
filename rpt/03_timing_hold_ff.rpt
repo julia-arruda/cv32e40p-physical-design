@@ -1,0 +1,338 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 10
+        -report_by design
+        -nosplit
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 19:29:25 2026
+****************************************
+
+  Startpoint: core_i/ex_stage_i/alu_i/alu_div_i/Cnt_DP_reg[0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/ex_stage_i/alu_i/alu_div_i/Cnt_DP_reg[0] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                                                 Incr      Path  
+  ---------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                               0.00      0.00
+  clock network delay (ideal)                                           0.00      0.00
+
+  core_i/ex_stage_i/alu_i/alu_div_i/Cnt_DP_reg[0]/CLK (SDFFARX1_RVT)    0.00      0.00 r
+  core_i/ex_stage_i/alu_i/alu_div_i/Cnt_DP_reg[0]/QN (SDFFARX1_RVT)     0.03      0.03 f
+  core_i/A19551/Y (AO22X1_RVT)                                          0.02      0.05 f
+  core_i/ex_stage_i/alu_i/alu_div_i/Cnt_DP_reg[0]/D (SDFFARX1_RVT)      0.00      0.05 f
+  data arrival time                                                               0.05
+
+  clock clk_i (rise edge)                                               0.00      0.00
+  clock network delay (ideal)                                           0.00      0.00
+  core_i/ex_stage_i/alu_i/alu_div_i/Cnt_DP_reg[0]/CLK (SDFFARX1_RVT)    0.00      0.00 r
+  library hold time                                                    -0.02     -0.02
+  data required time                                                             -0.02
+  ---------------------------------------------------------------------------------------------
+  data required time                                                             -0.02
+  data arrival time                                                              -0.05
+  ---------------------------------------------------------------------------------------------
+  slack (MET)                                                                     0.07
+
+
+
+  Startpoint: core_i/if_stage_i/prefetch_buffer_i/fifo_i/status_cnt_q_reg[0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/if_stage_i/prefetch_buffer_i/fifo_i/status_cnt_q_reg[0] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                                                                Incr      Path  
+  ------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+
+  core_i/if_stage_i/prefetch_buffer_i/fifo_i/status_cnt_q_reg[0]/CLK (SDFFARX1_RVT)    0.00      0.00 r
+  core_i/if_stage_i/prefetch_buffer_i/fifo_i/status_cnt_q_reg[0]/QN (SDFFARX1_RVT)     0.03      0.03 f
+  core_i/ctmi_35041/Y (OA22X1_RVT)                                                     0.02      0.06 f
+  core_i/if_stage_i/prefetch_buffer_i/fifo_i/status_cnt_q_reg[0]/D (SDFFARX1_RVT)      0.00      0.06 f
+  data arrival time                                                                              0.06
+
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+  core_i/if_stage_i/prefetch_buffer_i/fifo_i/status_cnt_q_reg[0]/CLK (SDFFARX1_RVT)    0.00      0.00 r
+  library hold time                                                                   -0.02     -0.02
+  data required time                                                                            -0.02
+  ------------------------------------------------------------------------------------------------------------
+  data required time                                                                            -0.02
+  data arrival time                                                                             -0.06
+  ------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.08
+
+
+
+  Startpoint: core_i/ex_stage_i/alu_i/alu_div_i/State_SP_reg[0] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/ex_stage_i/alu_i/alu_div_i/State_SP_reg[1] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                                                                Incr      Path  
+  ------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+
+  core_i/ex_stage_i/alu_i/alu_div_i/State_SP_reg[0]/CLK (SDFFARX1_RVT)                 0.00      0.00 r
+  core_i/ex_stage_i/alu_i/alu_div_i/State_SP_reg[0]/QN (SDFFARX1_RVT)                  0.04      0.04 f
+  core_i/ctmi_38045/Y (AOI22X1_RVT)                                                    0.02      0.06 r
+  core_i/ex_stage_i/alu_i/alu_div_i/State_SP_reg[1]/D (SDFFARX1_RVT)                   0.00      0.06 r
+  data arrival time                                                                              0.06
+
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+  core_i/ex_stage_i/alu_i/alu_div_i/State_SP_reg[1]/CLK (SDFFARX1_RVT)                 0.00      0.00 r
+  library hold time                                                                   -0.02     -0.02
+  data required time                                                                            -0.02
+  ------------------------------------------------------------------------------------------------------------
+  data required time                                                                            -0.02
+  data arrival time                                                                             -0.06
+  ------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.08
+
+
+
+  Startpoint: core_i/if_stage_i/aligner_i/pc_q_reg[3] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/if_stage_i/aligner_i/pc_q_reg[3] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                                                                Incr      Path  
+  ------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+
+  core_i/if_stage_i/aligner_i/pc_q_reg[3]/CLK (SDFFARX1_RVT)                           0.00      0.00 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[3]/QN (SDFFARX1_RVT)                            0.03      0.03 f
+  core_i/ctmi_37810/Y (NAND3X0_RVT)                                                    0.01      0.04 r
+  core_i/ctmi_37803/Y (AND3X1_RVT)                                                     0.02      0.06 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[3]/D (SDFFARX1_RVT)                             0.00      0.06 r
+  data arrival time                                                                              0.06
+
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+  core_i/if_stage_i/aligner_i/pc_q_reg[3]/CLK (SDFFARX1_RVT)                           0.00      0.00 r
+  library hold time                                                                   -0.02     -0.02
+  data required time                                                                            -0.02
+  ------------------------------------------------------------------------------------------------------------
+  data required time                                                                            -0.02
+  data arrival time                                                                             -0.06
+  ------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.08
+
+
+
+  Startpoint: core_i/id_stage_i/controller_i/debug_force_wakeup_q_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/id_stage_i/controller_i/debug_force_wakeup_q_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                                                                Incr      Path  
+  ------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+
+  core_i/id_stage_i/controller_i/debug_force_wakeup_q_reg/CLK (SDFFARX1_RVT)           0.00      0.00 r
+  core_i/id_stage_i/controller_i/debug_force_wakeup_q_reg/QN (SDFFARX1_RVT)            0.03      0.03 f
+  core_i/id_stage_i/A2513/Y (AOI21X1_RVT)                                              0.03      0.06 r
+  core_i/id_stage_i/controller_i/debug_force_wakeup_q_reg/D (SDFFARX1_RVT)             0.00      0.06 r
+  data arrival time                                                                              0.06
+
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+  core_i/id_stage_i/controller_i/debug_force_wakeup_q_reg/CLK (SDFFARX1_RVT)           0.00      0.00 r
+  library hold time                                                                   -0.02     -0.02
+  data required time                                                                            -0.02
+  ------------------------------------------------------------------------------------------------------------
+  data required time                                                                            -0.02
+  data arrival time                                                                             -0.06
+  ------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.08
+
+
+
+  Startpoint: core_i/if_stage_i/aligner_i/pc_q_reg[5] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/if_stage_i/aligner_i/pc_q_reg[5] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                                                                Incr      Path  
+  ------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+
+  core_i/if_stage_i/aligner_i/pc_q_reg[5]/CLK (SDFFARX1_RVT)                           0.00      0.00 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[5]/QN (SDFFARX1_RVT)                            0.03      0.03 f
+  core_i/ctmi_37790/Y (NAND3X0_RVT)                                                    0.01      0.04 r
+  core_i/ctmi_37783/Y (AND3X1_RVT)                                                     0.02      0.06 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[5]/D (SDFFARX1_RVT)                             0.00      0.06 r
+  data arrival time                                                                              0.06
+
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+  core_i/if_stage_i/aligner_i/pc_q_reg[5]/CLK (SDFFARX1_RVT)                           0.00      0.00 r
+  library hold time                                                                   -0.02     -0.02
+  data required time                                                                            -0.02
+  ------------------------------------------------------------------------------------------------------------
+  data required time                                                                            -0.02
+  data arrival time                                                                             -0.06
+  ------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.08
+
+
+
+  Startpoint: core_i/if_stage_i/aligner_i/pc_q_reg[7] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/if_stage_i/aligner_i/pc_q_reg[7] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                                                                Incr      Path  
+  ------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+
+  core_i/if_stage_i/aligner_i/pc_q_reg[7]/CLK (SDFFARX1_RVT)                           0.00      0.00 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[7]/QN (SDFFARX1_RVT)                            0.03      0.03 f
+  core_i/ctmi_37770/Y (NAND3X0_RVT)                                                    0.01      0.05 r
+  core_i/ctmi_37763/Y (AND3X1_RVT)                                                     0.02      0.06 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[7]/D (SDFFARX1_RVT)                             0.00      0.06 r
+  data arrival time                                                                              0.06
+
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+  core_i/if_stage_i/aligner_i/pc_q_reg[7]/CLK (SDFFARX1_RVT)                           0.00      0.00 r
+  library hold time                                                                   -0.02     -0.02
+  data required time                                                                            -0.02
+  ------------------------------------------------------------------------------------------------------------
+  data required time                                                                            -0.02
+  data arrival time                                                                             -0.06
+  ------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.08
+
+
+
+  Startpoint: core_i/if_stage_i/aligner_i/pc_q_reg[27] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/if_stage_i/aligner_i/pc_q_reg[27] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                                                                Incr      Path  
+  ------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+
+  core_i/if_stage_i/aligner_i/pc_q_reg[27]/CLK (SDFFARX1_RVT)                          0.00      0.00 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[27]/QN (SDFFARX1_RVT)                           0.03      0.03 f
+  core_i/ctmi_37587/Y (NAND3X0_RVT)                                                    0.01      0.04 r
+  core_i/ctmi_37579/Y (AND3X1_RVT)                                                     0.02      0.06 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[27]/D (SDFFARX1_RVT)                            0.00      0.06 r
+  data arrival time                                                                              0.06
+
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+  core_i/if_stage_i/aligner_i/pc_q_reg[27]/CLK (SDFFARX1_RVT)                          0.00      0.00 r
+  library hold time                                                                   -0.02     -0.02
+  data required time                                                                            -0.02
+  ------------------------------------------------------------------------------------------------------------
+  data required time                                                                            -0.02
+  data arrival time                                                                             -0.06
+  ------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.08
+
+
+
+  Startpoint: core_i/if_stage_i/aligner_i/pc_q_reg[13] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/if_stage_i/aligner_i/pc_q_reg[13] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                                                                Incr      Path  
+  ------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+
+  core_i/if_stage_i/aligner_i/pc_q_reg[13]/CLK (SDFFARX1_RVT)                          0.00      0.00 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[13]/QN (SDFFARX1_RVT)                           0.03      0.03 f
+  core_i/ctmi_37715/Y (NAND3X0_RVT)                                                    0.01      0.05 r
+  core_i/ctmi_37707/Y (AND3X1_RVT)                                                     0.02      0.06 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[13]/D (SDFFARX1_RVT)                            0.00      0.06 r
+  data arrival time                                                                              0.06
+
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+  core_i/if_stage_i/aligner_i/pc_q_reg[13]/CLK (SDFFARX1_RVT)                          0.00      0.00 r
+  library hold time                                                                   -0.02     -0.02
+  data required time                                                                            -0.02
+  ------------------------------------------------------------------------------------------------------------
+  data required time                                                                            -0.02
+  data arrival time                                                                             -0.06
+  ------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.08
+
+
+
+  Startpoint: core_i/if_stage_i/aligner_i/pc_q_reg[21] (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/if_stage_i/aligner_i/pc_q_reg[21] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: ff
+  Scenario: func_ff
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                                                                Incr      Path  
+  ------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+
+  core_i/if_stage_i/aligner_i/pc_q_reg[21]/CLK (SDFFARX1_RVT)                          0.00      0.00 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[21]/QN (SDFFARX1_RVT)                           0.03      0.03 f
+  core_i/ctmi_37641/Y (NAND3X0_RVT)                                                    0.01      0.04 r
+  core_i/ctmi_37633/Y (AND3X1_RVT)                                                     0.02      0.06 r
+  core_i/if_stage_i/aligner_i/pc_q_reg[21]/D (SDFFARX1_RVT)                            0.00      0.06 r
+  data arrival time                                                                              0.06
+
+  clock clk_i (rise edge)                                                              0.00      0.00
+  clock network delay (ideal)                                                          0.00      0.00
+  core_i/if_stage_i/aligner_i/pc_q_reg[21]/CLK (SDFFARX1_RVT)                          0.00      0.00 r
+  library hold time                                                                   -0.02     -0.02
+  data required time                                                                            -0.02
+  ------------------------------------------------------------------------------------------------------------
+  data required time                                                                            -0.02
+  data arrival time                                                                             -0.06
+  ------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.08
+
+
+1

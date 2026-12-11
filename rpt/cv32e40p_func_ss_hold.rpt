@@ -1,0 +1,549 @@
+Warning: Scenario func_ss is not configured for hold analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 10
+        -report_by design
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 19:21:24 2026
+****************************************
+
+  Startpoint: core_i/id_stage_i/csr_access_ex_o_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mcountinhibit_q_reg[0] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/id_stage_i/csr_access_ex_o_reg/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/id_stage_i/csr_access_ex_o_reg/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/B_0/Z (WVGTECH_BUF)                       0.00      0.00 r ~
+  core_i/C45/Z[11] (*SELECT_OP.2_12_2_1_12_33)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13735/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13736/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13737/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13738/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13739/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13907/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13908/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13909/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13910/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13795/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13796/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/I_12/Z (WVGTECH_NOT)       0.00      0.00 f ~
+  core_i/cs_registers_i/C15540/Z (WVGTECH_AND2)    0.00      0.00 f ~
+  core_i/cs_registers_i/I_321/Z (WVGTECH_NOT)      0.00      0.00 r ~
+  core_i/cs_registers_i/C14642/Z[0] (*SELECT_OP.2_3_2_1_3_33)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/mcountinhibit_q_reg[0]/next_state (*SEQGEN.1839103_210_2)
+                                                   0.00      0.00 r
+  data arrival time                                          0.00
+
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  core_i/cs_registers_i/mcountinhibit_q_reg[0]/clocked_on (*SEQGEN.1839103_210_2)
+                                                   0.00      0.00 r
+  library hold time                                0.00      0.00
+  data required time                                         0.00
+  ------------------------------------------------------------------------
+  data required time                                         0.00
+  data arrival time                                         -0.00
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: core_i/id_stage_i/csr_access_ex_o_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mcountinhibit_q_reg[2] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/id_stage_i/csr_access_ex_o_reg/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/id_stage_i/csr_access_ex_o_reg/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/B_0/Z (WVGTECH_BUF)                       0.00      0.00 r ~
+  core_i/C45/Z[11] (*SELECT_OP.2_12_2_1_12_33)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13735/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13736/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13737/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13738/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13739/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13907/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13908/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13909/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13910/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13795/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13796/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/I_12/Z (WVGTECH_NOT)       0.00      0.00 f ~
+  core_i/cs_registers_i/C15540/Z (WVGTECH_AND2)    0.00      0.00 f ~
+  core_i/cs_registers_i/I_321/Z (WVGTECH_NOT)      0.00      0.00 r ~
+  core_i/cs_registers_i/C14642/Z[1] (*SELECT_OP.2_3_2_1_3_33)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/mcountinhibit_q_reg[2]/next_state (*SEQGEN.1839103_210_2)
+                                                   0.00      0.00 r
+  data arrival time                                          0.00
+
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  core_i/cs_registers_i/mcountinhibit_q_reg[2]/clocked_on (*SEQGEN.1839103_210_2)
+                                                   0.00      0.00 r
+  library hold time                                0.00      0.00
+  data required time                                         0.00
+  ------------------------------------------------------------------------
+  data required time                                         0.00
+  data arrival time                                         -0.00
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: core_i/id_stage_i/csr_access_ex_o_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mcountinhibit_q_reg[3] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/id_stage_i/csr_access_ex_o_reg/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/id_stage_i/csr_access_ex_o_reg/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/B_0/Z (WVGTECH_BUF)                       0.00      0.00 r ~
+  core_i/C45/Z[11] (*SELECT_OP.2_12_2_1_12_33)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13735/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13736/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13737/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13738/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13739/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13907/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13908/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13909/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13910/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13795/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13796/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/I_12/Z (WVGTECH_NOT)       0.00      0.00 f ~
+  core_i/cs_registers_i/C15540/Z (WVGTECH_AND2)    0.00      0.00 f ~
+  core_i/cs_registers_i/I_321/Z (WVGTECH_NOT)      0.00      0.00 r ~
+  core_i/cs_registers_i/C14642/Z[2] (*SELECT_OP.2_3_2_1_3_33)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/mcountinhibit_q_reg[3]/next_state (*SEQGEN.1839103_210_2)
+                                                   0.00      0.00 r
+  data arrival time                                          0.00
+
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  core_i/cs_registers_i/mcountinhibit_q_reg[3]/clocked_on (*SEQGEN.1839103_210_2)
+                                                   0.00      0.00 r
+  library hold time                                0.00      0.00
+  data required time                                         0.00
+  ------------------------------------------------------------------------
+  data required time                                         0.00
+  data arrival time                                         -0.00
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: core_i/id_stage_i/csr_access_ex_o_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmevent_q_reg[3][0] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/id_stage_i/csr_access_ex_o_reg/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/id_stage_i/csr_access_ex_o_reg/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/B_0/Z (WVGTECH_BUF)                       0.00      0.00 r ~
+  core_i/C45/Z[11] (*SELECT_OP.2_12_2_1_12_33)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13735/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13736/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13737/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13738/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13739/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13907/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13908/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13909/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13926/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13927/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13928/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/I_21/Z (WVGTECH_NOT)       0.00      0.00 f ~
+  core_i/cs_registers_i/C15542/Z (WVGTECH_OR29)    0.00      0.00 f ~
+  core_i/cs_registers_i/C15541/Z (WVGTECH_AND2)    0.00      0.00 f ~
+  core_i/cs_registers_i/I_322/Z (WVGTECH_NOT)      0.00      0.00 r ~
+  core_i/cs_registers_i/C14644/Z[0] (*SELECT_OP.2_16_2_1_16_33)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/mhpmevent_q_reg[3][0]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  data arrival time                                          0.00
+
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  core_i/cs_registers_i/mhpmevent_q_reg[3][0]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  library hold time                                0.00      0.00
+  data required time                                         0.00
+  ------------------------------------------------------------------------
+  data required time                                         0.00
+  data arrival time                                         -0.00
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: core_i/id_stage_i/csr_access_ex_o_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmevent_q_reg[3][1] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/id_stage_i/csr_access_ex_o_reg/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/id_stage_i/csr_access_ex_o_reg/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/B_0/Z (WVGTECH_BUF)                       0.00      0.00 r ~
+  core_i/C45/Z[11] (*SELECT_OP.2_12_2_1_12_33)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13735/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13736/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13737/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13738/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13739/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13907/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13908/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13909/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13926/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13927/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13928/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/I_21/Z (WVGTECH_NOT)       0.00      0.00 f ~
+  core_i/cs_registers_i/C15542/Z (WVGTECH_OR29)    0.00      0.00 f ~
+  core_i/cs_registers_i/C15541/Z (WVGTECH_AND2)    0.00      0.00 f ~
+  core_i/cs_registers_i/I_322/Z (WVGTECH_NOT)      0.00      0.00 r ~
+  core_i/cs_registers_i/C14644/Z[1] (*SELECT_OP.2_16_2_1_16_33)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/mhpmevent_q_reg[3][1]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  data arrival time                                          0.00
+
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  core_i/cs_registers_i/mhpmevent_q_reg[3][1]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  library hold time                                0.00      0.00
+  data required time                                         0.00
+  ------------------------------------------------------------------------
+  data required time                                         0.00
+  data arrival time                                         -0.00
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: core_i/id_stage_i/csr_access_ex_o_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmevent_q_reg[3][2] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/id_stage_i/csr_access_ex_o_reg/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/id_stage_i/csr_access_ex_o_reg/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/B_0/Z (WVGTECH_BUF)                       0.00      0.00 r ~
+  core_i/C45/Z[11] (*SELECT_OP.2_12_2_1_12_33)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13735/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13736/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13737/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13738/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13739/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13907/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13908/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13909/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13926/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13927/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13928/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/I_21/Z (WVGTECH_NOT)       0.00      0.00 f ~
+  core_i/cs_registers_i/C15542/Z (WVGTECH_OR29)    0.00      0.00 f ~
+  core_i/cs_registers_i/C15541/Z (WVGTECH_AND2)    0.00      0.00 f ~
+  core_i/cs_registers_i/I_322/Z (WVGTECH_NOT)      0.00      0.00 r ~
+  core_i/cs_registers_i/C14644/Z[2] (*SELECT_OP.2_16_2_1_16_33)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/mhpmevent_q_reg[3][2]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  data arrival time                                          0.00
+
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  core_i/cs_registers_i/mhpmevent_q_reg[3][2]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  library hold time                                0.00      0.00
+  data required time                                         0.00
+  ------------------------------------------------------------------------
+  data required time                                         0.00
+  data arrival time                                         -0.00
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: core_i/id_stage_i/csr_access_ex_o_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmevent_q_reg[3][3] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/id_stage_i/csr_access_ex_o_reg/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/id_stage_i/csr_access_ex_o_reg/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/B_0/Z (WVGTECH_BUF)                       0.00      0.00 r ~
+  core_i/C45/Z[11] (*SELECT_OP.2_12_2_1_12_33)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13735/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13736/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13737/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13738/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13739/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13907/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13908/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13909/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13926/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13927/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13928/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/I_21/Z (WVGTECH_NOT)       0.00      0.00 f ~
+  core_i/cs_registers_i/C15542/Z (WVGTECH_OR29)    0.00      0.00 f ~
+  core_i/cs_registers_i/C15541/Z (WVGTECH_AND2)    0.00      0.00 f ~
+  core_i/cs_registers_i/I_322/Z (WVGTECH_NOT)      0.00      0.00 r ~
+  core_i/cs_registers_i/C14644/Z[3] (*SELECT_OP.2_16_2_1_16_33)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/mhpmevent_q_reg[3][3]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  data arrival time                                          0.00
+
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  core_i/cs_registers_i/mhpmevent_q_reg[3][3]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  library hold time                                0.00      0.00
+  data required time                                         0.00
+  ------------------------------------------------------------------------
+  data required time                                         0.00
+  data arrival time                                         -0.00
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: core_i/id_stage_i/csr_access_ex_o_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmevent_q_reg[3][4] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/id_stage_i/csr_access_ex_o_reg/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/id_stage_i/csr_access_ex_o_reg/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/B_0/Z (WVGTECH_BUF)                       0.00      0.00 r ~
+  core_i/C45/Z[11] (*SELECT_OP.2_12_2_1_12_33)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13735/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13736/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13737/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13738/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13739/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13907/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13908/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13909/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13926/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13927/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13928/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/I_21/Z (WVGTECH_NOT)       0.00      0.00 f ~
+  core_i/cs_registers_i/C15542/Z (WVGTECH_OR29)    0.00      0.00 f ~
+  core_i/cs_registers_i/C15541/Z (WVGTECH_AND2)    0.00      0.00 f ~
+  core_i/cs_registers_i/I_322/Z (WVGTECH_NOT)      0.00      0.00 r ~
+  core_i/cs_registers_i/C14644/Z[4] (*SELECT_OP.2_16_2_1_16_33)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/mhpmevent_q_reg[3][4]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  data arrival time                                          0.00
+
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  core_i/cs_registers_i/mhpmevent_q_reg[3][4]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  library hold time                                0.00      0.00
+  data required time                                         0.00
+  ------------------------------------------------------------------------
+  data required time                                         0.00
+  data arrival time                                         -0.00
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: core_i/id_stage_i/csr_access_ex_o_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmevent_q_reg[3][5] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/id_stage_i/csr_access_ex_o_reg/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/id_stage_i/csr_access_ex_o_reg/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/B_0/Z (WVGTECH_BUF)                       0.00      0.00 r ~
+  core_i/C45/Z[11] (*SELECT_OP.2_12_2_1_12_33)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13735/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13736/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13737/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13738/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13739/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13907/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13908/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13909/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13926/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13927/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13928/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/I_21/Z (WVGTECH_NOT)       0.00      0.00 f ~
+  core_i/cs_registers_i/C15542/Z (WVGTECH_OR29)    0.00      0.00 f ~
+  core_i/cs_registers_i/C15541/Z (WVGTECH_AND2)    0.00      0.00 f ~
+  core_i/cs_registers_i/I_322/Z (WVGTECH_NOT)      0.00      0.00 r ~
+  core_i/cs_registers_i/C14644/Z[5] (*SELECT_OP.2_16_2_1_16_33)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/mhpmevent_q_reg[3][5]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  data arrival time                                          0.00
+
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  core_i/cs_registers_i/mhpmevent_q_reg[3][5]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  library hold time                                0.00      0.00
+  data required time                                         0.00
+  ------------------------------------------------------------------------
+  data required time                                         0.00
+  data arrival time                                         -0.00
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: core_i/id_stage_i/csr_access_ex_o_reg (rising edge-triggered flip-flop clocked by clk_i)
+  Endpoint: core_i/cs_registers_i/mhpmevent_q_reg[3][6] (rising edge-triggered flip-flop clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: clk_i
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  core_i/id_stage_i/csr_access_ex_o_reg/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  core_i/id_stage_i/csr_access_ex_o_reg/Q (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r ~
+  core_i/B_0/Z (WVGTECH_BUF)                       0.00      0.00 r ~
+  core_i/C45/Z[11] (*SELECT_OP.2_12_2_1_12_33)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13735/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13736/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13737/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13738/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13739/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13907/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13908/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13909/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13926/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13927/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/C13928/Z (WVGTECH_OR2)     0.00      0.00 r ~
+  core_i/cs_registers_i/I_21/Z (WVGTECH_NOT)       0.00      0.00 f ~
+  core_i/cs_registers_i/C15542/Z (WVGTECH_OR29)    0.00      0.00 f ~
+  core_i/cs_registers_i/C15541/Z (WVGTECH_AND2)    0.00      0.00 f ~
+  core_i/cs_registers_i/I_322/Z (WVGTECH_NOT)      0.00      0.00 r ~
+  core_i/cs_registers_i/C14644/Z[6] (*SELECT_OP.2_16_2_1_16_33)
+                                                   0.00      0.00 r ~
+  core_i/cs_registers_i/mhpmevent_q_reg[3][6]/next_state (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  data arrival time                                          0.00
+
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  core_i/cs_registers_i/mhpmevent_q_reg[3][6]/clocked_on (*SEQGEN.1839103_120_2)
+                                                   0.00      0.00 r
+  library hold time                                0.00      0.00
+  data required time                                         0.00
+  ------------------------------------------------------------------------
+  data required time                                         0.00
+  data arrival time                                         -0.00
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+1

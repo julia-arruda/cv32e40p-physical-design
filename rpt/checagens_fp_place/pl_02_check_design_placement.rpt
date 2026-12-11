@@ -1,0 +1,60 @@
+****************************************
+ Report : check_design 
+ Options: { pre_clock_tree_stage legality netlist physical_constraints design_mismatch timing scan_chain clock_trees }
+ Design : cv32e40p_top
+ Version: X-2025.06-SP3
+ Date   : Thu Dec 10 21:49:48 2026
+****************************************
+
+Running mega-check 'pre_clock_tree_stage': 
+    Running atomic-check 'design_mismatch'
+    Running atomic-check 'scan_chain'
+    Running atomic-check 'mv_design'
+    Running atomic-check 'legality'
+    Running atomic-check 'timing'
+    Running atomic-check 'clock_trees'
+    Running atomic-check 'hier_pre_clock_tree'
+Running atomic-check 'legality'
+Running atomic-check 'netlist'
+Running atomic-check 'physical_constraints'
+Running atomic-check 'design_mismatch'
+Running atomic-check 'timing'
+Running atomic-check 'scan_chain'
+Running atomic-check 'clock_trees'
+
+  *** EMS Message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  CTS-008      Warn   14         Clock reference cell %libcell has %value.
+  DCHK-004     Warn   67         In design '%design', input pin '%object' of hierarchical cell '%...
+  DCHK-016     Warn   216        In design '%design', port '%object' is not connected to any nets.
+  DCHK-082     Warn   18         Placement blockage '%placement_blockage' lie partially or comple...
+  DCHK-104     Info   6          The layer '%layer' does not contain any PG shapes.
+  DCHK-105     Warn   44         The spacing of layer '%layer' is greater than the difference of ...
+  DFT-011      Info   2          The design has no scan chain defined in the scandef.
+  TCK-001      Warn   4          The reported endpoint '%endpoint' is unconstrained. Reason: '%re...
+  ----------------------------------------------------------------------------------------------------
+  Total 371 EMS messages : 0 errors, 363 warnings, 8 info.
+  ----------------------------------------------------------------------------------------------------
+
+  *** Non-EMS message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  CTS-101      Info   2          %s will work on the following scenarios.
+  CTS-107      Info   2          %s will work on all clocks in active scenarios, including %d mas...
+  CTS-973      Info   2          The value of option cts.compile.enable_cell_relocation has been ...
+  LGL-404      Warn   2          auto_stagger is enabled in router for via ladder, but it is not ...
+  NPLDRC-003   Info   2          Reading PG structure for '%s'.
+  PDC-003      Warn   6          Routing direction of metal layer %s is neither "horizontal" nor ...
+  PVT-032      Info   3          Corner %s: no PVT mismatches.
+  ----------------------------------------------------------------------------------------------------
+  Total 19 non-EMS messages : 0 errors, 8 warnings, 11 info.
+  ----------------------------------------------------------------------------------------------------
+
+Warning: EMS database "check_design.ems" already exists, over-writing it. (EMS-040)
+
+Information: EMS database is saved to file 'check_design.ems'.
+Information: Non-EMS messages are saved into file 'check_design2026Dec10214948.log'.
+1

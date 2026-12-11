@@ -1,0 +1,194 @@
+
+                                 Formality (R)
+
+               Version X-2025.06-SP3 for linux64 - Oct 13, 2025 
+
+                    Copyright (c) 1988 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Build: 10190302
+Hostname: srv-microeletronica2
+Current time: Thu Dec 10 21:49:46 2026
+
+Loading db file '/Tools/synopsys/fm/X-2025.06-SP3/libraries/syn/gtech.db'
+
+Script: ../fm_synth_vs_placement.tcl
+
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+# FORMALITY: netlist da síntese (referência) x netlist do placement (implementação)
+# NAYARA RAMOS E JÚLIA ARRUDA | RVT
+# Verifica se o place_opt (buffers, troca de células, ECO de capacitância e
+# tie cells nas saídas constantes) não mudou a função lógica.
+# Rodar em tool_data/fm/work:  fm_shell -f ../fm_synth_vs_placement.tcl | tee fm_placement.log
+set PRJT_BASE  "/home/julia.arruda/Downloads/hands_on1/cv32e40p-master"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master
+set TOP        "cv32e40p_top"
+cv32e40p_top
+set REF_NET    "$PRJT_BASE/outputs/fc/cv32e40p_syn.v"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p_syn.v
+set IMP_NET    "$PRJT_BASE/outputs/fc/cv32e40p_placement.v"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p_placement.v
+set SVF        "$PRJT_BASE/outputs/fc/cv32e40p_pnr.svf"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p_pnr.svf
+set LIB_DB     "$PRJT_BASE/ref/DBs/saed32rvt_ss0p95v125c.db"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/ref/DBs/saed32rvt_ss0p95v125c.db
+set RPT        "$PRJT_BASE/rpt/fm_placement"
+/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/rpt/fm_placement
+file mkdir $RPT
+foreach f [list $REF_NET $IMP_NET $LIB_DB] {
+    if {![file exists $f]} { error "ERRO: arquivo não encontrado: $f" }
+}
+# Guia do P&R (se existir)
+if {[file exists $SVF]} { set_svf $SVF }
+SVF set to '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p_pnr.svf'.
+Info:  Configuring FM with Fusion settings...
+1
+read_db -technology_library $LIB_DB
+Loading db file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/ref/DBs/saed32rvt_ss0p95v125c.db'
+1
+# ---------------- REFERÊNCIA: netlist da síntese ----------------
+read_verilog -r -libname WORK $REF_NET
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p_syn.v'
+Current container set to 'r'
+1
+set_top r:/WORK/$TOP
+Setting top design to 'r:/WORK/cv32e40p_top'
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  8 unlinked power cell(s) with unread pg pins.
+Warning:  1 unlinked power cell(s) with unread save/restore retention signals.
+Warning:  72 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'r:/WORK/cv32e40p_top'
+Reference design set to 'r:/WORK/cv32e40p_top'
+1
+# ---------------- IMPLEMENTAÇÃO: netlist do placement ----------------
+read_verilog -i -libname WORK $IMP_NET
+Loading verilog file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p_placement.v'
+Current container set to 'i'
+1
+set_top i:/WORK/$TOP
+Setting top design to 'i:/WORK/cv32e40p_top'
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  8 unlinked power cell(s) with unread pg pins.
+Warning:  1 unlinked power cell(s) with unread save/restore retention signals.
+Warning:  72 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'i:/WORK/cv32e40p_top'
+Implementation design set to 'i:/WORK/cv32e40p_top'
+1
+# ---------------- Comparação ----------------
+match
+Reference design is 'r:/WORK/cv32e40p_top'
+Implementation design is 'i:/WORK/cv32e40p_top'
+Status:  Checking designs...
+    Warning: 188 (188) undriven nets found in reference (implementation) design; see formality.log for list (FM-399)
+Status:  Building verification models...
+Status:  Checking Consistency...
+    Info: Netlist(impl) vs SVF ...
+    Info: Completed
+
+Status:  Processing Guide Commands...
+    SVF BEGIN: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.010G, Current time: Thu Dec 10 21:49:47 2026
+    SVF END: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 1.010G, Current time: Thu Dec 10 21:49:47 2026
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected    Pending Unprocessed     Total
+----------------------------------------------------------------------------
+breakpoint          :          0          0          0          5          5
+environment         :          9          0          0          0          9
+file_info           :          1          0          0          0          1
+----------------------------------------------------------------------------
+Total               :         10          0          0          5         15
+
+Note: If verification succeeds you can safely ignore unaccepted guidance commands.
+
+SVF files read:
+      /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/outputs/fc/cv32e40p_pnr.svf
+
+SVF files produced:
+  /home/julia.arruda/Downloads/hands_on1/cv32e40p-master/tool_data/fm/work/formality_svf/
+    svf.txt
+****************************************************************************
+
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 2370 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 238 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+1
+report_unmatched_points > $RPT/unmatched.rpt
+set ok [verify]
+Reference design is 'r:/WORK/cv32e40p_top'
+Implementation design is 'i:/WORK/cv32e40p_top'
+    
+*********************************** Matching Results ***********************************    
+ 2370 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 238 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+Status:  Verifying...
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+----------------------
+ Reference design: r:/WORK/cv32e40p_top
+ Implementation design: i:/WORK/cv32e40p_top
+ 2370 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0     113    1232    1025    2370
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1
+report_status             > $RPT/status.rpt
+report_failing_points     > $RPT/failing.rpt
+report_aborted_points     > $RPT/aborted.rpt
+analyze_points -failing   > $RPT/analyze_failing.rpt
+if {$ok} {
+    puts "INFO: FORMALITY PASSOU: netlist da síntese e do placement são equivalentes."
+} else {
+    puts "INFO: FORMALITY FALHOU: ver $RPT/failing.rpt e $RPT/unmatched.rpt"
+}
+INFO: FORMALITY PASSOU: netlist da s�ntese e do placement s�o equivalentes.
+exit
+
+Maximum memory usage for this session: 1062 MB
+CPU usage for this session: 7.29 seconds ( 0.00 hours )
+Current time: Thu Dec 10 21:49:52 2026
+Elapsed time: 7 seconds ( 0.00 hours )
+
+Thank you for using Formality (R)!

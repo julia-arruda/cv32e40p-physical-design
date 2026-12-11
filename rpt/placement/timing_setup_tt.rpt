@@ -1,0 +1,678 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 10
+        -report_by design
+        -nosplit
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:45:50 2026
+****************************************
+
+  Startpoint: irq_i[23] (input port clocked by clk_i)
+  Endpoint: core_sleep_o (output port clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk_i (rise edge)                          0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  input external delay                             2.50      2.50 r
+  irq_i[23] (in)                                   0.00      2.50 r
+  core_i/id_stage_i/ctmi_32457/Y (AO22X1_RVT)      0.05      2.55 r
+  core_i/id_stage_i/ctmi_32456/Y (AO221X1_RVT)     0.05      2.60 r
+  core_i/id_stage_i/ctmi_32455/Y (AO221X1_RVT)     0.05      2.64 r
+  core_i/id_stage_i/ctmi_32454/Y (AO221X1_RVT)     0.05      2.70 r
+  core_i/id_stage_i/ctmi_32450/Y (OR3X2_RVT)       0.07      2.77 r
+  core_i/ctmi_34985/Y (NOR3X0_RVT)                 0.09      2.86 f
+  core_sleep_o (out)                               0.00      2.86 f
+  data arrival time                                          2.86
+
+  clock clk_i (rise edge)                          5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  output external delay                           -1.25      3.75
+  data required time                                         3.75
+  ------------------------------------------------------------------------
+  data required time                                         3.75
+  data arrival time                                         -2.86
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.89
+
+
+
+  Startpoint: rst_ni (input port clocked by clk_i)
+  Endpoint: instr_addr_o[22] (output port clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                                                                 Incr      Path  
+  -------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                               0.00      0.00
+  clock network delay (ideal)                                                           0.00      0.00
+  input external delay                                                                  0.50      0.50 r
+  rst_ni (in)                                                                           0.00      0.50 r
+  core_i/HFSINV_12390_26818/Y (INVX32_RVT)                                              0.05      0.55 f
+  core_i/HFSINV_2090_26815/Y (INVX8_RVT)                                                0.06      0.61 r
+  core_i/ctmTdsLR_1_27351/Y (NAND2X0_RVT)                                               0.08      0.70 f
+  core_i/ctmTdsLR_2_27352/Y (INVX8_RVT)                                                 0.05      0.74 r
+  core_i/id_stage_i/ctmi_33803/Y (AO22X1_RVT)                                           0.06      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  -------------------------------------------------------------------------------------------------------------
+  transparency window #1
+
+  clock clk_i(rise edge)                                                                0.00      0.00
+  clock latency (ideal)                                                                 0.00      0.00
+  transparency open edge                                                                          0.00
+
+  clock clk_i(fall edge)                                                                2.50      2.50
+  clock latency (ideal)                                                                 0.00      2.50
+  library setup time                                                                   -0.03      2.47
+  transparency close edge                                                                         2.47
+
+  available borrow at through pin                                                       1.66      0.80
+  -------------------------------------------------------------------------------------------------------------
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/Q (LATCHX1_RVT)                      0.07      0.87 r
+  core_i/ctmi_16186/Y (AO22X1_RVT)                                                      0.05      0.92 r
+  core_i/ctmi_16182/Y (NOR4X1_RVT)                                                      0.06      0.98 f
+  core_i/ZBUF_2_inst_28301/Y (NBUFFX2_RVT)                                              0.05      1.03 f
+  core_i/ctmTdsLR_1_26981/Y (AND4X1_RVT)                                                0.06      1.09 f
+  core_i/ctmTdsLR_2_26982/Y (NAND2X0_RVT)                                               0.08      1.17 r
+  core_i/A18694/Y (AO22X1_RVT)                                                          0.06      1.23 r
+  core_i/A22137/CO (FADDX2_RVT)                                                         0.07      1.29 r
+  core_i/ctmTdsLR_1_27232/Y (OAI21X1_RVT)                                               0.07      1.37 f
+  core_i/A24249/Y (NAND3X0_RVT)                                                         0.04      1.40 r
+  core_i/A24251/Y (NAND2X0_RVT)                                                         0.07      1.47 f
+  core_i/A24306/Y (OAI221X1_RVT)                                                        0.12      1.59 r
+  core_i/ctmTdsLR_1_27889/Y (OA222X1_RVT)                                               0.07      1.67 r
+  core_i/A22287/CO (FADDX2_RVT)                                                         0.06      1.73 r
+  core_i/id_stage_i/RS_OP_641_13983_41215_J1/snps_ADD_637/ctmi_7245/Y (XNOR2X1_RVT)     0.10      1.83 r
+  core_i/ctmTdsLR_2_27663/Y (AO221X1_RVT)                                               0.08      1.91 r
+  core_i/A19744/Y (AO22X1_RVT)                                                          0.07      1.98 r
+  core_i/ctmTdsLR_1_27906/Y (AO21X1_RVT)                                                0.04      2.02 r
+  core_i/ctmTdsLR_1_28002/Y (AO22X1_RVT)                                                0.06      2.08 r
+  ZBUF_4_inst_28388/Y (NBUFFX8_RVT)                                                     0.04      2.12 r
+  instr_addr_o[22] (out)                                                                0.01      2.13 r
+  data arrival time                                                                               2.13
+
+  clock clk_i (rise edge)                                                               5.00      5.00
+  clock network delay (ideal)                                                           0.00      5.00
+  output external delay                                                                -1.50      3.50
+  data required time                                                                              3.50
+  -------------------------------------------------------------------------------------------------------------
+  data required time                                                                              3.50
+  data arrival time                                                                              -2.13
+  -------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                     1.37
+
+
+
+  Startpoint: rst_ni (input port clocked by clk_i)
+  Endpoint: instr_addr_o[10] (output port clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                                                                 Incr      Path  
+  -------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                               0.00      0.00
+  clock network delay (ideal)                                                           0.00      0.00
+  input external delay                                                                  0.50      0.50 r
+  rst_ni (in)                                                                           0.00      0.50 r
+  core_i/HFSINV_12390_26818/Y (INVX32_RVT)                                              0.05      0.55 f
+  core_i/HFSINV_2090_26815/Y (INVX8_RVT)                                                0.06      0.61 r
+  core_i/ctmTdsLR_1_27351/Y (NAND2X0_RVT)                                               0.08      0.70 f
+  core_i/ctmTdsLR_2_27352/Y (INVX8_RVT)                                                 0.05      0.74 r
+  core_i/id_stage_i/ctmi_33803/Y (AO22X1_RVT)                                           0.06      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  -------------------------------------------------------------------------------------------------------------
+  transparency window #1
+
+  clock clk_i(rise edge)                                                                0.00      0.00
+  clock latency (ideal)                                                                 0.00      0.00
+  transparency open edge                                                                          0.00
+
+  clock clk_i(fall edge)                                                                2.50      2.50
+  clock latency (ideal)                                                                 0.00      2.50
+  library setup time                                                                   -0.03      2.47
+  transparency close edge                                                                         2.47
+
+  available borrow at through pin                                                       1.66      0.80
+  -------------------------------------------------------------------------------------------------------------
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/Q (LATCHX1_RVT)                      0.07      0.87 r
+  core_i/ctmi_16186/Y (AO22X1_RVT)                                                      0.05      0.92 r
+  core_i/ctmi_16182/Y (NOR4X1_RVT)                                                      0.06      0.98 f
+  core_i/ZBUF_2_inst_28301/Y (NBUFFX2_RVT)                                              0.05      1.03 f
+  core_i/ctmTdsLR_1_26981/Y (AND4X1_RVT)                                                0.06      1.09 f
+  core_i/ctmTdsLR_2_26982/Y (NAND2X0_RVT)                                               0.08      1.17 r
+  core_i/A18694/Y (AO22X1_RVT)                                                          0.06      1.23 r
+  core_i/A22137/CO (FADDX2_RVT)                                                         0.07      1.29 r
+  core_i/ctmTdsLR_1_27232/Y (OAI21X1_RVT)                                               0.07      1.37 f
+  core_i/A24249/Y (NAND3X0_RVT)                                                         0.04      1.40 r
+  core_i/A24251/Y (NAND2X0_RVT)                                                         0.07      1.47 f
+  core_i/phfnr_buf_24006/Y (INVX0_RVT)                                                  0.05      1.52 r
+  core_i/A22256/CO (FADDX1_RVT)                                                         0.06      1.59 r
+  core_i/id_stage_i/RS_OP_641_13983_41215_J1/snps_ADD_637/ctmi_7296/Y (XNOR2X1_RVT)     0.10      1.69 r
+  core_i/ctmi_37743/Y (AO22X1_RVT)                                                      0.05      1.74 r
+  core_i/A19629/Y (AO221X1_RVT)                                                         0.05      1.79 r
+  core_i/ctmi_25293/Y (AO221X1_RVT)                                                     0.07      1.86 r
+  core_i/ctmi_37739/Y (AO221X1_RVT)                                                     0.07      1.93 r
+  core_i/A19768/Y (OA21X1_RVT)                                                          0.05      1.99 r
+  core_i/ctmi_38325/Y (AO22X1_RVT)                                                      0.06      2.04 r
+  ZBUF_4_inst_28553/Y (NBUFFX8_RVT)                                                     0.04      2.09 r
+  instr_addr_o[10] (out)                                                                0.01      2.10 r
+  data arrival time                                                                               2.10
+
+  clock clk_i (rise edge)                                                               5.00      5.00
+  clock network delay (ideal)                                                           0.00      5.00
+  output external delay                                                                -1.50      3.50
+  data required time                                                                              3.50
+  -------------------------------------------------------------------------------------------------------------
+  data required time                                                                              3.50
+  data arrival time                                                                              -2.10
+  -------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                     1.40
+
+
+
+  Startpoint: rst_ni (input port clocked by clk_i)
+  Endpoint: instr_addr_o[27] (output port clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                                                                 Incr      Path  
+  -------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                               0.00      0.00
+  clock network delay (ideal)                                                           0.00      0.00
+  input external delay                                                                  0.50      0.50 r
+  rst_ni (in)                                                                           0.00      0.50 r
+  core_i/HFSINV_12390_26818/Y (INVX32_RVT)                                              0.05      0.55 f
+  core_i/HFSINV_2090_26815/Y (INVX8_RVT)                                                0.06      0.61 r
+  core_i/ctmTdsLR_1_27351/Y (NAND2X0_RVT)                                               0.08      0.70 f
+  core_i/ctmTdsLR_2_27352/Y (INVX8_RVT)                                                 0.05      0.74 r
+  core_i/id_stage_i/ctmi_33803/Y (AO22X1_RVT)                                           0.06      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  -------------------------------------------------------------------------------------------------------------
+  transparency window #1
+
+  clock clk_i(rise edge)                                                                0.00      0.00
+  clock latency (ideal)                                                                 0.00      0.00
+  transparency open edge                                                                          0.00
+
+  clock clk_i(fall edge)                                                                2.50      2.50
+  clock latency (ideal)                                                                 0.00      2.50
+  library setup time                                                                   -0.03      2.47
+  transparency close edge                                                                         2.47
+
+  available borrow at through pin                                                       1.66      0.80
+  -------------------------------------------------------------------------------------------------------------
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/Q (LATCHX1_RVT)                      0.07      0.87 r
+  core_i/ctmi_16186/Y (AO22X1_RVT)                                                      0.05      0.92 r
+  core_i/ctmi_16182/Y (NOR4X1_RVT)                                                      0.06      0.98 f
+  core_i/ZBUF_2_inst_28301/Y (NBUFFX2_RVT)                                              0.05      1.03 f
+  core_i/ctmTdsLR_1_26981/Y (AND4X1_RVT)                                                0.06      1.09 f
+  core_i/ctmTdsLR_2_26982/Y (NAND2X0_RVT)                                               0.08      1.17 r
+  core_i/A18694/Y (AO22X1_RVT)                                                          0.06      1.23 r
+  core_i/A22137/CO (FADDX2_RVT)                                                         0.07      1.29 r
+  core_i/ctmTdsLR_1_27232/Y (OAI21X1_RVT)                                               0.07      1.37 f
+  core_i/A24249/Y (NAND3X0_RVT)                                                         0.04      1.40 r
+  core_i/A24251/Y (NAND2X0_RVT)                                                         0.07      1.47 f
+  core_i/A24306/Y (OAI221X1_RVT)                                                        0.12      1.59 r
+  core_i/A24313/Y (AO21X1_RVT)                                                          0.06      1.66 r
+  core_i/ctmTdsLR_1_27997/Y (NAND2X0_RVT)                                               0.03      1.68 f
+  core_i/ctmTdsLR_2_27998/Y (NAND2X0_RVT)                                               0.04      1.72 r
+  core_i/id_stage_i/RS_OP_641_13983_41215_J1/snps_ADD_637/ctmi_7226/Y (XNOR2X1_RVT)     0.10      1.82 r
+  core_i/ctmi_37585/Y (AO22X2_RVT)                                                      0.09      1.90 r
+  core_i/ctmTdsLR_1_27739/Y (AO222X1_RVT)                                               0.09      1.99 r
+  core_i/ctmTdsLR_1_27903/Y (AO22X1_RVT)                                                0.05      2.05 r
+  ZBUF_4_inst_28505/Y (NBUFFX4_RVT)                                                     0.04      2.09 r
+  instr_addr_o[27] (out)                                                                0.00      2.10 r
+  data arrival time                                                                               2.10
+
+  clock clk_i (rise edge)                                                               5.00      5.00
+  clock network delay (ideal)                                                           0.00      5.00
+  output external delay                                                                -1.50      3.50
+  data required time                                                                              3.50
+  -------------------------------------------------------------------------------------------------------------
+  data required time                                                                              3.50
+  data arrival time                                                                              -2.10
+  -------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                     1.40
+
+
+
+  Startpoint: rst_ni (input port clocked by clk_i)
+  Endpoint: instr_addr_o[23] (output port clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                                                                 Incr      Path  
+  -------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                               0.00      0.00
+  clock network delay (ideal)                                                           0.00      0.00
+  input external delay                                                                  0.50      0.50 f
+  rst_ni (in)                                                                           0.00      0.50 f
+  core_i/HFSBUF_5842_26821/Y (NBUFFX16_RVT)                                             0.09      0.59 f
+  core_i/HFSBUF_4763_26820/Y (NBUFFX2_RVT)                                              0.04      0.63 f
+  core_i/ctmTdsLR_1_27339/Y (NAND2X1_RVT)                                               0.06      0.69 r
+  core_i/ctmTdsLR_2_27340/Y (INVX8_RVT)                                                 0.03      0.72 f
+  core_i/id_stage_i/ctmi_33426/Y (AO22X1_RVT)                                           0.06      0.78 f
+  core_i/id_stage_i/register_file_i/mem_reg[3][7]/D (LATCHX1_RVT)                       0.00      0.78 f
+  -------------------------------------------------------------------------------------------------------------
+  transparency window #1
+
+  clock clk_i(rise edge)                                                                0.00      0.00
+  clock latency (ideal)                                                                 0.00      0.00
+  transparency open edge                                                                          0.00
+
+  clock clk_i(fall edge)                                                                2.50      2.50
+  clock latency (ideal)                                                                 0.00      2.50
+  library setup time                                                                   -0.03      2.47
+  transparency close edge                                                                         2.47
+
+  available borrow at through pin                                                       1.69      0.78
+  -------------------------------------------------------------------------------------------------------------
+  core_i/id_stage_i/register_file_i/mem_reg[3][7]/D (LATCHX1_RVT)                       0.00      0.78 f
+  core_i/id_stage_i/register_file_i/mem_reg[3][7]/Q (LATCHX1_RVT)                       0.05      0.83 f
+  core_i/id_stage_i/A6441/Y (AO22X1_RVT)                                                0.06      0.89 f
+  core_i/id_stage_i/A6442/Y (NOR4X1_RVT)                                                0.08      0.96 r
+  core_i/ctmi_14076/Y (NAND3X0_RVT)                                                     0.10      1.06 f
+  core_i/ctmi_16100/Y (OR3X2_RVT)                                                       0.10      1.16 f
+  core_i/A18679/Y (AO22X1_RVT)                                                          0.05      1.20 f
+  core_i/id_stage_i/RS_OP_641_13983_41215_J1/snps_ADD_637/ctmi_7152/Y (NAND2X0_RVT)     0.04      1.24 r
+  core_i/A20905/Y (NAND2X0_RVT)                                                         0.03      1.27 f
+  core_i/A18928/Y (NAND2X0_RVT)                                                         0.04      1.30 r
+  core_i/ctmi_16206/Y (OA21X1_RVT)                                                      0.05      1.35 r
+  core_i/A24249/Y (NAND3X0_RVT)                                                         0.04      1.39 f
+  core_i/A24251/Y (NAND2X0_RVT)                                                         0.08      1.47 r
+  core_i/A24306/Y (OAI221X1_RVT)                                                        0.10      1.57 f
+  core_i/ctmTdsLR_1_27889/Y (OA222X1_RVT)                                               0.08      1.65 f
+  core_i/id_stage_i/RS_OP_641_13983_41215_J1/snps_ADD_637/ctmi_7239/Y (AO21X1_RVT)      0.05      1.71 f
+  core_i/A22285/S (FADDX2_RVT)                                                          0.13      1.83 r
+  core_i/A19671/Y (AO222X1_RVT)                                                         0.11      1.94 r
+  core_i/ctmi_38287/Y (AO21X1_RVT)                                                      0.05      1.99 r
+  core_i/ctmTdsLR_1_27905/Y (AO22X1_RVT)                                                0.05      2.04 r
+  ZBUF_4_inst_28588/Y (NBUFFX4_RVT)                                                     0.05      2.09 r
+  instr_addr_o[23] (out)                                                                0.00      2.09 r
+  data arrival time                                                                               2.09
+
+  clock clk_i (rise edge)                                                               5.00      5.00
+  clock network delay (ideal)                                                           0.00      5.00
+  output external delay                                                                -1.50      3.50
+  data required time                                                                              3.50
+  -------------------------------------------------------------------------------------------------------------
+  data required time                                                                              3.50
+  data arrival time                                                                              -2.09
+  -------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                     1.41
+
+
+
+  Startpoint: rst_ni (input port clocked by clk_i)
+  Endpoint: instr_addr_o[24] (output port clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                                                                 Incr      Path  
+  -------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                               0.00      0.00
+  clock network delay (ideal)                                                           0.00      0.00
+  input external delay                                                                  0.50      0.50 r
+  rst_ni (in)                                                                           0.00      0.50 r
+  core_i/HFSINV_12390_26818/Y (INVX32_RVT)                                              0.05      0.55 f
+  core_i/HFSINV_2090_26815/Y (INVX8_RVT)                                                0.06      0.61 r
+  core_i/ctmTdsLR_1_27351/Y (NAND2X0_RVT)                                               0.08      0.70 f
+  core_i/ctmTdsLR_2_27352/Y (INVX8_RVT)                                                 0.05      0.74 r
+  core_i/id_stage_i/ctmi_33803/Y (AO22X1_RVT)                                           0.06      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  -------------------------------------------------------------------------------------------------------------
+  transparency window #1
+
+  clock clk_i(rise edge)                                                                0.00      0.00
+  clock latency (ideal)                                                                 0.00      0.00
+  transparency open edge                                                                          0.00
+
+  clock clk_i(fall edge)                                                                2.50      2.50
+  clock latency (ideal)                                                                 0.00      2.50
+  library setup time                                                                   -0.03      2.47
+  transparency close edge                                                                         2.47
+
+  available borrow at through pin                                                       1.66      0.80
+  -------------------------------------------------------------------------------------------------------------
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/Q (LATCHX1_RVT)                      0.07      0.87 r
+  core_i/ctmi_16186/Y (AO22X1_RVT)                                                      0.05      0.92 r
+  core_i/ctmi_16182/Y (NOR4X1_RVT)                                                      0.06      0.98 f
+  core_i/ZBUF_2_inst_28301/Y (NBUFFX2_RVT)                                              0.05      1.03 f
+  core_i/ctmTdsLR_1_26981/Y (AND4X1_RVT)                                                0.06      1.09 f
+  core_i/ctmTdsLR_2_26982/Y (NAND2X0_RVT)                                               0.08      1.17 r
+  core_i/A18694/Y (AO22X1_RVT)                                                          0.06      1.23 r
+  core_i/A22137/CO (FADDX2_RVT)                                                         0.07      1.29 r
+  core_i/ctmTdsLR_1_27232/Y (OAI21X1_RVT)                                               0.07      1.37 f
+  core_i/A24249/Y (NAND3X0_RVT)                                                         0.04      1.40 r
+  core_i/A24251/Y (NAND2X0_RVT)                                                         0.07      1.47 f
+  core_i/A24306/Y (OAI221X1_RVT)                                                        0.12      1.59 r
+  core_i/ctmTdsLR_1_27889/Y (OA222X1_RVT)                                               0.07      1.67 r
+  core_i/id_stage_i/RS_OP_641_13983_41215_J1/snps_ADD_637/ctmi_7239/Y (AO21X1_RVT)      0.05      1.72 r
+  core_i/A22285/CO (FADDX2_RVT)                                                         0.06      1.78 r
+  core_i/id_stage_i/RS_OP_641_13983_41215_J1/snps_ADD_637/ctmi_7236/Y (XNOR2X2_RVT)     0.09      1.87 r
+  core_i/ctmTdsLR_2_27656/Y (AO21X1_RVT)                                                0.07      1.94 r
+  core_i/A24984/Y (AND2X1_RVT)                                                          0.04      1.98 r
+  core_i/ctmTdsLR_1_27904/Y (AO22X1_RVT)                                                0.05      2.03 r
+  ZBUF_4_inst_28591/Y (NBUFFX4_RVT)                                                     0.05      2.08 r
+  instr_addr_o[24] (out)                                                                0.00      2.08 r
+  data arrival time                                                                               2.08
+
+  clock clk_i (rise edge)                                                               5.00      5.00
+  clock network delay (ideal)                                                           0.00      5.00
+  output external delay                                                                -1.50      3.50
+  data required time                                                                              3.50
+  -------------------------------------------------------------------------------------------------------------
+  data required time                                                                              3.50
+  data arrival time                                                                              -2.08
+  -------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                     1.42
+
+
+
+  Startpoint: rst_ni (input port clocked by clk_i)
+  Endpoint: instr_addr_o[30] (output port clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                                                                 Incr      Path  
+  -------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                               0.00      0.00
+  clock network delay (ideal)                                                           0.00      0.00
+  input external delay                                                                  0.50      0.50 r
+  rst_ni (in)                                                                           0.00      0.50 r
+  core_i/HFSINV_12390_26818/Y (INVX32_RVT)                                              0.05      0.55 f
+  core_i/HFSINV_2090_26815/Y (INVX8_RVT)                                                0.06      0.61 r
+  core_i/ctmTdsLR_1_27351/Y (NAND2X0_RVT)                                               0.08      0.70 f
+  core_i/ctmTdsLR_2_27352/Y (INVX8_RVT)                                                 0.05      0.74 r
+  core_i/id_stage_i/ctmi_33803/Y (AO22X1_RVT)                                           0.06      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  -------------------------------------------------------------------------------------------------------------
+  transparency window #1
+
+  clock clk_i(rise edge)                                                                0.00      0.00
+  clock latency (ideal)                                                                 0.00      0.00
+  transparency open edge                                                                          0.00
+
+  clock clk_i(fall edge)                                                                2.50      2.50
+  clock latency (ideal)                                                                 0.00      2.50
+  library setup time                                                                   -0.03      2.47
+  transparency close edge                                                                         2.47
+
+  available borrow at through pin                                                       1.66      0.80
+  -------------------------------------------------------------------------------------------------------------
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/Q (LATCHX1_RVT)                      0.07      0.87 r
+  core_i/ctmi_16186/Y (AO22X1_RVT)                                                      0.05      0.92 r
+  core_i/ctmi_16182/Y (NOR4X1_RVT)                                                      0.06      0.98 f
+  core_i/ZBUF_2_inst_28301/Y (NBUFFX2_RVT)                                              0.05      1.03 f
+  core_i/ctmTdsLR_1_26981/Y (AND4X1_RVT)                                                0.06      1.09 f
+  core_i/ctmTdsLR_2_26982/Y (NAND2X0_RVT)                                               0.08      1.17 r
+  core_i/A18694/Y (AO22X1_RVT)                                                          0.06      1.23 r
+  core_i/A22137/CO (FADDX2_RVT)                                                         0.07      1.29 r
+  core_i/ctmTdsLR_1_27232/Y (OAI21X1_RVT)                                               0.07      1.37 f
+  core_i/A24249/Y (NAND3X0_RVT)                                                         0.04      1.40 r
+  core_i/A24251/Y (NAND2X0_RVT)                                                         0.07      1.47 f
+  core_i/A24306/Y (OAI221X1_RVT)                                                        0.12      1.59 r
+  core_i/A24312/Y (AO221X1_RVT)                                                         0.07      1.66 r
+  core_i/A22143/CO (FADDX2_RVT)                                                         0.07      1.73 r
+  core_i/A22144/CO (FADDX2_RVT)                                                         0.06      1.79 r
+  core_i/A22146/S (FADDX2_RVT)                                                          0.13      1.93 f
+  core_i/ctmTdsLR_2_27008/Y (AND3X1_RVT)                                                0.06      1.99 f
+  core_i/ctmTdsLR_3_27009/Y (AO221X1_RVT)                                               0.04      2.03 f
+  ZBUF_4_inst_28515/Y (NBUFFX4_RVT)                                                     0.04      2.07 f
+  instr_addr_o[30] (out)                                                                0.00      2.07 f
+  data arrival time                                                                               2.07
+
+  clock clk_i (rise edge)                                                               5.00      5.00
+  clock network delay (ideal)                                                           0.00      5.00
+  output external delay                                                                -1.50      3.50
+  data required time                                                                              3.50
+  -------------------------------------------------------------------------------------------------------------
+  data required time                                                                              3.50
+  data arrival time                                                                              -2.07
+  -------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                     1.43
+
+
+
+  Startpoint: rst_ni (input port clocked by clk_i)
+  Endpoint: instr_addr_o[31] (output port clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                                                                 Incr      Path  
+  -------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                               0.00      0.00
+  clock network delay (ideal)                                                           0.00      0.00
+  input external delay                                                                  0.50      0.50 r
+  rst_ni (in)                                                                           0.00      0.50 r
+  core_i/HFSINV_12390_26818/Y (INVX32_RVT)                                              0.05      0.55 f
+  core_i/HFSINV_2090_26815/Y (INVX8_RVT)                                                0.06      0.61 r
+  core_i/ctmTdsLR_1_27351/Y (NAND2X0_RVT)                                               0.08      0.70 f
+  core_i/ctmTdsLR_2_27352/Y (INVX8_RVT)                                                 0.05      0.74 r
+  core_i/id_stage_i/ctmi_33803/Y (AO22X1_RVT)                                           0.06      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  -------------------------------------------------------------------------------------------------------------
+  transparency window #1
+
+  clock clk_i(rise edge)                                                                0.00      0.00
+  clock latency (ideal)                                                                 0.00      0.00
+  transparency open edge                                                                          0.00
+
+  clock clk_i(fall edge)                                                                2.50      2.50
+  clock latency (ideal)                                                                 0.00      2.50
+  library setup time                                                                   -0.03      2.47
+  transparency close edge                                                                         2.47
+
+  available borrow at through pin                                                       1.66      0.80
+  -------------------------------------------------------------------------------------------------------------
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/Q (LATCHX1_RVT)                      0.07      0.87 r
+  core_i/ctmi_16186/Y (AO22X1_RVT)                                                      0.05      0.92 r
+  core_i/ctmi_16182/Y (NOR4X1_RVT)                                                      0.06      0.98 f
+  core_i/ZBUF_2_inst_28301/Y (NBUFFX2_RVT)                                              0.05      1.03 f
+  core_i/ctmTdsLR_1_26981/Y (AND4X1_RVT)                                                0.06      1.09 f
+  core_i/ctmTdsLR_2_26982/Y (NAND2X0_RVT)                                               0.08      1.17 r
+  core_i/A18694/Y (AO22X1_RVT)                                                          0.06      1.23 r
+  core_i/A22137/CO (FADDX2_RVT)                                                         0.07      1.29 r
+  core_i/ctmTdsLR_1_27232/Y (OAI21X1_RVT)                                               0.07      1.37 f
+  core_i/A24249/Y (NAND3X0_RVT)                                                         0.04      1.40 r
+  core_i/A24251/Y (NAND2X0_RVT)                                                         0.07      1.47 f
+  core_i/A24306/Y (OAI221X1_RVT)                                                        0.12      1.59 r
+  core_i/A24312/Y (AO221X1_RVT)                                                         0.07      1.66 r
+  core_i/A22143/CO (FADDX2_RVT)                                                         0.07      1.73 r
+  core_i/A22144/CO (FADDX2_RVT)                                                         0.06      1.79 r
+  core_i/A22146/CO (FADDX2_RVT)                                                         0.08      1.87 r
+  core_i/ctmTdsLR_1_27158/Y (NAND2X0_RVT)                                               0.06      1.94 f
+  core_i/ctmTdsLR_2_27159/Y (OA222X1_RVT)                                               0.08      2.01 f
+  ZBUF_4_inst_28437/Y (NBUFFX4_RVT)                                                     0.05      2.06 f
+  instr_addr_o[31] (out)                                                                0.00      2.07 f
+  data arrival time                                                                               2.07
+
+  clock clk_i (rise edge)                                                               5.00      5.00
+  clock network delay (ideal)                                                           0.00      5.00
+  output external delay                                                                -1.50      3.50
+  data required time                                                                              3.50
+  -------------------------------------------------------------------------------------------------------------
+  data required time                                                                              3.50
+  data arrival time                                                                              -2.07
+  -------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                     1.43
+
+
+
+  Startpoint: rst_ni (input port clocked by clk_i)
+  Endpoint: instr_addr_o[11] (output port clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                                                                 Incr      Path  
+  -------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                               0.00      0.00
+  clock network delay (ideal)                                                           0.00      0.00
+  input external delay                                                                  0.50      0.50 r
+  rst_ni (in)                                                                           0.00      0.50 r
+  core_i/HFSINV_12390_26818/Y (INVX32_RVT)                                              0.05      0.55 f
+  core_i/HFSINV_2090_26815/Y (INVX8_RVT)                                                0.06      0.61 r
+  core_i/ctmTdsLR_1_27351/Y (NAND2X0_RVT)                                               0.08      0.70 f
+  core_i/ctmTdsLR_2_27352/Y (INVX8_RVT)                                                 0.05      0.74 r
+  core_i/id_stage_i/ctmi_33803/Y (AO22X1_RVT)                                           0.06      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  -------------------------------------------------------------------------------------------------------------
+  transparency window #1
+
+  clock clk_i(rise edge)                                                                0.00      0.00
+  clock latency (ideal)                                                                 0.00      0.00
+  transparency open edge                                                                          0.00
+
+  clock clk_i(fall edge)                                                                2.50      2.50
+  clock latency (ideal)                                                                 0.00      2.50
+  library setup time                                                                   -0.03      2.47
+  transparency close edge                                                                         2.47
+
+  available borrow at through pin                                                       1.66      0.80
+  -------------------------------------------------------------------------------------------------------------
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/Q (LATCHX1_RVT)                      0.07      0.87 r
+  core_i/ctmi_16186/Y (AO22X1_RVT)                                                      0.05      0.92 r
+  core_i/ctmi_16182/Y (NOR4X1_RVT)                                                      0.06      0.98 f
+  core_i/ZBUF_2_inst_28301/Y (NBUFFX2_RVT)                                              0.05      1.03 f
+  core_i/ctmTdsLR_1_26981/Y (AND4X1_RVT)                                                0.06      1.09 f
+  core_i/ctmTdsLR_2_26982/Y (NAND2X0_RVT)                                               0.08      1.17 r
+  core_i/A18694/Y (AO22X1_RVT)                                                          0.06      1.23 r
+  core_i/A22137/CO (FADDX2_RVT)                                                         0.07      1.29 r
+  core_i/ctmTdsLR_1_27232/Y (OAI21X1_RVT)                                               0.07      1.37 f
+  core_i/A24249/Y (NAND3X0_RVT)                                                         0.04      1.40 r
+  core_i/A24251/Y (NAND2X0_RVT)                                                         0.07      1.47 f
+  core_i/ctmTdsLR_2_27894/Y (OA21X1_RVT)                                                0.06      1.53 f
+  core_i/ctmTdsLR_3_27895/Y (MUX21X1_RVT)                                               0.08      1.62 r
+  core_i/ctmi_37732/Y (AO22X1_RVT)                                                      0.06      1.67 r
+  core_i/A19628/Y (AO221X1_RVT)                                                         0.06      1.74 r
+  core_i/ctmi_37730/Y (AO221X1_RVT)                                                     0.05      1.79 r
+  core_i/ctmi_37729/Y (AO221X1_RVT)                                                     0.05      1.84 r
+  core_i/A19776/Y (AO22X1_RVT)                                                          0.07      1.91 r
+  core_i/ctmi_38323/Y (AO21X1_RVT)                                                      0.04      1.96 r
+  core_i/ctmi_38322/Y (AO22X1_RVT)                                                      0.05      2.00 r
+  ZBUF_4_inst_28511/Y (NBUFFX8_RVT)                                                     0.04      2.05 r
+  instr_addr_o[11] (out)                                                                0.01      2.06 r
+  data arrival time                                                                               2.06
+
+  clock clk_i (rise edge)                                                               5.00      5.00
+  clock network delay (ideal)                                                           0.00      5.00
+  output external delay                                                                -1.50      3.50
+  data required time                                                                              3.50
+  -------------------------------------------------------------------------------------------------------------
+  data required time                                                                              3.50
+  data arrival time                                                                              -2.06
+  -------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                     1.44
+
+
+
+  Startpoint: rst_ni (input port clocked by clk_i)
+  Endpoint: instr_addr_o[8] (output port clocked by clk_i)
+  Mode: func
+  Corner: tt
+  Scenario: func_tt
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                                                                 Incr      Path  
+  -------------------------------------------------------------------------------------------------------------
+  clock clk_i (rise edge)                                                               0.00      0.00
+  clock network delay (ideal)                                                           0.00      0.00
+  input external delay                                                                  0.50      0.50 r
+  rst_ni (in)                                                                           0.00      0.50 r
+  core_i/HFSINV_12390_26818/Y (INVX32_RVT)                                              0.05      0.55 f
+  core_i/HFSINV_2090_26815/Y (INVX8_RVT)                                                0.06      0.61 r
+  core_i/ctmTdsLR_1_27351/Y (NAND2X0_RVT)                                               0.08      0.70 f
+  core_i/ctmTdsLR_2_27352/Y (INVX8_RVT)                                                 0.05      0.74 r
+  core_i/id_stage_i/ctmi_33803/Y (AO22X1_RVT)                                           0.06      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  -------------------------------------------------------------------------------------------------------------
+  transparency window #1
+
+  clock clk_i(rise edge)                                                                0.00      0.00
+  clock latency (ideal)                                                                 0.00      0.00
+  transparency open edge                                                                          0.00
+
+  clock clk_i(fall edge)                                                                2.50      2.50
+  clock latency (ideal)                                                                 0.00      2.50
+  library setup time                                                                   -0.03      2.47
+  transparency close edge                                                                         2.47
+
+  available borrow at through pin                                                       1.66      0.80
+  -------------------------------------------------------------------------------------------------------------
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/D (LATCHX1_RVT)                      0.00      0.80 r
+  core_i/id_stage_i/register_file_i/mem_reg[15][2]/Q (LATCHX1_RVT)                      0.07      0.87 r
+  core_i/ctmi_16186/Y (AO22X1_RVT)                                                      0.05      0.92 r
+  core_i/ctmi_16182/Y (NOR4X1_RVT)                                                      0.06      0.98 f
+  core_i/ZBUF_2_inst_28301/Y (NBUFFX2_RVT)                                              0.05      1.03 f
+  core_i/ctmTdsLR_1_26981/Y (AND4X1_RVT)                                                0.06      1.09 f
+  core_i/ctmTdsLR_2_26982/Y (NAND2X0_RVT)                                               0.08      1.17 r
+  core_i/A18694/Y (AO22X1_RVT)                                                          0.06      1.23 r
+  core_i/A22137/CO (FADDX2_RVT)                                                         0.07      1.29 r
+  core_i/ctmTdsLR_1_27232/Y (OAI21X1_RVT)                                               0.07      1.37 f
+  core_i/A24252/Y (AO21X1_RVT)                                                          0.05      1.42 f
+  core_i/id_stage_i/RS_OP_641_13983_41215_J1/snps_ADD_637/ctmi_7309/Y (OAI21X1_RVT)     0.08      1.50 r
+  core_i/ctmTdsLR_2_27897/Y (OA21X1_RVT)                                                0.05      1.55 r
+  core_i/ctmTdsLR_3_27898/Y (MUX21X2_RVT)                                               0.08      1.63 r
+  core_i/ctmi_37761/Y (AO22X1_RVT)                                                      0.06      1.68 r
+  core_i/A19630/Y (AO221X1_RVT)                                                         0.05      1.73 r
+  core_i/ctmi_37759/Y (AO221X1_RVT)                                                     0.05      1.78 r
+  core_i/ctmi_37758/Y (AO221X1_RVT)                                                     0.06      1.84 r
+  core_i/A19777/Y (AO22X1_RVT)                                                          0.07      1.91 r
+  core_i/ctmi_38332/Y (AO21X1_RVT)                                                      0.05      1.96 r
+  core_i/ctmi_38331/Y (AO22X1_RVT)                                                      0.05      2.00 r
+  ZBUF_4_inst_28462/Y (NBUFFX8_RVT)                                                     0.04      2.05 r
+  instr_addr_o[8] (out)                                                                 0.01      2.06 r
+  data arrival time                                                                               2.06
+
+  clock clk_i (rise edge)                                                               5.00      5.00
+  clock network delay (ideal)                                                           0.00      5.00
+  output external delay                                                                -1.50      3.50
+  data required time                                                                              3.50
+  -------------------------------------------------------------------------------------------------------------
+  data required time                                                                              3.50
+  data arrival time                                                                              -2.06
+  -------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                     1.44
+
+
+1

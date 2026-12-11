@@ -1,0 +1,34 @@
+****************************************
+Report : qor
+        -summary
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:43:15 2026
+****************************************
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p.dlib:cv32e40p_floorplan.design'. (TIM-125)
+Information: Design Average RC for design cv32e40p_floorplan  (NEX-011)
+Information: r = 1.787842 ohm/um, via_r = 0.469611 ohm/cut, c = 0.077917 ff/um, cc = 0.000000 ff/um (X dir) (NEX-017)
+Information: r = 1.669624 ohm/um, via_r = 0.580705 ohm/cut, c = 0.091567 ff/um, cc = 0.000000 ff/um (Y dir) (NEX-017)
+Information: The RC mode used is VR for design 'cv32e40p_top'. (NEX-022)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 14388, routed nets = 0, across physical hierarchy nets = 0, parasitics cached nets = 14387, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+
+Timing
+---------------------------------------------------------------------------
+Context                                 WNS            TNS            NVE
+---------------------------------------------------------------------------
+func_ss            (Setup)            -0.34          -2.17             24
+func_tt            (Setup)             0.88           0.00              0
+Design             (Setup)            -0.34          -2.17             24
+
+func_ff            (Hold)              0.07           0.00              0
+func_tt            (Hold)              0.13           0.00              0
+Design             (Hold)              0.07           0.00              0
+---------------------------------------------------------------------------
+
+Miscellaneous
+---------------------------------------------------------------------------
+Cell Area (netlist):                          46838.49
+Cell Area (netlist and physical only):        46838.49
+Nets with DRC Violations:      610
+1

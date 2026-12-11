@@ -1,0 +1,14 @@
+
+****************************************
+Report: Clock-Gating Objects Report
+Design: cv32e40p_init
+Version: X-2025.06-SP3
+Date: Thu Dec 10 19:21:38 2026
+
+****************************************
+
+
+           Action            |        Enable Source        |          Instances          
+-----------------------------+-----------------------------+-----------------------------
+           Exclude           |             Both            |            core_i           
+1

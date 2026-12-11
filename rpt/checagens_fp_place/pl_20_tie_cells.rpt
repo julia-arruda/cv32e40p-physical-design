@@ -1,0 +1,3 @@
+tie_port_0 TIEL_RVT origin=20.7600 21.6720 -> instr_addr_o[0]
+tie_port_1 TIEL_RVT origin=21.5200 21.6720 -> instr_addr_o[1]
+portas de sinal em rede PG: 

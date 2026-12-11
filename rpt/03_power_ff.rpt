@@ -1,0 +1,37 @@
+****************************************
+Report : power
+        -hier
+        -significant_digits 2
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 19:29:30 2026
+****************************************
+Information: Propagated activity on scenario func_ff identical to that on func_ss (POW-006)
+Information: Timer-derived activity data is cached on scenario func_ff (POW-052)
+Mode: func
+Corner: ff
+Scenario: func_ff
+Voltage: 1.16
+Temperature: -40.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+
+
+Hierarchy                                                  Internal Power        Switching Power          Leakage Power            Total Power       %
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+cv32e40p_init                                                   -1.95e+09               1.83e+11               9.14e+10               2.72e+11    100.00
+  core_i (cv32e40p_core_COREV_PULP0_COREV_CLUSTER0_FPU0_FPU_ADDMUL_LAT0_FPU_OTHERS_LAT0_ZFINX0_NUM_MHPMCOUNTERS1)
+                                                                -1.95e+09               1.83e+11               9.14e+10               2.72e+11    100.00
+1

@@ -1,0 +1,23 @@
+**************************************************
+Report         : status
+
+Reference      : r:/WORK/cv32e40p_top
+Implementation : i:/WORK/cv32e40p_top
+Version        : X-2025.06-SP3
+Date           : Thu Dec 10 21:49:52 2026
+**************************************************
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+----------------------
+ Reference design: r:/WORK/cv32e40p_top
+ Implementation design: i:/WORK/cv32e40p_top
+ 2370 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0     113    1232    1025    2370
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1

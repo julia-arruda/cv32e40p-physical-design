@@ -1,0 +1,9 @@
+****************************************
+Report : check_netlist
+        -nets
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:51:07 2026
+****************************************
+check_netlist succeededs.
+1

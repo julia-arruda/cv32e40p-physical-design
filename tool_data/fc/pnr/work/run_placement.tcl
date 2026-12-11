@@ -1,0 +1,2 @@
+source ../placement.tcl
+exit

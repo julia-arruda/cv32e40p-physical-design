@@ -1,0 +1,847 @@
+
+
+
+                              Fusion Compiler (TM)
+
+                Version X-2025.06-SP3 for linux64 - Feb 27, 2026
+  This release has significant feature enhancements. Please review the Release
+                       Notes associated with this release.
+
+                    Copyright (c) 1988 - 2026 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+      Inc.  This software may only be used in accordance with the terms and
+  conditions of a written license agreement with Synopsys, Inc.  All other use,
+   reproduction, or distribution of this software is strictly prohibited.  By
+   installing, accessing, using, or executing this software, you agree that it
+  will reside on, operate within, and have access to the computers and networks
+    where such software is used ("Host System"), and that Synopsys may access
+     components and data of the Host System as necessary for it to function
+ properly, to authenticate and validate license keys, to verify that it is used
+ only in conformity with the applicable license restrictions, and to communicate
+                 error messages and associated data to Synopsys.
+
+ 
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+source ../floorplan.tcl
+Information: Loading library file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/tool_data/fc/pnr/work/cv32e40p.dlib' (FILE-007)
+Information: Loading library file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/ref/CLIBs/rvt_physical_only.ndm' (FILE-007)
+Information: Loading library file '/home/julia.arruda/Downloads/hands_on1/cv32e40p-master/ref/CLIBs/saed32rvt_c_3pvt.ndm' (FILE-007)
+Information: Overwriting block 'cv32e40p_floorplan.design' in library 'cv32e40p.dlib'. (DES-025)
+Information: User units loaded from library 'saed32rvt_c_3pvt' (LNK-040)
+Using libraries: cv32e40p.dlib rvt_physical_only saed32rvt_c_3pvt
+Updating block cv32e40p.dlib:cv32e40p_floorplan.design
+Design 'cv32e40p_top' was successfully linked.
+Use site_def 'unit' to initialize floorplan.
+Removing existing floorplan objects
+Creating core...
+Core utilization ratio = 62.81%
+Unplacing all cells...
+Creating site array...
+Creating routing tracks...
+Initializing floorplan completed.
+Information: The command 'set_block_pin_constraints' cleared the undo history. (UNDO-016)
+Information: Block pin constraints allowed_layers, sides are set for top block cv32e40p_floorplan. (DPPA-403)
+Information: Starting 'place_pins' (FLW-8000)
+Information: Time: 2026-12-10 21:42:55 / Session:  00:00:10 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 466 MB (FLW-8100)
+Load DB...
+CPU Time for load db: 00:00:00.03u 00:00:00.00s 00:00:00.03e: 
+
+Min routing layer: M1
+Max routing layer: MRDL
+
+Non default block pin constraint setting(s) of top block: cv32e40p_top
+allowed_layers: M3 M4 M5 M6 
+sides:          1 2 3 4
+
+CPU Time for Top Level Pre-Route Processing: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+CPU Time for Leaf Level Pre-Route Processing: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Number of block ports: 379
+Number of block pin locations assigned from router: 0
+CPU Time for Pin Preparation: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Number of PG ports on blocks: 0
+Number of pins created: 379
+CPU Time for Pin Creation: 00:00:00.01u 00:00:00.00s 00:00:00.01e: 
+Total Pin Placement CPU Time: 00:00:00.04u 00:00:00.00s 00:00:00.05e: 
+Information: Ending   'place_pins' (FLW-8001)
+Information: Time: 2026-12-10 21:42:55 / Session:  00:00:10 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 482 MB (FLW-8100)
+Information: Connecting to PG and tie pins in automatic mode. (MV-396)
+****************************************
+Report : Power/Ground Connection Summary
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:42:55 2026
+****************************************
+P/G net name                  P/G pin count(previous/current)
+--------------------------------------------------------------------------------
+Power net VDD                 13528/13528
+Ground net VSS                13528/13528
+--------------------------------------------------------------------------------
+Information: connections of 0 power/ground pin(s) are created or changed. (MV-382)
+
+INFO: porta instr_addr_o[0] desligada de VSS e ligada a tie_port_0 (TIEL_RVT).
+INFO: porta instr_addr_o[1] desligada de VSS e ligada a tie_port_1 (TIEL_RVT).
+Information: Connecting to PG and tie pins in automatic mode. (MV-396)
+****************************************
+Report : Power/Ground Connection Summary
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:42:55 2026
+****************************************
+P/G net name                  P/G pin count(previous/current)
+--------------------------------------------------------------------------------
+Power net VDD                 13528/13530
+Ground net VSS                13528/13530
+--------------------------------------------------------------------------------
+Information: connections of 4 power/ground pin(s) are created or changed. (MV-382)
+
+Information: The command 'create_placement' cleared the undo history. (UNDO-016)
+Information: Starting 'create_placement' (FLW-8000)
+Information: Time: 2026-12-10 21:42:55 / Session:  00:00:10 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 482 MB (FLW-8100)
+Creating appropriate block views (if needed)...
+Multi-Processing Summary
+  Max number of cores for parent process: 1; hostname: srv-microeletronica2
+  No distributed processing
+Command Option Settings Summary
+  -floorplan -effort high
+Info: starting to push down row track for sub-blocks.
+Information: All hard macros are fixed, no hard macro placement is done. (DPP-416)
+Generating automatic soft blockages for cv32e40p_floorplan, hor/vert channel sizes are 10.032/10.032
+Placing top level std cells.
+coarse place 0% done.
+coarse place 25% done.
+coarse place 50% done.
+coarse place 75% done.
+coarse place 100% done.
+Running block placement.
+Running timing driven standard cell placement
+No editable block found.
+Running virtual optimization on full netlist ...
+Created estimated_corner
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p.dlib:cv32e40p_floorplan.design'. (TIM-125)
+Information: Design Average RC for design cv32e40p_floorplan  (NEX-011)
+Information: r = 1.787635 ohm/um, via_r = 0.462590 ohm/cut, c = 0.076561 ff/um, cc = 0.000000 ff/um (X dir) (NEX-017)
+Information: r = 1.672017 ohm/um, via_r = 0.578659 ohm/cut, c = 0.089773 ff/um, cc = 0.000000 ff/um (Y dir) (NEX-017)
+Number of Site types in the design = 1
+Setting up Chip Core
+Chip Core shape: (200000 200000) (2936000 2925360)
+Number of VARs = 1
+Number of unique PDs = 1
+Number of Power Domains = 1
+Number of Voltage Areas = 1
+Number of supply Nets = 2
+Number of used supplies = 0
+Blocked VAs: 
+Information: The RC mode used is VR for design 'cv32e40p_top'. (NEX-022)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 14388, routed nets = 0, across physical hierarchy nets = 0, parasitics cached nets = 14387, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+************************************************************
+Timer Settings:
+Delay Calculation Style:                   auto
+Signal Integrity Analysis:                 disabled
+Timing Window Analysis:                    disabled
+Advanced Waveform Propagation:             disabled
+Variation Type:                            fixed_derate
+Clock Reconvergence Pessimism Removal:     disabled
+Advanced Receiver Model:                   disabled
+LLE:                                       disabled
+ML Acceleration:                           off
+Smart Arc Optimization:                    disabled
+************************************************************
+Information: Initializing classic cellmap without advanced rules enabled and without PDC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : false
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0557 seconds to build cellmap data
+INFO: creating 38(r) x 38(c) GridCells YDim 8.36 XDim 8.36
+INFO: number of GridCells (cv32e40p_floorplan): 1444
+INFO: creating 38(r) x 38(c) GridCells YDim 8.36 XDim 8.36
+INFO: number of GridCells (cv32e40p_floorplan): 1444
+Total 0.1107 seconds to load 13530 cell instances into cellmap, 13530 cells are off site row
+Moveable cells: 13530; Application fixed cells: 0; Macro cells: 0; User fixed cells: 0
+Average cell width 2.0705, cell height 1.6720, cell area 3.4618 for total 13530 placed and application fixed cells
+Information: Current block utilization is '0.62810', effective utilization is '0.62815'. (OPT-055)
+APSINFO: No multi-Vth libcells found, turning off percentage LVT optimization flow
+Drc Mode Option: auto
+ABF: Best buffer=NBUFFX32_RVT: best inverter=INVX16_RVT: useInverter=true: effort=low: 4.042: func_ss: 0
+ABF: Best buffer=NBUFFX32_RVT: best inverter=INVX16_RVT: useInverter=true: effort=low: 4.042: func_tt: 0
+ABF: Best buffer=NBUFFX32_RVT: best inverter=INVX16_RVT: useInverter=true: effort=low: 4.042: func_ff: 0
+ABF: Core Area = 38 X 38 ()
+APS-VIPO:Using M6 layer for chain buffer model creation
+APS-VIPO: Total cell number is 13909
+estimate timing (5%) done
+estimate timing (10%) done
+estimate timing (15%) done
+estimate timing (20%) done
+estimate timing (25%) done
+estimate timing (30%) done
+estimate timing (35%) done
+estimate timing (40%) done
+estimate timing (45%) done
+estimate timing (50%) done
+estimate timing (55%) done
+estimate timing (60%) done
+estimate timing (65%) done
+estimate timing (70%) done
+estimate timing (75%) done
+estimate timing (80%) done
+estimate timing (85%) done
+estimate timing (90%) done
+estimate timing (95%) done
+estimate timing (100%) done
+In the step 1, 3599 cells are processed
+In the step 2, 13909 cells are processed
+No estimate_timing rule detected on nets.
+Virtually optimized 609 out of 13909 cells
+Virtually buffered 609 cell outputs
+Back-annotation statistics for mode 'func'
+  7888 back-annotations generated.
+  2033 have been transition time back annotations.
+  0 have been skipped.
+  Back-annotation succeeded on all arcs
+net weight 3 is set for 0 number of nets by estimate_timing out of 14741 nets 
+Information: The net parasitics of block cv32e40p_top are cleared. (TIM-123)
+Creating appropriate block views (if needed)...
+Info: starting to push down row track for sub-blocks.
+Generating automatic soft blockages for cv32e40p_floorplan, hor/vert channel sizes are 10.032/10.032
+Placing top level std cells.
+coarse place 50% done.
+coarse place 75% done.
+coarse place 100% done.
+Running block placement.
+Floorplan placement done.
+****************************************
+Report : report_placement
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:43:08 2026
+****************************************
+  ==================
+  Note: Ignoring violations of fixed cells or between fixed pairs of cells. 
+        To include violations of / between fixed cells, disable -ignore_fixed. 
+  ==================
+
+  Wire length report (all)
+  ==================
+  wire length in design cv32e40p_floorplan: 387244.607 microns.
+  wire length in design cv32e40p_floorplan (see through blk pins): 387244.607 microns.
+  ------------------
+  Total wire length: 387244.607 microns.
+
+  Physical hierarchy violations report
+  ====================================
+  Violations in design cv32e40p_floorplan:
+     0 cells have placement violation.
+  ------------------------------------
+  Total 0 cells have placement violation.
+
+  Voltage area violations report
+  ====================================
+  Voltage area placement violations in design cv32e40p_floorplan:
+     0 cells placed outside the voltage area which they belong to.
+  ------------------------------------
+  Total 0 macro cells placed outside the voltage area which they belong to.
+
+  Hard macro to hard macro overlap report
+  =======================================
+  HM to HM overlaps in design cv32e40p_floorplan: 0
+  ---------------------------------------
+  Total hard macro to hard macro overlaps: 0
+
+Information: Default error view cv32e40p_floorplan_dpplace.err is created in GUI error browser. (DPP-054)
+Information: Elapsed time for create_placement excluding pending time: 00:00:13.34. (DPUI-902)
+Information: CPU time for create_placement : 00:00:13.25. (DPUI-903)
+Information: Peak memory usage for create_placement : 782 MB. (DPUI-904)
+
+Information: Runtime Summary (create_placement)  (FLW-9000)
+----------------------------------------------------------------------------
+    Elapse (Hrs)   Elapse (%)       CPU/Elapse       Category
+----------------------------------------------------------------------------
+      0.00          100.0%             1.0           Other 
+----------------------------------------------------------------------------
+      0.00          100.0%             1.0           Total 
+----------------------------------------------------------------------------
+
+Host Options:
+-------------
+Max cores: 1
+
+Machine Spec:
+-------------
+INTEL(R) XEON(R) GOLD 6544Y / 64 CPUs  
+Sockets: 2, Cores: 16, HT/SMT, not-VM
+----------------------------------------------------------------------------
+
+Information: Ending   'create_placement' (FLW-8001)
+Information: Time: 2026-12-10 21:43:08 / Session:  00:00:24 / Command:  00:00:13 / CPU:  00:00:13 / Memory: 782 MB (FLW-8100)
+All strategies have been removed.
+All patterns have been removed.
+Remove no route shapes with specified net types and shape uses.
+Successfully create PG ring pattern ring_pattern.
+Successfully set PG strategy core_ring.
+Successfully create mesh pattern mesh_pattern.
+Successfully set PG strategy core_mesh.
+Successfully create standard cell rail pattern rail_pattern.
+Successfully set PG strategy m1_rails.
+Sanity check for inputs.
+Warning: Strategy via rule is not defined. Add appropriate via rule to get expected results and avoid runtime penalties. (PGR-095)
+Automatic PG net connection through connect_pg_net is disabled.
+Updating PG strategies.
+Updating strategy core_ring.
+Updating strategy core_mesh.
+Updating strategy m1_rails.
+Loading library and design information.
+Number of Standard Cells: 13530
+Number of Hard Macros: 0
+Number of Pads: 0
+Creating rings.
+Creating straps and vias in power plan.
+Creating wire shapes for strategies core_mesh .
+Creating wire shapes runtime: 0 seconds
+Blockage cutting and DRC fixing for wire shapes for strategies core_mesh .
+Check and fix DRC for 54 wires for strategy core_mesh.
+Number of threads: 1
+Number of partitions: 4
+Direction of partitions: vertical
+Number of wires: 36
+Checking DRC for 36 wires: 0% 100%
+Number of threads: 1
+Number of partitions: 2
+Direction of partitions: horizontal
+Number of wires: 18
+Checking DRC for 18 wires: 0% 100%
+Creating 54 wires after DRC fixing.
+Wire DRC checking runtime 0.00 seconds.
+Creating via shapes for strategies core_mesh .
+Working on strategy core_mesh.
+Number of detected intersections: 324
+Total runtime of via shapes creation: 0 seconds
+Check and fix DRC for 324 stacked vias for strategy core_mesh.
+Number of threads: 1
+Number of partitions: 2
+Direction of partitions: vertical
+Number of vias: 162
+Checking DRC for 162 stacked vias:: 0% 100%
+Number of threads: 1
+Number of partitions: 2
+Direction of partitions: horizontal
+Number of vias: 162
+Checking DRC for 162 stacked vias:: 0% 100%
+Runtime of via DRC checking for strategy core_mesh: 0.00 seconds.
+Creating standard cell rails.
+Creating standard cell rails for strategy m1_rails.
+DRC checking and fixing for standard cell rail strategy m1_rails.
+Number of threads: 1
+Number of partitions: 15
+Direction of partitions: horizontal
+Number of wires: 164
+Checking DRC for 164 wires: 0% 100%
+Creating 164 wires after DRC fixing.
+Wire DRC checking runtime 0.00 seconds.
+Creating via connection between strategies and existing shapes.
+Check and fix DRCs for 3388 stacked vias.
+Number of threads: 1
+Number of partitions: 2
+Direction of partitions: vertical
+Number of vias: 36
+Checking DRC for 36 stacked vias:: 0% 100%
+Number of threads: 1
+Number of partitions: 16
+Direction of partitions: horizontal
+Number of vias: 3352
+Checking DRC for 3352 stacked vias:: 0% 100%
+Via DRC checking runtime 0.00 seconds.
+via connection runtime: 0 seconds.
+Removing dangling/floating wire/vias after DRC check.
+Start iteration 1:
+Checking potential dangling/floating power plan wires.
+Checking dangling/floating vias inside strategy core_ring.
+Checking 8 stacked vias: 0% 100%
+Checking dangling/floating vias inside strategy core_mesh.
+Checking 324 stacked vias: 0% 100%
+Checking dangling/floating vias between strategies and existing shapes.
+Checking 3388 stacked vias: 0% 100%
+Found 1804 dangling/floating vias.
+Start iteration 2:
+Checking potential dangling/floating power plan wires.
+Checking dangling/floating vias inside strategy core_ring.
+Checking 8 stacked vias: 0% 100%
+Checking dangling/floating vias inside strategy core_mesh.
+Checking 324 stacked vias: 0% 100%
+Checking dangling/floating vias between strategies and existing shapes.
+Checking 1584 stacked vias: 0% 100%
+Finish removing all dangling or floating wires and vias.
+Commiting wires and vias.
+Committing wires takes 0.00 seconds.
+Committing vias takes 0.00 seconds.
+Committed 226 wires.
+Committed 3104 vias.
+Committed 0 wires for via creation.
+Overall PG creation runtime: 2 seconds.
+Successfully compiled PG.
+Overall runtime: 2 seconds.
+INFO: terminais de alimentação: 8
+INFO: 18 bloqueios sob os straps M2.
+Information: Starting 'legalize_placement' (FLW-8000)
+Information: Time: 2026-12-10 21:43:10 / Session:  00:00:25 / Command:  00:00:00 / CPU:  00:00:00 / Memory: 782 MB (FLW-8100)
+nplDplc2Placer::setParam(effort,1)
+nplDplc2Placer::setParam(debug,0)
+nplDplc2Placer::setParam(site_check,2)
+nplDplc2Placer::setParam(app_firm_wgt,0)
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+	place.legalize.num_tracks_for_access_check: 1
+	place.legalize.use_eol_spacing_for_access_check: 0
+	place.legalize.allow_touch_track_for_access_check: 1
+	place.legalize.reduce_conservatism_in_eol_check: 0
+	place.legalize.preroute_shape_merge_distance: 0.0
+	place.legalize.enable_non_preferred_direction_span_check: 0
+
+Layer M1: cached 0 shapes out of 164 total shapes.
+Layer M2: cached 18 shapes out of 18 total shapes.
+Cached 1638 vias out of 3104 total vias.
+
+Legalizing Top Level Design cv32e40p_top ... 
+Information: Initializing classic cellmap without advanced rules enabled and without PDC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : false
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0787 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+=====> Processed 101 ref cells (8 fillers) from library
+
+Bounds/Regions In This Design:
+        Area    Num Cells  Exclusive Name
+ (square um)
+     74565.8        13530        Yes DEFAULT_VA
+
+Warning: max_legality_failures=5000 ignored.
+	To use it, set limit_legality_checks to true.
+Warning: max_legality_check_range=500 ignored.
+	To use it, set limit_legality_checks to true.
+Starting legalizer.
+Warning: Exclusive bound 'DEFAULT' has no cells.
+Optimizing Exclusive Bound 'DEFAULT_VA' (2/2)
+    Done Exclusive Bound 'DEFAULT_VA' (2/2) (1 sec)
+Legalization complete (1 total sec)
+
+****************************************
+  Report : Placement Attempts
+  Site   : unit
+****************************************
+
+number of cells:                  13530
+number of references:               101
+number of site rows:                163
+number of locations attempted:   338586
+number of locations failed:           0  (0.0%)
+
+Legality of references at locations:
+0 references had failures.
+
+Legality of references in rows:
+0 references had row failures.
+
+****************************************
+  Report : Cell Displacements
+****************************************
+
+number of cells aggregated:       13530 (184299 total sites)
+avg row height over cells:        1.672 um
+rms cell displacement:            0.791 um ( 0.47 row height)
+rms weighted cell displacement:   0.791 um ( 0.47 row height)
+max cell displacement:            3.448 um ( 2.06 row height)
+avg cell displacement:            0.624 um ( 0.37 row height)
+avg weighted cell displacement:   0.624 um ( 0.37 row height)
+number of cells moved:            13530
+number of large displacements:        0
+large displacement threshold:     3.000 row height
+
+Displacements of worst 10 cells:
+Cell: core_i/cs_registers_i/mhpmcounter_q_reg[3][10] (SDFFARX1_RVT)
+  Input location: (272.609,80.9687)
+  Legal location: (275.968,80.192)
+  Displacement:   3.448 um ( 2.06 row height)
+Cell: core_i/cs_registers_i/mhpmcounter_q_reg[3][58] (SDFFARX1_RVT)
+  Input location: (272.616,32.5871)
+  Legal location: (275.968,33.376)
+  Displacement:   3.443 um ( 2.06 row height)
+Cell: core_i/id_stage_i/controller_i/jump_done_q_reg (SDFFARX1_RVT)
+  Input location: (122.262,125.278)
+  Legal location: (119.256,123.664)
+  Displacement:   3.411 um ( 2.04 row height)
+Cell: core_i/id_stage_i/mult_operand_a_ex_o_reg[15] (SDFFARX1_RVT)
+  Input location: (152.511,250.049)
+  Legal location: (149.2,250.736)
+  Displacement:   3.381 um ( 2.02 row height)
+Cell: core_i/id_stage_i/mult_operand_a_ex_o_reg[8] (SDFFARX1_RVT)
+  Input location: (182.649,213.407)
+  Legal location: (185.984,213.952)
+  Displacement:   3.380 um ( 2.02 row height)
+Cell: core_i/if_stage_i/prefetch_buffer_i/fifo_i/mem_q_reg[0][8] (SDFFARX1_RVT)
+  Input location: (122.588,290.359)
+  Legal location: (119.256,290.864)
+  Displacement:   3.370 um ( 2.02 row height)
+Cell: core_i/cs_registers_i/gen_trigger_regs.tmatch_value_q_reg[29] (SDFFARX1_RVT)
+  Input location: (182.502,58.195)
+  Legal location: (179.144,58.456)
+  Displacement:   3.368 um ( 2.01 row height)
+Cell: core_i/if_stage_i/prefetch_buffer_i/prefetch_controller_i/trans_addr_q_reg[17] (SDFFARX1_RVT)
+  Input location: (92.7194,40.8203)
+  Legal location: (96,40.064)
+  Displacement:   3.367 um ( 2.01 row height)
+Cell: core_i/ex_stage_i/alu_i/alu_div_i/BReg_DP_reg[6] (SDFFARX1_RVT)
+  Input location: (272.452,146.54)
+  Legal location: (269.128,147.072)
+  Displacement:   3.366 um ( 2.01 row height)
+Cell: core_i/cs_registers_i/dscratch1_q_reg[16] (SDFFARX1_RVT)
+  Input location: (212.531,62.8062)
+  Legal location: (209.24,63.472)
+  Displacement:   3.358 um ( 2.01 row height)
+
+Legalization succeeded.
+Total Legalizer CPU: 1.240
+Total Legalizer Wall Time: 1.259
+----------------------------------------------------------------
+Information: Ending   'legalize_placement' (FLW-8001)
+Information: Time: 2026-12-10 21:43:11 / Session:  00:00:26 / Command:  00:00:01 / CPU:  00:00:01 / Memory: 782 MB (FLW-8100)
+Warning: Please run the command "check_routability" before running Zroute commands. (ZRT-762)
+Information: The command 'route_global' cleared the undo history. (UNDO-016)
+Start Global Route ... 
+[Init] Elapsed real time: 0:00:00 
+[Init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Init] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Init] Total (MB): Used    0  Alloctr    0  Proc 4908 
+Printing options for 'route.common.*'
+
+Printing options for 'route.global.*'
+
+Begin global routing.
+NEX(Warning): extract.rc_techfile_for_diode_mode_26_thickness not set, will igonre it
+Cell Min-Routing-Layer = M1
+Cell Max-Routing-Layer = MRDL
+Turn off antenna since no rule is specified
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Cannot find a default contact code for layer CO. (ZRT-022)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+Warning: Standard cell pin MUX41X2_RVT/S0 has no valid via regions. (ZRT-044)
+Current Stage stats:
+[End of Read DB] Elapsed real time: 0:00:00 
+[End of Read DB] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Read DB] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Read DB] Total (MB): Used    0  Alloctr    0  Proc 4908 
+Constructing data structure ...
+Design statistics:
+Design Bounding Box (0.00um,0.00um,313.60um,312.54um)
+Number of routing layers = 10
+layer M1, dir Hor, min width = 0.05um, min space = 0.05um pitch = 0.152um
+layer M2, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.152um
+layer M3, dir Hor, min width = 0.056um, min space = 0.056um pitch = 0.304um
+layer M4, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.304um
+layer M5, dir Hor, min width = 0.056um, min space = 0.056um pitch = 0.608um
+layer M6, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.608um
+layer M7, dir Hor, min width = 0.056um, min space = 0.056um pitch = 1.216um
+layer M8, dir Ver, min width = 0.056um, min space = 0.056um pitch = 1.216um
+layer M9, dir Hor, min width = 0.16um, min space = 0.16um pitch = 2.432um
+layer MRDL, dir Ver, min width = 2um, min space = 2um pitch = 4.864um
+Current Stage stats:
+[End of Build Tech Data] Elapsed real time: 0:00:00 
+[End of Build Tech Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Tech Data] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Build Tech Data] Total (MB): Used    0  Alloctr    0  Proc 4908 
+Net statistics:
+Total number of nets     = 14390
+Number of nets to route  = 14389
+14389 open nets
+ of which 14389 are without routing or PSV shapes
+1 nets are fully connected,
+ of which 1 are detail routed and 0 are global routed.
+Current Stage stats:
+[End of Build All Nets] Elapsed real time: 0:00:00 
+[End of Build All Nets] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build All Nets] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Build All Nets] Total (MB): Used    0  Alloctr    0  Proc 4908 
+Net length statistics: 
+Net Count(Ignore Fully Rted) 14389, Total Half Perimeter Wire Length (HPWL) 404749 microns
+HPWL   0 ~   50 microns: Net Count    12271	Total HPWL       153454 microns
+HPWL  50 ~  100 microns: Net Count     1161	Total HPWL        82261 microns
+HPWL 100 ~  200 microns: Net Count      698	Total HPWL        98956 microns
+HPWL 200 ~  300 microns: Net Count      194	Total HPWL        45649 microns
+HPWL 300 ~  400 microns: Net Count       45	Total HPWL        15363 microns
+HPWL 400 ~  500 microns: Net Count       17	Total HPWL         7400 microns
+HPWL 500 ~  600 microns: Net Count        2	Total HPWL         1039 microns
+HPWL 600 ~  700 microns: Net Count        1	Total HPWL          626 microns
+HPWL 700 ~  800 microns: Net Count        0	Total HPWL            0 microns
+HPWL 800 ~  900 microns: Net Count        0	Total HPWL            0 microns
+HPWL 900 ~ 1000 microns: Net Count        0	Total HPWL            0 microns
+HPWL     > 1000 microns: Net Count        0	Total HPWL            0 microns
+Number of partitions: 1 (1 x 1)
+Size of partitions: 93 gCells x 93 gCells
+Average gCell capacity  6.39	 on layer (1)	 M1
+Average gCell capacity  21.59	 on layer (2)	 M2
+Average gCell capacity  10.84	 on layer (3)	 M3
+Average gCell capacity  11.04	 on layer (4)	 M4
+Average gCell capacity  5.43	 on layer (5)	 M5
+Average gCell capacity  5.53	 on layer (6)	 M6
+Average gCell capacity  2.72	 on layer (7)	 M7
+Average gCell capacity  2.15	 on layer (8)	 M8
+Average gCell capacity  1.10	 on layer (9)	 M9
+Average gCell capacity  0.68	 on layer (10)	 MRDL
+Average number of tracks per gCell 22.12	 on layer (1)	 M1
+Average number of tracks per gCell 22.19	 on layer (2)	 M2
+Average number of tracks per gCell 11.06	 on layer (3)	 M3
+Average number of tracks per gCell 11.11	 on layer (4)	 M4
+Average number of tracks per gCell 5.54	 on layer (5)	 M5
+Average number of tracks per gCell 5.56	 on layer (6)	 M6
+Average number of tracks per gCell 2.78	 on layer (7)	 M7
+Average number of tracks per gCell 2.80	 on layer (8)	 M8
+Average number of tracks per gCell 1.41	 on layer (9)	 M9
+Average number of tracks per gCell 0.70	 on layer (10)	 MRDL
+Number of gCells = 86490
+Current Stage stats:
+[End of Build Congestion Map] Elapsed real time: 0:00:00 
+[End of Build Congestion Map] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Congestion Map] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Build Congestion Map] Total (MB): Used    0  Alloctr    0  Proc 4908 
+Current Stage stats:
+[End of Add Nets Demand] Elapsed real time: 0:00:00 
+[End of Add Nets Demand] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Add Nets Demand] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Add Nets Demand] Total (MB): Used    0  Alloctr    0  Proc 4908 
+Number of user frozen nets = 0
+Total stats:
+[End of Build Data] Elapsed real time: 0:00:00 
+[End of Build Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Data] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Build Data] Total (MB): Used    0  Alloctr    0  Proc 4908 
+Number of partitions: 1 (1 x 1)
+Size of partitions: 93 gCells x 93 gCells
+Current Stage stats:
+[End of Blocked Pin Detection] Elapsed real time: 0:00:00 
+[End of Blocked Pin Detection] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Blocked Pin Detection] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Blocked Pin Detection] Total (MB): Used    0  Alloctr    0  Proc 4908 
+Information: Using 1 threads for routing. (ZRT-444)
+Information: Multiple gcell levels ON
+Information: Buffer distance is estimated to be ~862.0000um (257 gCells)
+
+Start GR phase 0
+Number of partitions: 1 (1 x 1)
+Size of partitions: 93 gCells x 93 gCells
+10% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+20% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+30% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+40% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+50% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+60% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+70% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+80% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+90% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+[rtAllBotParts] Elapsed real time: 0:00:00 
+[rtAllBotParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[rtTop] Elapsed real time: 0:00:00 
+[rtTop] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Initial Routing] Elapsed real time: 0:00:00 
+[End of Initial Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Initial Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Initial Routing] Total (MB): Used    0  Alloctr    0  Proc 4908 
+Initial. Routing result:
+Initial. Both Dirs: Dmd-Cap  =     0 Max = 0 GRCs =     0 (0.00%)
+Initial. H routing: Dmd-Cap  =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+Initial. V routing: Dmd-Cap  =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+Initial. Both Dirs: Overflow =  4259 Max = 5 GRCs =  4740 (6.85%)
+Initial. H routing: Overflow =  4063 Max = 5 (GRCs =  12) GRCs =  4464 (12.90%)
+Initial. V routing: Overflow =   195 Max = 2 (GRCs =  52) GRCs =   276 (0.80%)
+Initial. M1         Overflow =    92 Max = 1 (GRCs = 220) GRCs =   220 (0.64%)
+Initial. M2         Overflow =   192 Max = 2 (GRCs =  52) GRCs =   272 (0.79%)
+Initial. M3         Overflow =  3774 Max = 5 (GRCs =  12) GRCs =  4038 (11.67%)
+Initial. M4         Overflow =     3 Max = 1 (GRCs =   4) GRCs =     4 (0.01%)
+Initial. M5         Overflow =   196 Max = 2 (GRCs =  36) GRCs =   206 (0.60%)
+Initial. M6         Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+Initial. M7         Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+Initial. M8         Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+Initial. M9         Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+Initial. MRDL       Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+
+Initial. Total Wire Length = 423651.98
+Initial. Layer M1 wire length = 5200.61
+Initial. Layer M2 wire length = 179493.38
+Initial. Layer M3 wire length = 154401.55
+Initial. Layer M4 wire length = 51769.10
+Initial. Layer M5 wire length = 32511.58
+Initial. Layer M6 wire length = 175.90
+Initial. Layer M7 wire length = 99.85
+Initial. Layer M8 wire length = 0.00
+Initial. Layer M9 wire length = 0.00
+Initial. Layer MRDL wire length = 0.00
+Initial. Total Number of Contacts = 98133
+Initial. Via VIA12SQ_C count = 49696
+Initial. Via VIA23SQ_C count = 39727
+Initial. Via VIA34SQ_C count = 7445
+Initial. Via VIA45SQ_C count = 1249
+Initial. Via VIA56SQ_C count = 12
+Initial. Via VIA67SQ_C count = 4
+Initial. Via VIA78SQ_C count = 0
+Initial. Via VIA89_C count = 0
+Initial. Via VIA9RDL count = 0
+Initial. completed.
+
+Start GR phase 1
+Number of partitions: 1 (1 x 1)
+Size of partitions: 93 gCells x 93 gCells
+10% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+20% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+30% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+40% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+50% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+60% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+70% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+80% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+90% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+[rtAllBotParts] Elapsed real time: 0:00:00 
+[rtAllBotParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[rtTop] Elapsed real time: 0:00:00 
+[rtTop] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Phase1 Routing] Elapsed real time: 0:00:00 
+[End of Phase1 Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Phase1 Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Phase1 Routing] Total (MB): Used    0  Alloctr    0  Proc 4908 
+phase1. Routing result:
+phase1. Both Dirs: Dmd-Cap  =     0 Max = 0 GRCs =     0 (0.00%)
+phase1. H routing: Dmd-Cap  =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+phase1. V routing: Dmd-Cap  =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+phase1. Both Dirs: Overflow =   313 Max = 3 GRCs =   502 (0.73%)
+phase1. H routing: Overflow =   313 Max = 3 (GRCs =  20) GRCs =   502 (1.45%)
+phase1. V routing: Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+phase1. M1         Overflow =    74 Max = 1 (GRCs = 194) GRCs =   194 (0.56%)
+phase1. M2         Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+phase1. M3         Overflow =   204 Max = 3 (GRCs =  20) GRCs =   258 (0.75%)
+phase1. M4         Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+phase1. M5         Overflow =    35 Max = 1 (GRCs =  50) GRCs =    50 (0.14%)
+phase1. M6         Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+phase1. M7         Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+phase1. M8         Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+phase1. M9         Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+phase1. MRDL       Overflow =     0 Max = 0 (GRCs =   0) GRCs =     0 (0.00%)
+
+phase1. Total Wire Length = 429722.80
+phase1. Layer M1 wire length = 7205.14
+phase1. Layer M2 wire length = 183404.68
+phase1. Layer M3 wire length = 141494.37
+phase1. Layer M4 wire length = 55563.27
+phase1. Layer M5 wire length = 40774.47
+phase1. Layer M6 wire length = 350.82
+phase1. Layer M7 wire length = 930.05
+phase1. Layer M8 wire length = 0.00
+phase1. Layer M9 wire length = 0.00
+phase1. Layer MRDL wire length = 0.00
+phase1. Total Number of Contacts = 98733
+phase1. Via VIA12SQ_C count = 49850
+phase1. Via VIA23SQ_C count = 38988
+phase1. Via VIA34SQ_C count = 7772
+phase1. Via VIA45SQ_C count = 2019
+phase1. Via VIA56SQ_C count = 58
+phase1. Via VIA67SQ_C count = 46
+phase1. Via VIA78SQ_C count = 0
+phase1. Via VIA89_C count = 0
+phase1. Via VIA9RDL count = 0
+phase1. completed.
+[End of Whole Chip Routing] Elapsed real time: 0:00:02 
+[End of Whole Chip Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:02 total=0:00:02
+[End of Whole Chip Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Whole Chip Routing] Total (MB): Used    0  Alloctr    0  Proc 4908 
+
+Congestion utilization per direction:
+Average vertical track utilization   = 24.89 %
+Peak    vertical track utilization   = 80.00 %
+Average horizontal track utilization = 28.35 %
+Peak    horizontal track utilization = 200.00 %
+
+[End of Global Routing] Elapsed real time: 0:00:02 
+[End of Global Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:02 total=0:00:02
+[End of Global Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Global Routing] Total (MB): Used    0  Alloctr    0  Proc 4908 
+Writing out congestion map...
+Updating congestion ...
+Updating congestion ...
+[DBOUT] Elapsed real time: 0:00:00 
+[DBOUT] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[DBOUT] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[DBOUT] Total (MB): Used    0  Alloctr    0  Proc 4908 
+[End of dbOut] Elapsed real time: 0:00:00 
+[End of dbOut] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of dbOut] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of dbOut] Total (MB): Used    0  Alloctr    0  Proc 4908 
+Information: Maximum hot spot size per layer
+	M4	0
+	M5	0
+	M6	0
+	M7	0
+	M8	0
+	M9	0
+	MRDL	0
+Maximum hot spot size is 0 
+CONG_HS metric is 0.000 
+
+****************************************
+Report : Data Mismatches
+Version: X-2025.06-SP3
+Date   : Thu Dec 10 21:43:17 2026
+****************************************
+No mismatches exist on the design.
+Information: Fill shapes with 'active_fill' purpose will be skipped from output DEF. (DEFW-032)
+---------------------------------------
+Number of Written DEF Constructs
+---------------------------------------
+VERSION                        : 1
+DIVIDERCHAR                    : 1
+BUSBITCHARS                    : 1
+DESIGN                         : 1
+UNITS                          : 1
+DIEAREA                        : 1
+ROW                            : 163
+TRACKS                         : 20
+VIAS                           : 19
+BLOCKAGES                      : 18
+SPECIALNETS                    : 2
+Information: The command 'save_block' cleared the undo history. (UNDO-016)
+Information: Saving block 'cv32e40p.dlib:cv32e40p_floorplan.design'
+Saving library 'cv32e40p.dlib'
+********************************************************************************
+INFO: O FLOORPLAN de cv32e40p foi concluído.
+********************************************************************************
+exit
+Maximum memory usage for this session: 782.39 MB
+Maximum memory usage for this session including child processes: 782.39 MB
+CPU usage for this session:     32 seconds (  0.01 hours)
+Elapsed time for this session:     33 seconds (  0.01 hours)
+Thank you for using Fusion Compiler.
